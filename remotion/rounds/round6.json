@@ -1,0 +1,492 @@
+[
+{
+"n": 1,
+"comp": "UnitGrid100",
+"name": "UnitGrid100",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 2,
+"comp": "UnitGrid100",
+"name": "UnitGrid100",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 3,
+"comp": "UnitGrid1000",
+"name": "UnitGrid1000",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 4,
+"comp": "UnitGrid1000",
+"name": "UnitGrid1000",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 5,
+"comp": "CoinFlips",
+"name": "CoinFlips",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 6,
+"comp": "CoinFlips",
+"name": "CoinFlips",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 7,
+"comp": "LuckyMonkeys",
+"name": "LuckyMonkeys",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 8,
+"comp": "LuckyMonkeys",
+"name": "LuckyMonkeys",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 9,
+"comp": "GaltonBoard",
+"name": "GaltonBoard",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 10,
+"comp": "GaltonBoard",
+"name": "GaltonBoard",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 11,
+"comp": "SampleSize",
+"name": "SampleSize",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 12,
+"comp": "SampleSize",
+"name": "SampleSize",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 13,
+"comp": "EVTree",
+"name": "EVTree",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 14,
+"comp": "EVTree",
+"name": "EVTree",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 15,
+"comp": "BayesArea",
+"name": "BayesArea",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 16,
+"comp": "BayesArea",
+"name": "BayesArea",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 17,
+"comp": "KellyCurve",
+"name": "KellyCurve",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 18,
+"comp": "KellyCurve",
+"name": "KellyCurve",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 19,
+"comp": "VolDrag",
+"name": "VolDrag",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 20,
+"comp": "VolDrag",
+"name": "VolDrag",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 21,
+"comp": "Compounding",
+"name": "Compounding",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 22,
+"comp": "Compounding",
+"name": "Compounding",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 23,
+"comp": "RuinProb",
+"name": "RuinProb",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 24,
+"comp": "RuinProb",
+"name": "RuinProb",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 25,
+"comp": "FibSpiral",
+"name": "FibSpiral",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 26,
+"comp": "FibSpiral",
+"name": "FibSpiral",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 27,
+"comp": "FibRetracement",
+"name": "FibRetracement",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 28,
+"comp": "FibRetracement",
+"name": "FibRetracement",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 29,
+"comp": "GoldenRatio",
+"name": "GoldenRatio",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 30,
+"comp": "GoldenRatio",
+"name": "GoldenRatio",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 31,
+"comp": "MAWindow",
+"name": "MAWindow",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 32,
+"comp": "MAWindow",
+"name": "MAWindow",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 33,
+"comp": "EMAWeights",
+"name": "EMAWeights",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 34,
+"comp": "EMAWeights",
+"name": "EMAWeights",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 35,
+"comp": "SigmaBands",
+"name": "SigmaBands",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 36,
+"comp": "SigmaBands",
+"name": "SigmaBands",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 37,
+"comp": "FourierSum",
+"name": "FourierSum",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 38,
+"comp": "FourierSum",
+"name": "FourierSum",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 39,
+"comp": "CorrMorph",
+"name": "CorrMorph",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 40,
+"comp": "CorrMorph",
+"name": "CorrMorph",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 41,
+"comp": "LeastSquares",
+"name": "LeastSquares",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 42,
+"comp": "LeastSquares",
+"name": "LeastSquares",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 43,
+"comp": "MeanReversion",
+"name": "MeanReversion",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 44,
+"comp": "MeanReversion",
+"name": "MeanReversion",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 45,
+"comp": "Fractal3TF",
+"name": "Fractal3TF",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 46,
+"comp": "Fractal3TF",
+"name": "Fractal3TF",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 47,
+"comp": "SharpeSlope",
+"name": "SharpeSlope",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 48,
+"comp": "SharpeSlope",
+"name": "SharpeSlope",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 49,
+"comp": "DecisionTree",
+"name": "DecisionTree",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 50,
+"comp": "DecisionTree",
+"name": "DecisionTree",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 51,
+"comp": "KMeans",
+"name": "KMeans",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 52,
+"comp": "KMeans",
+"name": "KMeans",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 53,
+"comp": "NeuralNet",
+"name": "NeuralNet",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 54,
+"comp": "NeuralNet",
+"name": "NeuralNet",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 55,
+"comp": "GradientDescent",
+"name": "GradientDescent",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 56,
+"comp": "GradientDescent",
+"name": "GradientDescent",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 57,
+"comp": "GridSearch",
+"name": "GridSearch",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 58,
+"comp": "GridSearch",
+"name": "GridSearch",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 59,
+"comp": "Overfit",
+"name": "Overfit",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 60,
+"comp": "Overfit",
+"name": "Overfit",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 61,
+"comp": "OrderMatching",
+"name": "OrderMatching",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 62,
+"comp": "OrderMatching",
+"name": "OrderMatching",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 63,
+"comp": "LookAhead",
+"name": "LookAhead",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 64,
+"comp": "LookAhead",
+"name": "LookAhead",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 65,
+"comp": "SortBars",
+"name": "SortBars",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 66,
+"comp": "SortBars",
+"name": "SortBars",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 67,
+"comp": "Genetic",
+"name": "Genetic",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 68,
+"comp": "Genetic",
+"name": "Genetic",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 69,
+"comp": "MarkovRegimes",
+"name": "MarkovRegimes",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 70,
+"comp": "BacktestFlow",
+"name": "BacktestFlow",
+"bg": "ink",
+"props": {}
+}
+]

@@ -1,0 +1,390 @@
+[
+{
+"n": 1,
+"comp": "CandlesV2",
+"name": "Velas #42 · EMA + volumen + precio vivo",
+"bg": "mixHorizon",
+"props": {
+"v": 1
+}
+},
+{
+"n": 2,
+"comp": "CandlesV2",
+"name": "Velas #42 · + tarjeta del trade",
+"bg": "mixHorizon",
+"props": {
+"v": 2
+}
+},
+{
+"n": 3,
+"comp": "CandlesV2",
+"name": "Velas #42 · + zona del trade sombreada",
+"bg": "mixHorizon",
+"props": {
+"v": 3
+}
+},
+{
+"n": 4,
+"comp": "CandlesV2",
+"name": "Velas #42 · original sin zoom + precio vivo",
+"bg": "mixHorizonLow",
+"props": {
+"v": 0
+}
+},
+{
+"n": 5,
+"comp": "CandlesV2",
+"name": "Velas #42 · tarjeta del trade",
+"bg": "neg",
+"props": {
+"v": 2
+}
+},
+{
+"n": 6,
+"comp": "CandlesV2",
+"name": "Velas #42 · zona sombreada",
+"bg": "mixHorizonLow",
+"props": {
+"v": 3,
+"pair": "BTCUSD"
+}
+},
+{
+"n": 7,
+"comp": "CandlesRSI",
+"name": "Velas + RSI debajo",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 8,
+"comp": "HeroV2",
+"name": "Apertura keynote",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 9,
+"comp": "HeroV2",
+"name": "Apertura keynote",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 10,
+"comp": "BigStat",
+"name": "Número grande · +109%",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 11,
+"comp": "BigStat",
+"name": "Número grande · 904,349 trades",
+"bg": "mixHorizonLow",
+"props": {
+"num": 904349,
+"pre": "",
+"suf": "",
+"kicker": "To find one strategy that works",
+"line": "trades simulated, every one with real fees.",
+"pills": [
+"100 strategies",
+"9 years"
+]
+}
+},
+{
+"n": 12,
+"comp": "BigStat",
+"name": "Número grande · 1 de 100",
+"bg": "neg",
+"props": {
+"num": 1,
+"pre": "",
+"suf": " of 100",
+"kicker": "Strategies that survived real costs",
+"line": "Most of what you see on YouTube dies at the first fee.",
+"pills": [
+"Bitcoin",
+"2017 – 2026"
+]
+}
+},
+{
+"n": 13,
+"comp": "KPITriad",
+"name": "3 métricas",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 14,
+"comp": "EquityCurve2D",
+"name": "Curva de equity 2D",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 15,
+"comp": "EquityCurve2D",
+"name": "Curva de equity 2D",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 16,
+"comp": "GrossVsNet",
+"name": "Bruto vs neto",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 17,
+"comp": "GrossVsNet",
+"name": "Bruto vs neto",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 18,
+"comp": "MonteCarlo",
+"name": "Monte Carlo · 1,000 historias",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 19,
+"comp": "MonteCarlo",
+"name": "Monte Carlo · 1,000 historias",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 20,
+"comp": "RollingSharpe",
+"name": "Sharpe móvil",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 21,
+"comp": "RollingSharpe",
+"name": "Sharpe móvil",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 22,
+"comp": "TradeLog",
+"name": "Registro de trades",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 23,
+"comp": "TradeLog",
+"name": "Registro de trades",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 24,
+"comp": "Bollinger",
+"name": "Bandas de Bollinger",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 25,
+"comp": "Bollinger",
+"name": "Bandas de Bollinger",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 26,
+"comp": "Pipeline",
+"name": "Embudo 100 → 1",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 27,
+"comp": "Pipeline",
+"name": "Embudo 100 → 1",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 28,
+"comp": "CodePanelV2",
+"name": "Código v2 · 6 líneas anotadas",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 29,
+"comp": "CodePanelV2",
+"name": "Código v2 · 6 líneas anotadas",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 30,
+"comp": "Formula",
+"name": "Fórmula",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 31,
+"comp": "ChapterCard",
+"name": "Capítulo",
+"bg": "mixHorizon",
+"props": {
+"n": 3,
+"title": "Adding real fees"
+}
+},
+{
+"n": 32,
+"comp": "OutroV2",
+"name": "Cierre v2 · tarjeta OpenHedge",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 33,
+"comp": "OutroV2",
+"name": "Cierre v2 · tarjeta OpenHedge",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 34,
+"comp": "TakeawaysV3",
+"name": "Lecciones v3 · una a la vez",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 35,
+"comp": "TakeawaysV3",
+"name": "Lecciones v3 · una a la vez",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 36,
+"comp": "YearBars",
+"name": "Año por año",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 37,
+"comp": "Scatter",
+"name": "Dispersión",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 38,
+"comp": "Heatmap",
+"name": "Mapa de calor de parámetros",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 39,
+"comp": "TierList",
+"name": "Tier list de indicadores",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 40,
+"comp": "ChecklistV2",
+"name": "Checklist iOS",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 41,
+"comp": "VersusV2",
+"name": "Indicador vs aleatorio",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 42,
+"comp": "ClaimReality",
+"name": "Promesa vs realidad",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 43,
+"comp": "Rings",
+"name": "Anillos",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 44,
+"comp": "Underwater",
+"name": "Drawdown (bajo el agua)",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 45,
+"comp": "CostWaterfall",
+"name": "Cascada de costos",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 46,
+"comp": "Timeline",
+"name": "Línea de tiempo",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 47,
+"comp": "CandlesV2",
+"name": "Velas #42 · EMA (control mixFade oscurecido)",
+"bg": "mixFadeDim",
+"props": {
+"v": 1
+}
+},
+{
+"n": 48,
+"comp": "BigStat",
+"name": "Número grande (control mixFade oscurecido)",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 49,
+"comp": "KPITriad",
+"name": "3 métricas (control mixFade oscurecido)",
+"bg": "mixFadeDim",
+"props": {}
+},
+{
+"n": 50,
+"comp": "EquityCurve2D",
+"name": "Curva 2D (control mixFade oscurecido)",
+"bg": "mixFadeDim",
+"props": {}
+}
+]

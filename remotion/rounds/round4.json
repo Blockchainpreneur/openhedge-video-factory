@@ -1,0 +1,380 @@
+[
+{
+"n": 1,
+"comp": "MonthlyHeatmap",
+"name": "Calendario de retornos mensuales",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 2,
+"comp": "ReturnDist",
+"name": "Distribución de retornos (colas gordas)",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 3,
+"comp": "Gauge",
+"name": "Medidor semicircular",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 4,
+"comp": "StrategyCards",
+"name": "3 tarjetas de estrategias",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 5,
+"comp": "BarRank",
+"name": "Ranking en barras horizontales",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 6,
+"comp": "CorrMatrix",
+"name": "Matriz de correlación",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 7,
+"comp": "Notifications",
+"name": "Notificaciones estilo iOS",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 8,
+"comp": "WalkForward",
+"name": "Ventanas walk-forward",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 9,
+"comp": "Radar",
+"name": "Radar de perfil",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 10,
+"comp": "Dumbbell",
+"name": "Comparación dumbbell",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 11,
+"comp": "MultiEquity",
+"name": "Varias curvas con etiquetas",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 12,
+"comp": "DepthChart",
+"name": "Libro de órdenes (spread)",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 13,
+"comp": "Bubbles",
+"name": "Burbujas riesgo vs retorno",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 14,
+"comp": "KPIGrid",
+"name": "Grid denso de 8 KPIs",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 15,
+"comp": "DualPanel",
+"name": "Señales arriba, cuenta abajo",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 16,
+"comp": "Exposure",
+"name": "Exposición apilada",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 17,
+"comp": "QuoteVerdict",
+"name": "Cita vs veredicto",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 18,
+"comp": "FeeCurve",
+"name": "Costo vs frecuencia",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 19,
+"comp": "VolumeProfile",
+"name": "Velas + perfil de volumen",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 20,
+"comp": "PositionTool",
+"name": "Herramienta de posición (R:R)",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 21,
+"comp": "MonthlyHeatmap",
+"name": "Calendario de retornos mensuales",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 22,
+"comp": "ReturnDist",
+"name": "Distribución de retornos (colas gordas)",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 23,
+"comp": "StrategyCards",
+"name": "3 tarjetas de estrategias",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 24,
+"comp": "BarRank",
+"name": "Ranking en barras horizontales",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 25,
+"comp": "Notifications",
+"name": "Notificaciones estilo iOS",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 26,
+"comp": "WalkForward",
+"name": "Ventanas walk-forward",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 27,
+"comp": "Dumbbell",
+"name": "Comparación dumbbell",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 28,
+"comp": "MultiEquity",
+"name": "Varias curvas con etiquetas",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 29,
+"comp": "Bubbles",
+"name": "Burbujas riesgo vs retorno",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 30,
+"comp": "KPIGrid",
+"name": "Grid denso de 8 KPIs",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 31,
+"comp": "DualPanel",
+"name": "Señales arriba, cuenta abajo",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 32,
+"comp": "QuoteVerdict",
+"name": "Cita vs veredicto",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 33,
+"comp": "FeeCurve",
+"name": "Costo vs frecuencia",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 34,
+"comp": "VolumeProfile",
+"name": "Velas + perfil de volumen",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 35,
+"comp": "PositionTool",
+"name": "Herramienta de posición (R:R)",
+"bg": "mixHorizonLow",
+"props": {}
+},
+{
+"n": 36,
+"comp": "Gauge",
+"name": "Medidor semicircular",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 37,
+"comp": "CorrMatrix",
+"name": "Matriz de correlación",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 38,
+"comp": "Radar",
+"name": "Radar de perfil",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 39,
+"comp": "DepthChart",
+"name": "Libro de órdenes (spread)",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 40,
+"comp": "Exposure",
+"name": "Exposición apilada",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 41,
+"comp": "MonthlyHeatmap",
+"name": "Calendario de retornos mensuales",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 42,
+"comp": "StrategyCards",
+"name": "3 tarjetas de estrategias",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 43,
+"comp": "Notifications",
+"name": "Notificaciones estilo iOS",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 44,
+"comp": "KPIGrid",
+"name": "Grid denso de 8 KPIs",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 45,
+"comp": "VolumeProfile",
+"name": "Velas + perfil de volumen",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 46,
+"comp": "PositionTool",
+"name": "Herramienta de posición (R:R)",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 47,
+"comp": "BarRank",
+"name": "Ranking en barras horizontales",
+"bg": "neg",
+"props": {}
+},
+{
+"n": 48,
+"comp": "QuoteVerdict",
+"name": "Cita vs veredicto",
+"bg": "neg",
+"props": {
+"quote": "Turn $1,000 into $100,000 in a year.",
+"src": "Thumbnail, 2.1M views",
+"result": "−3.5%",
+"verdict": "Same rules · real fees · 2020 – 2026"
+}
+},
+{
+"n": 49,
+"comp": "MultiEquity",
+"name": "Varias curvas con etiquetas",
+"bg": "neg",
+"props": {
+"hi": 1
+}
+},
+{
+"n": 50,
+"comp": "Gauge",
+"name": "Medidor semicircular",
+"bg": "neg",
+"props": {
+"value": 3,
+"label": "Chance of ruin",
+"title": "Could this blow up the account?",
+"sub": "Monte Carlo · 1,000 paths · risk 1% per trade",
+"side": [
+[
+"Worst path",
+"−24%",
+"#FF9B8F"
+],
+[
+"Median path",
+"+84%",
+"#A6EBC5"
+],
+[
+"Risk per trade",
+"1%"
+]
+]
+}
+}
+]

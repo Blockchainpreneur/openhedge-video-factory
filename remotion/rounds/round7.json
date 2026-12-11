@@ -1,0 +1,352 @@
+[
+{
+"n": 1,
+"comp": "DerivativeSlope",
+"name": "DerivativeSlope",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 2,
+"comp": "DerivativeSlope",
+"name": "DerivativeSlope",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 3,
+"comp": "IntegralArea",
+"name": "IntegralArea",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 4,
+"comp": "IntegralArea",
+"name": "IntegralArea",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 5,
+"comp": "LimitPi",
+"name": "LimitPi",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 6,
+"comp": "LimitPi",
+"name": "LimitPi",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 7,
+"comp": "EulerE",
+"name": "EulerE",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 8,
+"comp": "EulerE",
+"name": "EulerE",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 9,
+"comp": "Doubling",
+"name": "Doubling",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 10,
+"comp": "Doubling",
+"name": "Doubling",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 11,
+"comp": "LogScale",
+"name": "LogScale",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 12,
+"comp": "LogScale",
+"name": "LogScale",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 13,
+"comp": "PowerLaw",
+"name": "PowerLaw",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 14,
+"comp": "PowerLaw",
+"name": "PowerLaw",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 15,
+"comp": "KochFractal",
+"name": "KochFractal",
+"bg": "horizonThin",
+"props": {}
+},
+{
+"n": 16,
+"comp": "KochFractal",
+"name": "KochFractal",
+"bg": "ink",
+"props": {}
+},
+{
+"n": 17,
+"comp": "StdDevSquares",
+"name": "StdDevSquares",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 18,
+"comp": "StdDevSquares",
+"name": "StdDevSquares",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 19,
+"comp": "SqrtN",
+"name": "SqrtN",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 20,
+"comp": "SqrtN",
+"name": "SqrtN",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 21,
+"comp": "CLTDice",
+"name": "CLTDice",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 22,
+"comp": "CLTDice",
+"name": "CLTDice",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 23,
+"comp": "RandomWalkSqrtT",
+"name": "RandomWalkSqrtT",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 24,
+"comp": "RandomWalkSqrtT",
+"name": "RandomWalkSqrtT",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 25,
+"comp": "RegressionToMean",
+"name": "RegressionToMean",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 26,
+"comp": "RegressionToMean",
+"name": "RegressionToMean",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 27,
+"comp": "EVSeesaw",
+"name": "EVSeesaw",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 28,
+"comp": "EVSeesaw",
+"name": "EVSeesaw",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 29,
+"comp": "BayesAreas",
+"name": "BayesAreas",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 30,
+"comp": "BayesAreas",
+"name": "BayesAreas",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 31,
+"comp": "PascalBinomial",
+"name": "PascalBinomial",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 32,
+"comp": "PascalBinomial",
+"name": "PascalBinomial",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 33,
+"comp": "MonteCarloPi",
+"name": "MonteCarloPi",
+"bg": "horizonClean",
+"props": {}
+},
+{
+"n": 34,
+"comp": "MonteCarloPi",
+"name": "MonteCarloPi",
+"bg": "nightTeal",
+"props": {}
+},
+{
+"n": 35,
+"comp": "UnitCircleWave",
+"name": "UnitCircleWave",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 36,
+"comp": "UnitCircleWave",
+"name": "UnitCircleWave",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 37,
+"comp": "Epicycles",
+"name": "Epicycles",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 38,
+"comp": "Epicycles",
+"name": "Epicycles",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 39,
+"comp": "CorrelationAngle",
+"name": "CorrelationAngle",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 40,
+"comp": "CorrelationAngle",
+"name": "CorrelationAngle",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 41,
+"comp": "RiskPythagoras",
+"name": "RiskPythagoras",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 42,
+"comp": "RiskPythagoras",
+"name": "RiskPythagoras",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 43,
+"comp": "MatrixTransform",
+"name": "MatrixTransform",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 44,
+"comp": "MatrixTransform",
+"name": "MatrixTransform",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 45,
+"comp": "Eigenvectors",
+"name": "Eigenvectors",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 46,
+"comp": "Eigenvectors",
+"name": "Eigenvectors",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 47,
+"comp": "CovarianceEllipse",
+"name": "CovarianceEllipse",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 48,
+"comp": "CovarianceEllipse",
+"name": "CovarianceEllipse",
+"bg": "lavender",
+"props": {}
+},
+{
+"n": 49,
+"comp": "GeoVsArith",
+"name": "GeoVsArith",
+"bg": "mixHorizon",
+"props": {}
+},
+{
+"n": 50,
+"comp": "GeoVsArith",
+"name": "GeoVsArith",
+"bg": "lavender",
+"props": {}
+}
+]
