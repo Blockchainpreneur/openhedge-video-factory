@@ -1,0 +1,30 @@
+import React from "react";
+import { Act } from "./index";
+import { VolBand, HMM, Cartoon, Arch, ACFBars, AIvsRule, Tally, GoldBars, GoldStacks, Shift, Ridge, HalfNormal, VolTarget, Hyperbola, BSFan, WhereHowMuch, ModelCore, Orbits, SocialOI, LiqMap, TenX } from "../figs/A09";
+// 09_vol — cues: far cluster wild calm mandel engle nobel learned humble vs six four gold cb became not drift markets use ahl target size grow opt price sizes vol part2 ten feed social oi liq more x10 follow
+export const A09: Act = { id: "09_vol", build: (c) => {
+  const b = (from: string, ...to: string[]) => to.map((x) => c(x) - c(from));
+  return [
+    { at: 0, native: true, el: (t) => <VolBand t={t} /> },
+    { at: c("cluster"), native: true, el: (t) => <HMM t={t} beats={b("cluster", "wild", "calm")} /> },
+    { at: c("mandel"), native: true, el: (t) => <Cartoon t={t} /> },
+    { at: c("engle"), native: true, el: (t) => <Arch t={t} beats={b("engle", "nobel")} /> },
+    { at: c("learned"), native: true, el: (t) => <ACFBars t={t} /> },
+    { at: c("humble"), native: true, el: (t) => <AIvsRule t={t} beats={b("humble", "vs")} /> },
+    { at: c("six"), native: true, el: (t) => <Tally t={t} beats={b("six", "four")} /> },
+    { at: c("gold"), native: true, el: (t) => <GoldBars t={t} /> },
+    { at: c("cb"), native: true, el: (t) => <GoldStacks t={t} /> },
+    { at: c("became"), native: true, el: (t) => <Shift t={t} beats={b("became", "not")} /> },
+    { at: c("drift"), native: true, el: (t) => <Ridge t={t} beats={b("drift", "markets")} /> },
+    { at: c("use"), native: true, el: (t) => <HalfNormal t={t} /> },
+    { at: c("ahl"), native: true, el: (t) => <VolTarget t={t} /> },
+    { at: c("target"), native: true, el: (t) => <Hyperbola t={t} beats={b("target", "size", "grow")} /> },
+    { at: c("opt"), native: true, el: (t) => <BSFan t={t} beats={b("opt", "price")} /> },
+    { at: c("sizes"), native: true, el: (t) => <WhereHowMuch t={t} beats={b("sizes", "vol")} /> },
+    { at: c("part2"), native: true, el: (t) => <ModelCore t={t} beats={b("part2", "ten")} /> },
+    { at: c("feed"), native: true, el: (t) => <Orbits t={t} /> },
+    { at: c("social"), native: true, el: (t) => <SocialOI t={t} beats={b("social", "oi")} /> },
+    { at: c("liq"), native: true, el: (t) => <LiqMap t={t} beats={b("liq", "more")} /> },
+    { at: c("x10"), native: true, el: (t) => <TenX t={t} beats={b("x10", "follow")} /> },
+  ];
+} };

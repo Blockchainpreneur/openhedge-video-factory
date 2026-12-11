@@ -1,0 +1,17 @@
+{
+  "name": "quant-video-remotion",
+  "private": true,
+  "type": "module",
+  "scripts": { "studio": "remotion studio", "render": "remotion render" },
+  "dependencies": {
+    "remotion": "4.0.545",
+    "@remotion/cli": "4.0.545",
+    "@remotion/three": "4.0.545",
+    "@remotion/google-fonts": "4.0.545",
+    "@react-three/fiber": "9.4.0",
+    "three": "0.180.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/react": "19.1.12", "@types/three": "0.180.0" }
+}

@@ -1,0 +1,3 @@
+{q1}Same strategy. Same rules. Same eight years. {q2}Twenty-five thousand dollars became six point six million. {q3}Or into eighteen thousand, after a ninety-six percent crash. {q4}The difference was two cents. {q5}Not two percent. Two cents.
+
+{o1}By the end you'll have the exact rules, {o2}the coin-flip test that exposes fake edges, {o3}the two-cent check for any backtest, {o4}and a plug-and-play option for people who'd rather not code at all. {loop}But first: one version refuses to die.

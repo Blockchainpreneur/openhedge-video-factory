@@ -1,0 +1,38 @@
+{
+ "music": [
+  {"from": "01_cold", "to": "01_cold", "prompt": "Tense pulsing dark electronic cue, ticking hi-hats, rising synth arpeggio, deep sub bass, cinematic tension building to a hit, 100 bpm, instrumental, no vocals, modern documentary score"},
+  {"from": "02_paper", "to": "03_rules", "prompt": "Curious playful minimal electronic, plucky synth melody, light clicky percussion, warm bass, witty and smart, 96 bpm, instrumental, no vocals, tech explainer score"},
+  {"from": "04_reproduce", "to": "05_coin", "prompt": "Focused investigative electronic, steady pulsing bass, soft analog synths, subtle tension that keeps building, 100 bpm, instrumental, no vocals, detective documentary score"},
+  {"from": "06_tight", "to": "06_tight", "prompt": "Suspenseful cinematic build, driving low bass ostinato, rising strings and synth pulses, high stakes, 110 bpm, instrumental, no vocals, thriller score"},
+  {"from": "07_cents", "to": "07_cents", "prompt": "Dark sparse aftermath, low drones, slow piano notes, glitchy textures, melancholic and tense, 70 bpm, instrumental, no vocals, documentary score"},
+  {"from": "08_survivor", "to": "08_survivor", "prompt": "Hopeful steady groove, warm electric piano, soft drums, resilient and quietly confident, 98 bpm, instrumental, no vocals, modern documentary score"},
+  {"from": "09_finale", "to": "09_finale", "prompt": "Cinematic swell, epic but tasteful, strings, synth pads and big drums building to a triumphant resolution, 100 bpm, instrumental, no vocals, film finale score"},
+  {"from": "10_close", "to": "10_close", "prompt": "Warm confident chill electronic outro, mellow keys, soft beat, relaxed and optimistic, 90 bpm, instrumental, no vocals"}
+ ],
+ "sfx": [
+  {"act": "01_cold", "cue": "q1", "name": "boom", "prompt": "deep cinematic impact boom hit with long tail", "dur": 2.5, "gain": -11},
+  {"act": "01_cold", "cue": "q2", "name": "cash", "prompt": "cash register ka-ching with coins", "dur": 1.5, "gain": -15},
+  {"act": "01_cold", "cue": "q3", "name": "crash", "prompt": "digital glitch crash with descending pitch down", "dur": 1.5, "gain": -14},
+  {"act": "01_cold", "cue": "q4", "name": "coin", "prompt": "single small coin dropping and spinning on a wooden table", "dur": 1.8, "gain": -13},
+  {"act": "01_cold", "cue": "o4", "name": "plug", "prompt": "satisfying plug clicking firmly into an electrical socket", "dur": 1.0, "gain": -12},
+  {"act": "01_cold", "cue": "loop", "name": "riser", "prompt": "short cinematic tension riser swelling up", "dur": 2.5, "gain": -16},
+  {"act": "02_paper", "cue": "road", "name": "whoosh", "prompt": "fast airy cinematic whoosh transition", "dur": 1.2, "gain": -17},
+  {"act": "04_reproduce", "cue": "win", "name": "ding", "prompt": "clean soft notification ding, positive", "dur": 1.0, "gain": -18},
+  {"act": "05_coin", "cue": "coin", "name": "flip", "prompt": "coin flip toss in the air and caught in a hand", "dur": 1.5, "gain": -13},
+  {"act": "05_coin", "cue": "none", "name": "boom", "dur": 2.5, "gain": -15},
+  {"act": "06_tight", "cue": "m66", "name": "cash", "dur": 1.5, "gain": -16},
+  {"act": "06_tight", "cue": "x27", "name": "thud", "prompt": "heavy low thud impact", "dur": 1.2, "gain": -13},
+  {"act": "06_tight", "cue": "half2", "name": "riser", "dur": 2.5, "gain": -15},
+  {"act": "07_cents", "cue": "s2", "name": "crash", "dur": 1.5, "gain": -14},
+  {"act": "07_cents", "cue": "s3", "name": "fall", "prompt": "long descending whoosh falling down into silence", "dur": 2.0, "gain": -14},
+  {"act": "08_survivor", "cue": "k105", "name": "ding", "dur": 1.0, "gain": -17},
+  {"act": "08_survivor", "cue": "plug", "name": "plug", "dur": 1.0, "gain": -12},
+  {"act": "08_survivor", "cue": "whyq", "name": "riser", "dur": 2.5, "gain": -14},
+  {"act": "09_finale", "cue": "answer", "name": "boom", "dur": 2.5, "gain": -11},
+  {"act": "09_finale", "cue": "lottery", "name": "scratch", "prompt": "scratching a paper lottery ticket with a coin", "dur": 1.5, "gain": -15},
+  {"act": "09_finale", "cue": "d1", "name": "ding", "dur": 1.0, "gain": -18},
+  {"act": "10_close", "cue": "xyz", "name": "plug", "dur": 1.0, "gain": -13},
+  {"act": "10_close", "cue": "like", "name": "pop", "prompt": "soft bubbly UI pop", "dur": 0.6, "gain": -15}
+ ],
+ "mix": {"musicDb": -20, "duck": true}
+}

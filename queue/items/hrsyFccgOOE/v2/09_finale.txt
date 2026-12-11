@@ -1,0 +1,11 @@
+{answer}Because the strategy was never the edge. {stopsize}The stop size was. {tight}With a fifteen-cent stop, two cents in and two cents out eat twenty-seven percent of your risk, on every single trade, {nine}on a strategy that loses nine times out of ten. {wide}With a sixty-cent stop, the same two cents eat seven percent. {sametwo}Same two cents. {target}Different size of target.
+
+{headline}So the nine thousand three hundred and fifty percent wasn't a discovery. {recipe}It was a recipe: a tiny stop, perfect fills, and three-times leverage. {remove}Remove one ingredient, and the cake becomes a crater.
+
+{salary}And those two cents aren't a rounding error. They're somebody's salary. {makers}Jane Street and Citadel Securities earn the spread between the bid and the ask, millions of times a day. {almgren}Robert Almgren and Neil Chriss turned the cost of executing a trade into its own branch of mathematics in two thousand. {funds}The biggest funds obsess over how to buy, not just what to buy. {retail}Most backtests on the internet assume that problem away.
+
+{rulestamp}Here's the rule. {lottery}A backtest with a tiny stop and perfect fills isn't a strategy. It's a lottery ticket with a spreadsheet attached.
+
+{nod}Carlo, Andrew: good paper. {knows}The first candle really knows something, {annoy}and it genuinely annoys me that I couldn't kill the boring version.
+
+{recap}So, what I promised. {d1}The rules: one candle, one trade, stop at its edge. {d2}The coin-flip test: two hundred random versions, none came close. {d3}The two-cent check: if costs eat a quarter of your risk, the headline is fiction. {d4}And the plug-and-play option.

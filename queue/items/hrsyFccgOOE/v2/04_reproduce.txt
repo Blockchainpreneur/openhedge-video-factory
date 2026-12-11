@@ -1,0 +1,7 @@
+{step}Attack one. Can I reproduce it? {data}My data: every minute of Nasdaq trading, from May twenty eighteen to October twenty twenty-six. {missing}I'm missing their first two years, {extra}but I have three and a half years they never saw. {trades}Two thousand and eighty-five trades.
+
+{guess}Guess before I show you. {win}Their win rate: twenty-four percent. Mine: twenty-four percent. {sharpe}Their Sharpe ratio: one point one two. Mine: one point one seven. {t193}On TQQQ, up to the end of their test: a hundred and ninety-three thousand dollars.
+
+{romance}Matching a stranger's backtest to the decimal is the most romantic thing that's happened to me all year. {after}And after the paper came out, it kept making money. Just less.
+
+{worse}So the numbers are real. {why}Which is worse news than it sounds, because now I have to explain them.

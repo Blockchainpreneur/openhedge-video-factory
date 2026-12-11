@@ -1,0 +1,301 @@
+[
+{
+"t": 0,
+"k": "reveal",
+"what": "SEC seal + receipt"
+},
+{
+"t": 1.15,
+"k": "zap_link",
+"what": "links into receipt"
+},
+{
+"t": 2.47,
+"k": "transition",
+"what": "gauge appears"
+},
+{
+"t": 3.81,
+"k": "counter",
+"what": "$100M counts",
+"dur": 0.82
+},
+{
+"t": 4.64,
+"k": "stamp",
+"what": "$100M lands"
+},
+{
+"t": 5.16,
+"k": "zap_link",
+"what": "in US stocks"
+},
+{
+"t": 6.21,
+"k": "transition",
+"what": "receipt scene"
+},
+{
+"t": 6.58,
+"k": "whoosh",
+"what": "receipt draws"
+},
+{
+"t": 7.1,
+"k": "pop",
+"what": "the form"
+},
+{
+"t": 7.85,
+"k": "pop",
+"what": "13"
+},
+{
+"t": 8.45,
+"k": "slam",
+"what": "13F"
+},
+{
+"t": 9.12,
+"k": "stamp",
+"what": "SEC seal lands"
+},
+{
+"t": 9.92,
+"k": "tick",
+"what": "quarter ring lights"
+},
+{
+"t": 11.29,
+"k": "whoosh",
+"what": "holdings fly out"
+},
+{
+"t": 12.56,
+"k": "tick",
+"what": "$B values land"
+},
+{
+"t": 13.43,
+"k": "reveal",
+"what": "45-day clock"
+},
+{
+"t": 13.64,
+"k": "counter",
+"what": "45 counts",
+"dur": 0.79
+},
+{
+"t": 14.43,
+"k": "slam",
+"what": "45 days"
+},
+{
+"t": 15.6,
+"k": "whoosh",
+"what": "receipts to all nodes"
+},
+{
+"t": 16.67,
+"k": "cash",
+"what": "$0 free"
+},
+{
+"t": 17.16,
+"k": "whoosh",
+"what": "paper card slides"
+},
+{
+"t": 17.71,
+"k": "slam",
+"what": "2008"
+},
+{
+"t": 18.81,
+"k": "pop",
+"what": "two author rings"
+},
+{
+"t": 20.21,
+"k": "reveal",
+"what": "copy portfolio ring"
+},
+{
+"t": 21.06,
+"k": "zap_link",
+"what": "Berkshire feeds copy"
+},
+{
+"t": 21.09,
+"k": "transition",
+"what": "card shrinks"
+},
+{
+"t": 22.77,
+"k": "tick",
+"what": "1976-2006 axis draws"
+},
+{
+"t": 23.37,
+"k": "pop",
+"what": "1976"
+},
+{
+"t": 25.01,
+"k": "pop",
+"what": "2006"
+},
+{
+"t": 25.84,
+"k": "cash",
+"what": "copy line pulls away"
+},
+{
+"t": 27.37,
+"k": "counter",
+"what": "+10.75% counts",
+"dur": 1.14
+},
+{
+"t": 28.5,
+"k": "slam",
+"what": "+10.75% lands"
+},
+{
+"t": 29.27,
+"k": "pop",
+"what": "a year"
+},
+{
+"t": 30.67,
+"k": "big_reveal",
+"what": "SPIVA card + waffle"
+},
+{
+"t": 32.94,
+"k": "counter",
+"what": "79% + dots fill",
+"dur": 0.85
+},
+{
+"t": 33.79,
+"k": "slam",
+"what": "79% lands"
+},
+{
+"t": 34.21,
+"k": "pop",
+"what": "of active funds"
+},
+{
+"t": 35.85,
+"k": "pill_down",
+"what": "dots sink, trailed"
+},
+{
+"t": 36.78,
+"k": "reveal",
+"what": "2025 ring"
+},
+{
+"t": 39.02,
+"k": "reveal",
+"what": "Buffett + NPR card"
+},
+{
+"t": 40.27,
+"k": "slam",
+"what": "Jan 1, 2026"
+},
+{
+"t": 41.55,
+"k": "whoosh",
+"what": "hand-off arc"
+},
+{
+"t": 41.78,
+"k": "pop",
+"what": "Berkshire logo"
+},
+{
+"t": 42.53,
+"k": "reveal",
+"what": "Greg Abel ring"
+},
+{
+"t": 43.68,
+"k": "glitch",
+"what": "Reuters card shakes"
+},
+{
+"t": 44.6,
+"k": "slam",
+"what": "Nov 2025"
+},
+{
+"t": 45.57,
+"k": "zap_link",
+"what": "badge links node"
+},
+{
+"t": 46.32,
+"k": "crash",
+"what": "node dashed, deregistered"
+},
+{
+"t": 47.84,
+"k": "pop",
+"what": "? remember"
+},
+{
+"t": 49.34,
+"k": "glitch",
+"what": "homework cards"
+},
+{
+"t": 49.71,
+"k": "crash",
+"what": "coral X"
+},
+{
+"t": 51.58,
+"k": "transition",
+"what": "Wall Street side"
+},
+{
+"t": 51.78,
+"k": "tick",
+"what": "receipt Q1 drops"
+},
+{
+"t": 52.41,
+"k": "tick",
+"what": "receipt Q2 drops"
+},
+{
+"t": 53.05,
+"k": "tick",
+"what": "receipt Q3 drops"
+},
+{
+"t": 53.68,
+"k": "tick",
+"what": "receipt Q4 drops"
+},
+{
+"t": 54.57,
+"k": "cash",
+"what": "$0"
+},
+{
+"t": 55.74,
+"k": "reveal",
+"what": "big ?"
+},
+{
+"t": 56.74,
+"k": "zap_link",
+"what": "links converge"
+}
+]

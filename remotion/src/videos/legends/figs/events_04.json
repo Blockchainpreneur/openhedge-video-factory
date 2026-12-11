@@ -1,0 +1,246 @@
+[
+{
+"t": 0.05,
+"k": "transition",
+"what": "ladder copy 1"
+},
+{
+"t": 1.65,
+"k": "pop",
+"what": "25 dots pulse"
+},
+{
+"t": 2.47,
+"k": "transition",
+"what": "field blooms"
+},
+{
+"t": 2.67,
+"k": "tick",
+"what": "heartbeat question mark"
+},
+{
+"t": 4.41,
+"k": "counter",
+"what": "25 legends",
+"dur": 0.6
+},
+{
+"t": 5.01,
+"k": "slam",
+"what": "25 lands"
+},
+{
+"t": 6.5,
+"k": "pill_up",
+"what": "beat the S&P pill"
+},
+{
+"t": 7.33,
+"k": "whoosh",
+"what": "index line draws"
+},
+{
+"t": 8.64,
+"k": "pill_up",
+"what": "10 mint nodes"
+},
+{
+"t": 9.35,
+"k": "pill_down",
+"what": "15 coral nodes"
+},
+{
+"t": 10.92,
+"k": "transition",
+"what": "pts per year line"
+},
+{
+"t": 11.06,
+"k": "pop",
+"what": "typical legend marker"
+},
+{
+"t": 11.89,
+"k": "whoosh",
+"what": "marker slides left"
+},
+{
+"t": 13.43,
+"k": "verdict",
+"what": "-0.7 lands"
+},
+{
+"t": 15.55,
+"k": "zap_link",
+"what": "25 links converge"
+},
+{
+"t": 17.53,
+"k": "whoosh",
+"what": "dot flies to bar"
+},
+{
+"t": 18.13,
+"k": "counter",
+"what": "14.7% bar grows",
+"dur": 0.7
+},
+{
+"t": 18.83,
+"k": "pop",
+"what": "14.7% lands"
+},
+{
+"t": 21.34,
+"k": "counter",
+"what": "13.7% bar grows",
+"dur": 0.7
+},
+{
+"t": 22.04,
+"k": "pop",
+"what": "13.7% lands"
+},
+{
+"t": 22.91,
+"k": "pill_up",
+"what": "+1.0 pt/yr"
+},
+{
+"t": 24.89,
+"k": "pop",
+"what": "for free pill"
+},
+{
+"t": 25.34,
+"k": "transition",
+"what": "fee rings"
+},
+{
+"t": 27.21,
+"k": "pop",
+"what": "hedge fund pill"
+},
+{
+"t": 27.96,
+"k": "reveal",
+"what": "2% gold ring"
+},
+{
+"t": 29.45,
+"k": "pill_down",
+"what": "20% coral arc"
+},
+{
+"t": 30.8,
+"k": "big_reveal",
+"what": "2 & 20"
+},
+{
+"t": 31.3,
+"k": "transition",
+"what": "fund ring"
+},
+{
+"t": 31.58,
+"k": "pop",
+"what": "$1B"
+},
+{
+"t": 32.82,
+"k": "whoosh",
+"what": "gold particles stream"
+},
+{
+"t": 33.12,
+"k": "counter",
+"what": "$20M counter",
+"dur": 0.8
+},
+{
+"t": 33.92,
+"k": "cash",
+"what": "$20M lands"
+},
+{
+"t": 35.21,
+"k": "pop",
+"what": "before any profit"
+},
+{
+"t": 36.85,
+"k": "tick",
+"what": "ring pulse"
+},
+{
+"t": 37.3,
+"k": "transition",
+"what": "three bars"
+},
+{
+"t": 38.35,
+"k": "whoosh",
+"what": "2% chunk slides"
+},
+{
+"t": 38.95,
+"k": "crash",
+"what": "12.7% below S&P"
+},
+{
+"t": 39.85,
+"k": "pop",
+"what": "2% fee only"
+},
+{
+"t": 42.2,
+"k": "pill_up",
+"what": "beat bracket"
+},
+{
+"t": 43.51,
+"k": "pill_down",
+"what": "lose bracket + cross"
+},
+{
+"t": 44.63,
+"k": "transition",
+"what": "waves + sun"
+},
+{
+"t": 46.28,
+"k": "whoosh",
+"what": "+1.0 flies to boat"
+},
+{
+"t": 46.92,
+"k": "reveal",
+"what": "boat draws"
+},
+{
+"t": 48.11,
+"k": "pop",
+"what": "gold sparkles"
+},
+{
+"t": 48.92,
+"k": "transition",
+"what": "field returns"
+},
+{
+"t": 49.37,
+"k": "pill_down",
+"what": "crowd crossed out"
+},
+{
+"t": 51.32,
+"k": "reveal",
+"what": "gold node"
+},
+{
+"t": 52.51,
+"k": "pop",
+"what": "question mark"
+}
+]

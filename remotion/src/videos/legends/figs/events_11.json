@@ -1,0 +1,217 @@
+[
+{
+"t": 0,
+"k": "sparkle",
+"what": "? becomes !"
+},
+{
+"t": 1.35,
+"k": "transition",
+"what": "recap triptych"
+},
+{
+"t": 1.45,
+"k": "reveal",
+"what": "14.7 vs 13.7 bars"
+},
+{
+"t": 3.49,
+"k": "pill_up",
+"what": "+1.0 pt"
+},
+{
+"t": 5.16,
+"k": "reveal",
+"what": "2% fee ring"
+},
+{
+"t": 6.03,
+"k": "crash",
+"what": "ring eats +1.0"
+},
+{
+"t": 7.95,
+"k": "pill_down",
+"what": "top 5 8.4%"
+},
+{
+"t": 8.35,
+"k": "reveal",
+"what": "S&P 11.4%"
+},
+{
+"t": 9.47,
+"k": "flip",
+"what": "coin + −0.07"
+},
+{
+"t": 12.91,
+"k": "zap_link",
+"what": "Burry node"
+},
+{
+"t": 13.91,
+"k": "pop",
+"what": "node pulses"
+},
+{
+"t": 14.7,
+"k": "glitch",
+"what": "node goes dashed"
+},
+{
+"t": 15.51,
+"k": "pill_down",
+"what": "receipts ✕"
+},
+{
+"t": 16.48,
+"k": "transition",
+"what": "receipt returns"
+},
+{
+"t": 17.9,
+"k": "reveal",
+"what": "trade candles"
+},
+{
+"t": 19.27,
+"k": "slam",
+"what": "trade struck"
+},
+{
+"t": 20.89,
+"k": "reveal",
+"what": "receipt glows"
+},
+{
+"t": 22.11,
+"k": "whoosh",
+"what": "receipt slides left"
+},
+{
+"t": 22.66,
+"k": "pop",
+"what": "what ✓"
+},
+{
+"t": 24.3,
+"k": "pill_down",
+"what": "why ✕"
+},
+{
+"t": 25.84,
+"k": "pill_down",
+"what": "when ✕"
+},
+{
+"t": 27.32,
+"k": "transition",
+"what": "GME line draws"
+},
+{
+"t": 28.86,
+"k": "slam",
+"what": "9.9×"
+},
+{
+"t": 30.41,
+"k": "reveal",
+"what": "empty clock"
+},
+{
+"t": 31.83,
+"k": "pill_up",
+"what": "when to sell"
+},
+{
+"t": 33.23,
+"k": "slam",
+"what": "strategy struck"
+},
+{
+"t": 34.3,
+"k": "whoosh",
+"what": "ticket outline"
+},
+{
+"t": 35.51,
+"k": "stamp",
+"what": "filed Feb 2021"
+},
+{
+"t": 36.55,
+"k": "transition",
+"what": "receipt"
+},
+{
+"t": 37.09,
+"k": "pill_up",
+"what": "the rule"
+},
+{
+"t": 38.04,
+"k": "seal",
+"what": "receipt ≠ recipe"
+},
+{
+"t": 40.21,
+"k": "tick",
+"what": "≠ slash"
+},
+{
+"t": 41.38,
+"k": "stamp",
+"what": "rule > reputation"
+},
+{
+"t": 45.48,
+"k": "transition",
+"what": "four promises"
+},
+{
+"t": 46.23,
+"k": "pop",
+"what": "promise 1"
+},
+{
+"t": 47.67,
+"k": "pop",
+"what": "Buffett badge"
+},
+{
+"t": 48.7,
+"k": "sparkle",
+"what": "check 1"
+},
+{
+"t": 49.78,
+"k": "pop",
+"what": "promise 2"
+},
+{
+"t": 52.88,
+"k": "sparkle",
+"what": "check 2"
+},
+{
+"t": 53.93,
+"k": "pop",
+"what": "promise 3"
+},
+{
+"t": 56.62,
+"k": "sparkle",
+"what": "check 3"
+},
+{
+"t": 57.89,
+"k": "pop",
+"what": "promise 4"
+},
+{
+"t": 58.72,
+"k": "sparkle",
+"what": "check 4"
+}
+]

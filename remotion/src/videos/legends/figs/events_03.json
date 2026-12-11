@@ -1,0 +1,341 @@
+[
+{
+"t": 0.2,
+"k": "reveal",
+"what": "field opens"
+},
+{
+"t": 0.67,
+"k": "pop",
+"what": "rings on did"
+},
+{
+"t": 1.38,
+"k": "transition",
+"what": "25 surnames ring"
+},
+{
+"t": 1.38,
+"k": "counter",
+"what": "25 counts",
+"dur": 0.6
+},
+{
+"t": 3.36,
+"k": "reveal",
+"what": "buffett badge"
+},
+{
+"t": 4.04,
+"k": "reveal",
+"what": "burry badge"
+},
+{
+"t": 4.56,
+"k": "reveal",
+"what": "druckenmiller badge"
+},
+{
+"t": 5.46,
+"k": "reveal",
+"what": "soros badge"
+},
+{
+"t": 6.13,
+"k": "reveal",
+"what": "icahn badge"
+},
+{
+"t": 6.95,
+"k": "reveal",
+"what": "cathie badge"
+},
+{
+"t": 7.97,
+"k": "pop",
+"what": "6 + 19"
+},
+{
+"t": 9.74,
+"k": "reveal",
+"what": "Munger, Simons badges"
+},
+{
+"t": 10.07,
+"k": "crash",
+"what": "\u2020 2, nodes dashed"
+},
+{
+"t": 11.99,
+"k": "pill_up",
+"what": "Munger 6.0% bars"
+},
+{
+"t": 13.57,
+"k": "counter",
+"what": "983 filings",
+"dur": 1.2
+},
+{
+"t": 14.77,
+"k": "slam",
+"what": "983 lands"
+},
+{
+"t": 15.07,
+"k": "pop",
+"what": "filings pill"
+},
+{
+"t": 16.12,
+"k": "counter",
+"what": "218,823 lines",
+"dur": 2.67
+},
+{
+"t": 18.78,
+"k": "slam",
+"what": "218,823 lands"
+},
+{
+"t": 19.11,
+"k": "pop",
+"what": "lines pill"
+},
+{
+"t": 20.38,
+"k": "pop",
+"what": "</> XML"
+},
+{
+"t": 21.2,
+"k": "transition",
+"what": "phone book"
+},
+{
+"t": 21.65,
+"k": "whoosh",
+"what": "book draws"
+},
+{
+"t": 22.84,
+"k": "glitch",
+"what": "angry shake"
+},
+{
+"t": 23.93,
+"k": "transition",
+"what": "timeline draws"
+},
+{
+"t": 24.07,
+"k": "pop",
+"what": "the day after"
+},
+{
+"t": 24.75,
+"k": "whoosh",
+"what": "receipt drops"
+},
+{
+"t": 25.72,
+"k": "pop",
+"what": "filed rings"
+},
+{
+"t": 26.69,
+"k": "pop",
+"what": "buy next day"
+},
+{
+"t": 28.45,
+"k": "zap_link",
+"what": "weights bars grow"
+},
+{
+"t": 29.53,
+"k": "pop",
+"what": "same weights"
+},
+{
+"t": 30.55,
+"k": "whoosh",
+"what": "hold band grows"
+},
+{
+"t": 31.7,
+"k": "whoosh",
+"what": "next receipt drops"
+},
+{
+"t": 32.9,
+"k": "flip",
+"what": "switch"
+},
+{
+"t": 33.89,
+"k": "stamp",
+"what": "future locked"
+},
+{
+"t": 34.06,
+"k": "slam",
+"what": "no hindsight"
+},
+{
+"t": 35.96,
+"k": "reveal",
+"what": "past lights"
+},
+{
+"t": 36.36,
+"k": "pop",
+"what": "that day"
+},
+{
+"t": 37.46,
+"k": "zap_link",
+"what": "field links to copy"
+},
+{
+"t": 38.43,
+"k": "whoosh",
+"what": "copy races"
+},
+{
+"t": 38.7,
+"k": "whoosh",
+"what": "S&P line draws"
+},
+{
+"t": 40.9,
+"k": "pop",
+"what": "no dividends"
+},
+{
+"t": 42.65,
+"k": "verdict",
+"what": "= fair"
+},
+{
+"t": 43.39,
+"k": "crash",
+"what": "one catch rings"
+},
+{
+"t": 45.03,
+"k": "zap_link",
+"what": "you read it"
+},
+{
+"t": 46.28,
+"k": "pop",
+"what": "trade dot"
+},
+{
+"t": 47.13,
+"k": "slam",
+"what": "6 wk"
+},
+{
+"t": 47.62,
+"k": "whoosh",
+"what": "arc sweeps"
+},
+{
+"t": 48.32,
+"k": "slam",
+"what": "4.5 mo"
+},
+{
+"t": 49.52,
+"k": "counter",
+"what": "96 life ticks",
+"dur": 1.05
+},
+{
+"t": 50.57,
+"k": "slam",
+"what": "96 lands"
+},
+{
+"t": 51.34,
+"k": "zap_link",
+"what": "magnifier on last tick"
+},
+{
+"t": 52.46,
+"k": "tick",
+"what": "4.5-month wedge"
+},
+{
+"t": 52.96,
+"k": "pop",
+"what": "4.5 mo"
+},
+{
+"t": 53.88,
+"k": "pop",
+"what": "4.5 mo pulses"
+},
+{
+"t": 55.65,
+"k": "reveal",
+"what": "trade + receipt"
+},
+{
+"t": 56.55,
+"k": "crash",
+"what": "trade struck"
+},
+{
+"t": 57.94,
+"k": "stamp",
+"what": "receipt stamp"
+},
+{
+"t": 59.23,
+"k": "reveal",
+"what": "5 ways"
+},
+{
+"t": 61.07,
+"k": "pop",
+"what": "ladder l1"
+},
+{
+"t": 62.34,
+"k": "pop",
+"what": "ladder l2"
+},
+{
+"t": 64.14,
+"k": "pop",
+"what": "ladder l3"
+},
+{
+"t": 65.48,
+"k": "pop",
+"what": "ladder l4"
+},
+{
+"t": 67.0,
+"k": "pop",
+"what": "ladder l5"
+},
+{
+"t": 69.67,
+"k": "pop",
+"what": "only 1 of 5"
+},
+{
+"t": 72.11,
+"k": "pop",
+"what": "ring 5 pulse"
+},
+{
+"t": 73.63,
+"k": "reveal",
+"what": "? catch"
+}
+]

@@ -1,0 +1,24 @@
+import React from "react";
+import { Act } from "./index";
+import CUES from "../cues.json";
+import { PieCut, SignAbs, CorrCloud, OneZero, Markets8, NumLine, ZeroRing, LLNFunnel, GrinoldLattice, LogLog, Separate, CostLaw } from "../figs/A08";
+const WORDS = (CUES as unknown as Record<string, { words: [number, string][] }>)["08_direction"].words;
+const wt = (w: string, after: number) => (WORDS.find((x) => x[0] >= after && x[1].toLowerCase().startsWith(w)) ?? [after])[0];
+// 08_direction — cues: two which way far money corr one zero eight range plus nothing clue grinold law sqrt simons tiny but hold costs
+export const A08: Act = { id: "08_direction", build: (c) => {
+  const e = c("eight"); const mk = [wt("nasdaq", e), wt("p,", e), wt("dow", e), wt("russell", e), wt("oil", e), wt("gold", e), wt("euro", e), wt("yen", e)];
+  return [
+    { at: 0, native: true, el: (t) => <PieCut t={t} /> },
+    { at: c("which"), native: true, el: (t) => <SignAbs t={t} beats={[c("way") - c("which"), c("far") - c("which"), c("money") - c("which")]} /> },
+    { at: c("corr"), native: true, el: (t) => <CorrCloud t={t} /> },
+    { at: c("one"), native: true, el: (t) => <OneZero t={t} beats={[c("zero") - c("one")]} /> },
+    { at: c("eight"), native: true, el: (t) => <Markets8 t={t} beats={mk.map((x) => x - e)} /> },
+    { at: c("range"), native: true, el: (t) => <NumLine t={t} beats={[c("plus") - c("range")]} /> },
+    { at: c("nothing"), native: true, el: (t) => <ZeroRing t={t} beats={[c("clue") - c("nothing")]} /> },
+    { at: c("grinold"), native: true, el: (t) => <LLNFunnel t={t} /> },
+    { at: c("law"), native: true, el: (t) => <GrinoldLattice t={t} /> },
+    { at: c("sqrt"), native: true, el: (t) => <LogLog t={t} /> },
+    { at: c("simons"), native: true, el: (t) => <Separate t={t} beats={[c("tiny") - c("simons")]} /> },
+    { at: c("but"), native: true, el: (t) => <CostLaw t={t} beats={[c("hold") - c("but"), c("costs") - c("but")]} /> },
+  ];
+} };

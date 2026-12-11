@@ -1,0 +1,281 @@
+[
+{
+"t": 0.05,
+"k": "reveal",
+"what": "Druckenmiller field + badge"
+},
+{
+"t": 1.72,
+"k": "counter",
+"what": "24% counts",
+"dur": 1.49
+},
+{
+"t": 3.21,
+"k": "slam",
+"what": "24% lands"
+},
+{
+"t": 5.23,
+"k": "transition",
+"what": "growth chart"
+},
+{
+"t": 5.76,
+"k": "cash",
+"what": "8.4x lands"
+},
+{
+"t": 8.0,
+"k": "counter",
+"what": "index counts",
+"dur": 0.67
+},
+{
+"t": 8.67,
+"k": "pill_down",
+"what": "3.6x lands"
+},
+{
+"t": 9.27,
+"k": "transition",
+"what": "200 random copies"
+},
+{
+"t": 10.84,
+"k": "big_reveal",
+"what": "1% mint dots"
+},
+{
+"t": 13.46,
+"k": "pop",
+"what": "coin appears"
+},
+{
+"t": 14.38,
+"k": "flip",
+"what": "coin lands"
+},
+{
+"t": 14.77,
+"k": "zap_link",
+"what": "coin struck"
+},
+{
+"t": 15.14,
+"k": "transition",
+"what": "bars vs S&P"
+},
+{
+"t": 16.78,
+"k": "pill_up",
+"what": "Singer 20.2%"
+},
+{
+"t": 18.73,
+"k": "pill_up",
+"what": "Wood 19.2%"
+},
+{
+"t": 18.73,
+"k": "pop",
+"what": "ARK logo"
+},
+{
+"t": 19.92,
+"k": "stamp",
+"what": "remember ring"
+},
+{
+"t": 21.86,
+"k": "big_reveal",
+"what": "Burry node lit"
+},
+{
+"t": 22.24,
+"k": "pill_up",
+"what": "best of 25"
+},
+{
+"t": 24.86,
+"k": "counter",
+"what": "29% counts",
+"dur": 0.9
+},
+{
+"t": 25.75,
+"k": "slam",
+"what": "29% lands"
+},
+{
+"t": 27.32,
+"k": "transition",
+"what": "Burry growth"
+},
+{
+"t": 28.0,
+"k": "cash",
+"what": "10.6x lands"
+},
+{
+"t": 29.75,
+"k": "counter",
+"what": "market counts",
+"dur": 0.49
+},
+{
+"t": 30.24,
+"k": "pill_down",
+"what": "3.1x lands"
+},
+{
+"t": 31.66,
+"k": "big_reveal",
+"what": "1 coral dot"
+},
+{
+"t": 33.23,
+"k": "slam",
+"what": "1 in 200"
+},
+{
+"t": 34.47,
+"k": "transition",
+"what": "GameStop chart"
+},
+{
+"t": 36.19,
+"k": "reveal",
+"what": "Burry owns band"
+},
+{
+"t": 39.38,
+"k": "pill_up",
+"what": "value stock pill"
+},
+{
+"t": 42.32,
+"k": "whoosh",
+"what": "Aug 2020 receipt"
+},
+{
+"t": 45.09,
+"k": "pop",
+"what": "buy marker"
+},
+{
+"t": 46.58,
+"k": "cash",
+"what": "$4.63"
+},
+{
+"t": 49.35,
+"k": "crash",
+"what": "Q4 2020 band"
+},
+{
+"t": 52.29,
+"k": "tick",
+"what": "filing lag clock"
+},
+{
+"t": 55.44,
+"k": "stamp",
+"what": "Feb 2021"
+},
+{
+"t": 56.72,
+"k": "pop",
+"what": "Jan 2021"
+},
+{
+"t": 59.63,
+"k": "pill_up",
+"what": "still holding"
+},
+{
+"t": 60.12,
+"k": "whoosh",
+"what": "squeeze spike"
+},
+{
+"t": 61.29,
+"k": "big_reveal",
+"what": "spike rays"
+},
+{
+"t": 63.93,
+"k": "pop",
+"what": "sell marker"
+},
+{
+"t": 64.53,
+"k": "cash",
+"what": "$45.94"
+},
+{
+"t": 66.17,
+"k": "slam",
+"what": "9.9x"
+},
+{
+"t": 68.32,
+"k": "transition",
+"what": "Burry vs copier"
+},
+{
+"t": 69.13,
+"k": "pill_up",
+"what": "research"
+},
+{
+"t": 70.06,
+"k": "zap_link",
+"what": "sold early"
+},
+{
+"t": 71.78,
+"k": "pop",
+"what": "Z z z"
+},
+{
+"t": 72.83,
+"k": "cash",
+"what": "copier 9.9x"
+},
+{
+"t": 73.87,
+"k": "transition",
+"what": "work vs reward dials"
+},
+{
+"t": 76.02,
+"k": "pill_up",
+"what": "less work"
+},
+{
+"t": 78.14,
+"k": "stamp",
+"what": "2% management"
+},
+{
+"t": 78.61,
+"k": "transition",
+"what": "four winners lit"
+},
+{
+"t": 81.08,
+"k": "zap_link",
+"what": "links converge"
+},
+{
+"t": 81.45,
+"k": "pill_up",
+"what": "copy the winners"
+},
+{
+"t": 82.2,
+"k": "reveal",
+"what": "question mark"
+}
+]

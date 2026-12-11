@@ -1,0 +1,247 @@
+[
+{
+"t": 0,
+"k": "transition",
+"what": "ladder copy 5"
+},
+{
+"t": 0.3,
+"k": "tick",
+"what": "crowd dots orbit"
+},
+{
+"t": 3.61,
+"k": "reveal",
+"what": "10 slots appear"
+},
+{
+"t": 3.71,
+"k": "counter",
+"what": "10 stocks",
+"dur": 0.3
+},
+{
+"t": 4.36,
+"k": "zap_link",
+"what": "25 links converge"
+},
+{
+"t": 5.41,
+"k": "pop",
+"what": "slots fill"
+},
+{
+"t": 6.33,
+"k": "whoosh",
+"what": "equal weight arcs"
+},
+{
+"t": 7.0,
+"k": "reveal",
+"what": "46-day clock"
+},
+{
+"t": 7.3,
+"k": "counter",
+"what": "46 days",
+"dur": 0.8
+},
+{
+"t": 8.55,
+"k": "pill_up",
+"what": "after quarter end"
+},
+{
+"t": 10.32,
+"k": "transition",
+"what": "consensus badge + ?"
+},
+{
+"t": 11.44,
+"k": "big_reveal",
+"what": "21.9% bar grows"
+},
+{
+"t": 11.44,
+"k": "counter",
+"what": "21.9%",
+"dur": 0.7
+},
+{
+"t": 13.9,
+"k": "reveal",
+"what": "S&P 13.7% bar"
+},
+{
+"t": 16.3,
+"k": "sparkle",
+"what": "huge rays"
+},
+{
+"t": 17.24,
+"k": "transition",
+"what": "10-slot ring"
+},
+{
+"t": 18.74,
+"k": "pop",
+"what": "alphabet"
+},
+{
+"t": 19.6,
+"k": "pop",
+"what": "amazon"
+},
+{
+"t": 20.8,
+"k": "pop",
+"what": "microsoft"
+},
+{
+"t": 21.81,
+"k": "pop",
+"what": "meta"
+},
+{
+"t": 22.22,
+"k": "pop",
+"what": "nvidia"
+},
+{
+"t": 23.12,
+"k": "pop",
+"what": "tsmc"
+},
+{
+"t": 24.77,
+"k": "zap_link",
+"what": "big tech links"
+},
+{
+"t": 25.98,
+"k": "slam",
+"what": "Nasdaq logo"
+},
+{
+"t": 27.33,
+"k": "reveal",
+"what": "Nasdaq 20.7% bar"
+},
+{
+"t": 29.65,
+"k": "transition",
+"what": "timeline since 2021"
+},
+{
+"t": 29.97,
+"k": "pill_up",
+"what": "since Aug 2021"
+},
+{
+"t": 32.19,
+"k": "pill_down",
+"what": "list 14.0% bar"
+},
+{
+"t": 35.63,
+"k": "reveal",
+"what": "Nasdaq 14.8% bar"
+},
+{
+"t": 37.01,
+"k": "transition",
+"what": "field of 25"
+},
+{
+"t": 37.01,
+"k": "counter",
+"what": "25",
+"dur": 0.5
+},
+{
+"t": 38.03,
+"k": "pill_up",
+"what": "sharpest minds"
+},
+{
+"t": 40.17,
+"k": "cash",
+"what": "fees stream gold"
+},
+{
+"t": 40.65,
+"k": "pill_up",
+"what": "billions in fees"
+},
+{
+"t": 41.87,
+"k": "transition",
+"what": "consensus badge"
+},
+{
+"t": 42.24,
+"k": "pop",
+"what": "badge pulse"
+},
+{
+"t": 43.35,
+"k": "zap_link",
+"what": "= Nasdaq 100"
+},
+{
+"t": 44.94,
+"k": "whoosh",
+"what": "delivery race"
+},
+{
+"t": 45.78,
+"k": "pill_down",
+"what": "+46 days"
+},
+{
+"t": 46.51,
+"k": "transition",
+"what": "slot ring"
+},
+{
+"t": 46.51,
+"k": "pop",
+"what": "fun fact"
+},
+{
+"t": 47.75,
+"k": "reveal",
+"what": "slot #9 gold"
+},
+{
+"t": 49.17,
+"k": "big_reveal",
+"what": "SpaceX"
+},
+{
+"t": 50.02,
+"k": "zap_link",
+"what": "7 nodes link"
+},
+{
+"t": 50.22,
+"k": "counter",
+"what": "7",
+"dur": 0.5
+},
+{
+"t": 50.83,
+"k": "pop",
+"what": "/ 25"
+},
+{
+"t": 52.98,
+"k": "transition",
+"what": "big ?"
+},
+{
+"t": 53.62,
+"k": "zap_link",
+"what": "field converges"
+}
+]

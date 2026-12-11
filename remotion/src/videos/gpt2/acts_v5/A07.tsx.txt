@@ -1,0 +1,15 @@
+import React from "react";
+import { Act } from "./index";
+import { Lorenz, Stack, Rule30, Pipeline, Funds, Convex, Lever2, Homework, LinkDown } from "../figs/A07";
+// 07_cta — cues: lesson notpred stack rules founder built agent funds filter asym lev homework read desc
+export const A07: Act = { id: "07_cta", build: (c) => { const d = (a: string, b: string) => c(b) - c(a); return [
+  { at: 0, native: true, el: (t) => <Lorenz t={t} b={[c("notpred")]} /> },
+  { at: c("stack"), native: true, el: (t) => <Stack t={t} /> },
+  { at: c("rules"), native: true, el: (t) => <Rule30 t={t} b={[d("rules", "founder")]} /> },
+  { at: c("built"), native: true, el: (t) => <Pipeline t={t} b={[d("built", "agent")]} /> },
+  { at: c("funds"), native: true, el: (t) => <Funds t={t} b={[d("funds", "filter")]} /> },
+  { at: c("asym"), native: true, el: (t) => <Convex t={t} /> },
+  { at: c("lev"), native: true, el: (t) => <Lever2 t={t} /> },
+  { at: c("homework"), native: true, el: (t) => <Homework t={t} b={[d("homework", "read")]} /> },
+  { at: c("desc"), native: true, el: (t) => <LinkDown t={t} /> },
+]; } };

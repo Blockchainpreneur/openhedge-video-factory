@@ -1,0 +1,1538 @@
+{
+ "asmr_click_ceramic": {
+  "kind": "hit",
+  "dur": 0.096,
+  "desc": "ceramic tile click",
+  "use": "tiles or cards stacking, counters stepping",
+  "prompt": "small ceramic tile placed down on a ceramic surface, clean high click, tactile ASMR, very short",
+  "picked": "asmr_click_ceramic_t1.mp3",
+  "scores": {
+   "asmr_click_ceramic_t0.mp3": 0.6627,
+   "asmr_click_ceramic_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.02,
+   "peak_pos": 0.29,
+   "crest_db": 19.7,
+   "active_s": 0.096,
+   "onsets": 0,
+   "tonal_db": 32.6,
+   "slope": -0.86,
+   "clip": 0.0,
+   "lead_s": 0.066
+  }
+ },
+ "asmr_roll_marble": {
+  "kind": "whoosh",
+  "dur": 1.246,
+  "desc": "marble roll and stop",
+  "use": "a sphere rolls into place, loops settling",
+  "prompt": "a single glass marble rolling across a smooth wooden surface and stopping softly, close ASMR detail",
+  "picked": "asmr_roll_marble_t0.mp3",
+  "scores": {
+   "asmr_roll_marble_t0.mp3": 0.9144,
+   "asmr_roll_marble_t1.mp3": 0.6857
+  },
+  "metrics": {
+   "score": 0.9144,
+   "attack_s": 0.69,
+   "peak_pos": 0.57,
+   "crest_db": 20.9,
+   "active_s": 1.246,
+   "onsets": 14,
+   "tonal_db": 27.7,
+   "slope": -0.43,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "asmr_slide_marble": {
+  "kind": "whoosh",
+  "dur": 0.649,
+  "desc": "stone slide on marble",
+  "use": "an object glides across the frame, panel hand-offs",
+  "prompt": "smooth polished stone sliding across a marble tabletop, soft continuous friction, close-miked ASMR, ends cleanly",
+  "picked": "asmr_slide_marble_t0.mp3",
+  "scores": {
+   "asmr_slide_marble_t0.mp3": 0.5,
+   "asmr_slide_marble_t1.mp3": 0.5
+  },
+  "metrics": {
+   "score": 0.5,
+   "attack_s": 0.2,
+   "peak_pos": 0.32,
+   "crest_db": 26.8,
+   "active_s": 0.649,
+   "onsets": 9,
+   "tonal_db": 29.5,
+   "slope": -0.33,
+   "clip": 0.0,
+   "lead_s": 0.075
+  }
+ },
+ "asmr_snap_magnet": {
+  "kind": "hit",
+  "dur": 0.254,
+  "desc": "magnetic snap",
+  "use": "pieces lock into place, a value snaps into a slot",
+  "prompt": "two small magnetic metal pieces snapping together, satisfying precise click, close ASMR detail, very short",
+  "picked": "asmr_snap_magnet_t0.mp3",
+  "scores": {
+   "asmr_snap_magnet_t0.mp3": 0.6445,
+   "asmr_snap_magnet_t1.mp3": 0.6264
+  },
+  "metrics": {
+   "score": 0.6445,
+   "attack_s": 0.11,
+   "peak_pos": 0.48,
+   "crest_db": 24.4,
+   "active_s": 0.254,
+   "onsets": 4,
+   "tonal_db": 21.1,
+   "slope": 0.34,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "asmr_tap_glass": {
+  "kind": "hit",
+  "dur": 0.096,
+  "desc": "fingertip tap on glass",
+  "use": "a small object or card touches down, a word lands (Reels)",
+  "prompt": "single delicate fingertip tap on a thick glass surface, close-miked ASMR, crisp tiny transient, very short",
+  "picked": "asmr_tap_glass_t0.mp3",
+  "scores": {
+   "asmr_tap_glass_t0.mp3": 1.0,
+   "asmr_tap_glass_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.01,
+   "peak_pos": 0.14,
+   "crest_db": 21.7,
+   "active_s": 0.096,
+   "onsets": 0,
+   "tonal_db": 24.0,
+   "slope": -0.86,
+   "clip": 0.0,
+   "lead_s": 0.086
+  }
+ },
+ "asmr_texture_soft": {
+  "kind": "texture",
+  "dur": 2.48,
+  "desc": "soft sand trickle bed",
+  "use": "quiet tactile bed under a flowing animation, never under long speech",
+  "prompt": "very soft granular texture of fine sand trickling, gentle close ASMR bed, quiet and even, no hits",
+  "picked": "asmr_texture_soft_t0.mp3",
+  "scores": {
+   "asmr_texture_soft_t0.mp3": 1.0,
+   "asmr_texture_soft_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 1.46,
+   "peak_pos": 0.59,
+   "crest_db": 15.9,
+   "active_s": 2.48,
+   "onsets": 30,
+   "tonal_db": 6.2,
+   "slope": -0.27,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "blip_confirm": {
+  "kind": "tonal",
+  "dur": 0.507,
+  "desc": "confirm chime",
+  "use": "a check mark, a condition met",
+  "prompt": "two-note ascending interface confirmation chime, clean and soft",
+  "picked": "blip_confirm_t1.mp3",
+  "scores": {
+   "blip_confirm_t0.mp3": 0.9059,
+   "blip_confirm_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 13.5,
+   "active_s": 0.507,
+   "onsets": 6,
+   "tonal_db": 36.6,
+   "slope": -0.9,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "blip_error": {
+  "kind": "tonal",
+  "dur": 0.43,
+  "desc": "error beep",
+  "use": "a cross, a condition fails",
+  "prompt": "two-note descending interface error buzz beep, short",
+  "picked": "blip_error_t0.mp3",
+  "scores": {
+   "blip_error_t0.mp3": 1.0,
+   "blip_error_t1.mp3": 0.9765
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 15.3,
+   "active_s": 0.43,
+   "onsets": 5,
+   "tonal_db": 23.3,
+   "slope": -0.47,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "blip_ui": {
+  "kind": "tonal",
+  "dur": 0.246,
+  "desc": "UI blip",
+  "use": "cursor, highlight, selection",
+  "prompt": "clean minimal user interface blip, soft sine beep, very short",
+  "picked": "blip_ui_t0.mp3",
+  "scores": {
+   "blip_ui_t0.mp3": 1.0,
+   "blip_ui_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.01,
+   "peak_pos": 0.05,
+   "crest_db": 15.1,
+   "active_s": 0.246,
+   "onsets": 2,
+   "tonal_db": 44.4,
+   "slope": -0.99,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "camera_shutter": {
+  "kind": "hit",
+  "dur": 0.34,
+  "desc": "shutter",
+  "use": "snapshot of a moment, photo or logo appears",
+  "prompt": "single camera shutter snap click",
+  "picked": "camera_shutter_t0.mp3",
+  "scores": {
+   "camera_shutter_t0.mp3": 0.9636,
+   "camera_shutter_t1.mp3": 0.7536
+  },
+  "metrics": {
+   "score": 0.9636,
+   "attack_s": 0.05,
+   "peak_pos": 0.16,
+   "crest_db": 21.7,
+   "active_s": 0.34,
+   "onsets": 4,
+   "tonal_db": 14.5,
+   "slope": -0.17,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "cash_count": {
+  "kind": "texture",
+  "dur": 1.249,
+  "desc": "bill counter",
+  "use": "large dollar amounts, payouts",
+  "prompt": "stack of paper banknotes being counted fast by a bill counter machine",
+  "picked": "cash_count_t1.mp3",
+  "scores": {
+   "cash_count_t0.mp3": 0.8633,
+   "cash_count_t1.mp3": 0.9359
+  },
+  "metrics": {
+   "score": 0.9359,
+   "attack_s": 1.06,
+   "peak_pos": 0.87,
+   "crest_db": 22.7,
+   "active_s": 1.249,
+   "onsets": 16,
+   "tonal_db": 13.1,
+   "slope": 0.07,
+   "clip": 0.0,
+   "lead_s": 0.018
+  }
+ },
+ "cash_register": {
+  "kind": "hit",
+  "dur": 1.2,
+  "desc": "ka-ching",
+  "use": "a profit lands, money made",
+  "prompt": "vintage cash register ka-ching with drawer opening bell",
+  "picked": "cash_register_t0.mp3",
+  "scores": {
+   "cash_register_t0.mp3": 1.0,
+   "cash_register_t1.mp3": 0.797
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 24.2,
+   "active_s": 1.2,
+   "onsets": 3,
+   "tonal_db": 32.6,
+   "slope": -0.98,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "clock_ticking": {
+  "kind": "texture",
+  "dur": 2.968,
+  "desc": "clock ticking",
+  "use": "time pressure, waiting, deadlines",
+  "prompt": "tense clock ticking steadily, close mechanical clock, dry",
+  "picked": "clock_ticking_t1.mp3",
+  "scores": {
+   "clock_ticking_t0.mp3": 0.7919,
+   "clock_ticking_t1.mp3": 0.8093
+  },
+  "metrics": {
+   "score": 0.8093,
+   "attack_s": 0.15,
+   "peak_pos": 0.05,
+   "crest_db": 30.9,
+   "active_s": 2.968,
+   "onsets": 26,
+   "tonal_db": 13.5,
+   "slope": 0.0,
+   "clip": 0.0,
+   "lead_s": 0.032
+  }
+ },
+ "coin_single": {
+  "kind": "hit",
+  "dur": 0.655,
+  "desc": "one coin",
+  "use": "a cent, a small fee, a single trade",
+  "prompt": "single metal coin dropping on a hard table with a short bright ring",
+  "picked": "coin_single_t1.mp3",
+  "scores": {
+   "coin_single_t0.mp3": 0.9455,
+   "coin_single_t1.mp3": 0.9636
+  },
+  "metrics": {
+   "score": 0.9636,
+   "attack_s": 0.05,
+   "peak_pos": 0.08,
+   "crest_db": 24.3,
+   "active_s": 0.655,
+   "onsets": 8,
+   "tonal_db": 19.5,
+   "slope": -0.01,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "coins_pour": {
+  "kind": "texture",
+  "dur": 1.749,
+  "desc": "coins pouring",
+  "use": "compounding, money accumulating",
+  "prompt": "pile of coins pouring and scattering onto a table, rich metallic jingle",
+  "picked": "coins_pour_t1.mp3",
+  "scores": {
+   "coins_pour_t0.mp3": 0.9289,
+   "coins_pour_t1.mp3": 0.9475
+  },
+  "metrics": {
+   "score": 0.9475,
+   "attack_s": 1.21,
+   "peak_pos": 0.7,
+   "crest_db": 18.1,
+   "active_s": 1.749,
+   "onsets": 24,
+   "tonal_db": 13.8,
+   "slope": -0.34,
+   "clip": 0.0,
+   "lead_s": 0.013
+  }
+ },
+ "counter_roll": {
+  "kind": "texture",
+  "dur": 2.0,
+  "desc": "split-flap roll",
+  "use": "big numbers spinning up (fixed length)",
+  "prompt": "fast mechanical counter rolling, rapid clicking split-flap digits spinning",
+  "picked": "counter_roll_t1.mp3",
+  "scores": {
+   "counter_roll_t0.mp3": 0.7434,
+   "counter_roll_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.72,
+   "peak_pos": 0.36,
+   "crest_db": 16.3,
+   "active_s": 2.0,
+   "onsets": 29,
+   "tonal_db": 29.8,
+   "slope": -0.09,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "data_scan": {
+  "kind": "texture",
+  "dur": 2.0,
+  "desc": "scanner sweep",
+  "use": "searching wallets, scanning a chart",
+  "prompt": "scanning beam sweep, electronic scanner hum with fine digital chatter",
+  "picked": "data_scan_t1.mp3",
+  "scores": {
+   "data_scan_t0.mp3": 0.8215,
+   "data_scan_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 1.22,
+   "peak_pos": 0.62,
+   "crest_db": 18.3,
+   "active_s": 2.0,
+   "onsets": 10,
+   "tonal_db": 22.9,
+   "slope": -0.82,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "data_stream": {
+  "kind": "texture",
+  "dur": 3.0,
+  "desc": "data stream",
+  "use": "backtests running, signals flowing, data rain",
+  "prompt": "fast computer data stream, rapid beeping and processing chirps, futuristic terminal",
+  "picked": "data_stream_t0.mp3",
+  "scores": {
+   "data_stream_t0.mp3": 1.0,
+   "data_stream_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 2.71,
+   "peak_pos": 0.91,
+   "crest_db": 16.1,
+   "active_s": 3.0,
+   "onsets": 38,
+   "tonal_db": 17.6,
+   "slope": 0.03,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "ding_low": {
+  "kind": "tonal",
+  "dur": 2.0,
+  "desc": "low bell",
+  "use": "serious reveal, weighty truth",
+  "prompt": "deep low tubular bell hit, solemn and resonant",
+  "picked": "ding_low_t1.mp3",
+  "scores": {
+   "ding_low_t0.mp3": 0.9059,
+   "ding_low_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.02,
+   "peak_pos": 0.01,
+   "crest_db": 16.5,
+   "active_s": 2.0,
+   "onsets": 15,
+   "tonal_db": 45.9,
+   "slope": -0.98,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "ding_reveal": {
+  "kind": "tonal",
+  "dur": 1.48,
+  "desc": "reveal ding",
+  "use": "the answer, the hero number",
+  "prompt": "bright crystal bell ding, clear reveal chime with sparkling shimmer tail",
+  "picked": "ding_reveal_t0.mp3",
+  "scores": {
+   "ding_reveal_t0.mp3": 1.0,
+   "ding_reveal_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 19.8,
+   "active_s": 1.48,
+   "onsets": 6,
+   "tonal_db": 39.1,
+   "slope": -0.99,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "ding_soft": {
+  "kind": "tonal",
+  "dur": 1.2,
+  "desc": "soft ding",
+  "use": "end of a counter roll, small win",
+  "prompt": "soft glass bell ding, gentle and short",
+  "picked": "ding_soft_t1.mp3",
+  "scores": {
+   "ding_soft_t0.mp3": 0.9765,
+   "ding_soft_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 23.7,
+   "active_s": 1.2,
+   "onsets": 1,
+   "tonal_db": 41.4,
+   "slope": -0.95,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "ding_sparkle": {
+  "kind": "tonal",
+  "dur": 1.48,
+  "desc": "sparkle",
+  "use": "the hero/winner, the '?' becomes '!'",
+  "prompt": "magical sparkle shimmer with bright glockenspiel ding, twinkling",
+  "picked": "ding_sparkle_t0.mp3",
+  "scores": {
+   "ding_sparkle_t0.mp3": 1.0,
+   "ding_sparkle_t1.mp3": 0.9529
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 24.4,
+   "active_s": 1.48,
+   "onsets": 7,
+   "tonal_db": 40.9,
+   "slope": -0.92,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "drone_dark": {
+  "kind": "texture",
+  "dur": 4.0,
+  "desc": "dark drone",
+  "use": "villain appears, crash aftermath",
+  "prompt": "dark ominous low drone with subtle metallic overtones, evolving",
+  "picked": "drone_dark_t1.mp3",
+  "scores": {
+   "drone_dark_t0.mp3": 0.9649,
+   "drone_dark_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.67,
+   "peak_pos": 0.17,
+   "crest_db": 12.2,
+   "active_s": 4.0,
+   "onsets": 61,
+   "tonal_db": 46.5,
+   "slope": -0.21,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "drop_bass": {
+  "kind": "hit",
+  "dur": 2.0,
+  "desc": "bass drop down",
+  "use": "price falls, value collapses",
+  "prompt": "instant bass hit at full power that immediately sweeps downward in pitch and fades out, no build-up",
+  "picked": "drop_bass_t0.mp3",
+  "scores": {
+   "drop_bass_t0.mp3": 0.1131,
+   "drop_bass_t1.mp3": 0.1063
+  },
+  "metrics": {
+   "score": 0.1131,
+   "attack_s": 0.62,
+   "peak_pos": 0.31,
+   "crest_db": 3.5,
+   "active_s": 2.0,
+   "onsets": 24,
+   "tonal_db": 51.0,
+   "slope": -0.61,
+   "clip": 1e-05,
+   "lead_s": 0.0
+  }
+ },
+ "drop_tapestop": {
+  "kind": "hit",
+  "dur": 1.195,
+  "desc": "tape stop",
+  "use": "a stop, the music dies, record scratch moment",
+  "prompt": "tape stop effect, sound slowing down and pitching down to a halt",
+  "picked": "drop_tapestop_t1.mp3",
+  "scores": {
+   "drop_tapestop_t0.mp3": 0.3776,
+   "drop_tapestop_t1.mp3": 0.8545
+  },
+  "metrics": {
+   "score": 0.8545,
+   "attack_s": 0.11,
+   "peak_pos": 0.09,
+   "crest_db": 11.2,
+   "active_s": 1.195,
+   "onsets": 12,
+   "tonal_db": 42.5,
+   "slope": -0.6,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "gavel": {
+  "kind": "hit",
+  "dur": 1.0,
+  "desc": "gavel",
+  "use": "a rule, a decision, final answer",
+  "prompt": "single wooden gavel strike on a sound block, sharp courtroom knock",
+  "picked": "gavel_t0.mp3",
+  "scores": {
+   "gavel_t0.mp3": 1.0,
+   "gavel_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.01,
+   "peak_pos": 0.01,
+   "crest_db": 21.2,
+   "active_s": 1.0,
+   "onsets": 10,
+   "tonal_db": 41.5,
+   "slope": -0.72,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "glass_crack": {
+  "kind": "hit",
+  "dur": 0.897,
+  "desc": "glass crack",
+  "use": "first doubt, a crack in a strategy",
+  "prompt": "glass cracking slowly under pressure, sharp crackle, no shatter",
+  "picked": "glass_crack_t0.mp3",
+  "scores": {
+   "glass_crack_t0.mp3": 0.3895,
+   "glass_crack_t1.mp3": 0.385
+  },
+  "metrics": {
+   "score": 0.3895,
+   "attack_s": 0.6,
+   "peak_pos": 0.69,
+   "crest_db": 27.1,
+   "active_s": 0.897,
+   "onsets": 11,
+   "tonal_db": 12.3,
+   "slope": -0.31,
+   "clip": 2e-05,
+   "lead_s": 0.0
+  }
+ },
+ "glass_crash": {
+  "kind": "hit",
+  "dur": 2.0,
+  "desc": "glass shatter",
+  "use": "illusion breaks, bubble pops, big loss",
+  "prompt": "glass window shattering, sharp crash with shards falling",
+  "picked": "glass_crash_t1.mp3",
+  "scores": {
+   "glass_crash_t0.mp3": 0.5973,
+   "glass_crash_t1.mp3": 0.9975
+  },
+  "metrics": {
+   "score": 0.9975,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 16.9,
+   "active_s": 2.0,
+   "onsets": 14,
+   "tonal_db": 13.3,
+   "slope": -0.95,
+   "clip": 0.00012,
+   "lead_s": 0.0
+  }
+ },
+ "glitch_down": {
+  "kind": "hit",
+  "dur": 1.2,
+  "desc": "glitch crash down",
+  "use": "a crash, equity collapses",
+  "prompt": "digital glitch crash with pitch falling down, system failure powering down",
+  "picked": "glitch_down_t1.mp3",
+  "scores": {
+   "glitch_down_t0.mp3": 0.3649,
+   "glitch_down_t1.mp3": 0.5722
+  },
+  "metrics": {
+   "score": 0.5722,
+   "attack_s": 0.3,
+   "peak_pos": 0.25,
+   "crest_db": 11.8,
+   "active_s": 1.2,
+   "onsets": 12,
+   "tonal_db": 39.8,
+   "slope": -0.71,
+   "clip": 0.00139,
+   "lead_s": 0.0
+  }
+ },
+ "glitch_short": {
+  "kind": "hit",
+  "dur": 0.6,
+  "desc": "glitch burst",
+  "use": "error, broken signal, a model fails",
+  "prompt": "short digital glitch stutter, data corruption burst, harsh electronic",
+  "picked": "glitch_short_t0.mp3",
+  "scores": {
+   "glitch_short_t0.mp3": 0.9451,
+   "glitch_short_t1.mp3": 0.8356
+  },
+  "metrics": {
+   "score": 0.9451,
+   "attack_s": 0.06,
+   "peak_pos": 0.1,
+   "crest_db": 15.6,
+   "active_s": 0.6,
+   "onsets": 6,
+   "tonal_db": 14.8,
+   "slope": -0.56,
+   "clip": 2e-05,
+   "lead_s": 0.0
+  }
+ },
+ "heartbeat": {
+  "kind": "texture",
+  "dur": 3.0,
+  "desc": "heartbeat",
+  "use": "suspense before an outcome",
+  "prompt": "slow deep heartbeat thumping, tense cinematic pulse, low",
+  "picked": "heartbeat_t0.mp3",
+  "scores": {
+   "heartbeat_t0.mp3": 0.7852,
+   "heartbeat_t1.mp3": 0.6764
+  },
+  "metrics": {
+   "score": 0.7852,
+   "attack_s": 0.24,
+   "peak_pos": 0.08,
+   "crest_db": 16.8,
+   "active_s": 3.0,
+   "onsets": 8,
+   "tonal_db": 48.8,
+   "slope": -0.96,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "ice_crack": {
+  "kind": "hit",
+  "dur": 1.049,
+  "desc": "deep crack",
+  "use": "a support line breaks",
+  "prompt": "thick ice cracking with a deep resonant snap",
+  "picked": "ice_crack_t1.mp3",
+  "scores": {
+   "ice_crack_t0.mp3": 0.3826,
+   "ice_crack_t1.mp3": 0.6665
+  },
+  "metrics": {
+   "score": 0.6665,
+   "attack_s": 0.21,
+   "peak_pos": 0.21,
+   "crest_db": 25.3,
+   "active_s": 1.049,
+   "onsets": 14,
+   "tonal_db": 20.9,
+   "slope": -0.77,
+   "clip": 0.00031,
+   "lead_s": 0.0
+  }
+ },
+ "impact_heavy": {
+  "kind": "hit",
+  "dur": 2.0,
+  "desc": "big trailer hit",
+  "use": "a giant number slams in, act-ending punchline",
+  "prompt": "heavy cinematic trailer impact hit, huge low punch with metallic transient and short boom tail",
+  "picked": "impact_heavy_t1.mp3",
+  "scores": {
+   "impact_heavy_t0.mp3": 0.5977,
+   "impact_heavy_t1.mp3": 0.9017
+  },
+  "metrics": {
+   "score": 0.9017,
+   "attack_s": 0.08,
+   "peak_pos": 0.04,
+   "crest_db": 13.0,
+   "active_s": 2.0,
+   "onsets": 6,
+   "tonal_db": 45.0,
+   "slope": -0.98,
+   "clip": 0.00037,
+   "lead_s": 0.0
+  }
+ },
+ "impact_metal": {
+  "kind": "hit",
+  "dur": 1.48,
+  "desc": "metal clang",
+  "use": "a wall/limit is hit, a lock closes",
+  "prompt": "sharp metallic impact clang, steel plate struck hard, bright transient with short ring",
+  "picked": "impact_metal_t0.mp3",
+  "scores": {
+   "impact_metal_t0.mp3": 1.0,
+   "impact_metal_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 26.7,
+   "active_s": 1.48,
+   "onsets": 2,
+   "tonal_db": 32.1,
+   "slope": -0.93,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "impact_punch": {
+  "kind": "hit",
+  "dur": 0.8,
+  "desc": "short punch",
+  "use": "fast cuts, each item of a list landing",
+  "prompt": "tight punchy designed hit, kick drum and snap layered, very short and dry",
+  "picked": "impact_punch_t0.mp3",
+  "scores": {
+   "impact_punch_t0.mp3": 1.0,
+   "impact_punch_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 18.8,
+   "active_s": 0.8,
+   "onsets": 0,
+   "tonal_db": 45.9,
+   "slope": -0.91,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "impact_soft": {
+  "kind": "hit",
+  "dur": 1.2,
+  "desc": "gentle low thump",
+  "use": "a figure or chart landing, small reveals",
+  "prompt": "soft muffled cinematic impact, felt mallet on a large drum, short warm low thump",
+  "picked": "impact_soft_t0.mp3",
+  "scores": {
+   "impact_soft_t0.mp3": 1.0,
+   "impact_soft_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.03,
+   "peak_pos": 0.03,
+   "crest_db": 15.5,
+   "active_s": 1.2,
+   "onsets": 18,
+   "tonal_db": 46.1,
+   "slope": -0.95,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "impact_sub": {
+  "kind": "hit",
+  "dur": 2.0,
+  "desc": "pure sub boom",
+  "use": "layer under heavy hits, finale drops",
+  "prompt": "instant deep sub bass boom hit that starts immediately at full power, sine sub bass, smooth decay, no build-up",
+  "picked": "impact_sub_t1.mp3",
+  "scores": {
+   "impact_sub_t0.mp3": 0.09,
+   "impact_sub_t1.mp3": 0.5262
+  },
+  "metrics": {
+   "score": 0.5262,
+   "attack_s": 0.19,
+   "peak_pos": 0.1,
+   "crest_db": 5.7,
+   "active_s": 2.0,
+   "onsets": 13,
+   "tonal_db": 51.3,
+   "slope": -0.82,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "impact_tail": {
+  "kind": "hit",
+  "dur": 2.355,
+  "desc": "reverb tail only",
+  "use": "layer after an impact for size",
+  "prompt": "distant cinematic boom tail, airy reverberant rumble fading out slowly, no attack",
+  "picked": "impact_tail_t0.mp3",
+  "scores": {
+   "impact_tail_t0.mp3": 0.6545,
+   "impact_tail_t1.mp3": 0.6545
+  },
+  "metrics": {
+   "score": 0.6545,
+   "attack_s": 0.22,
+   "peak_pos": 0.09,
+   "crest_db": 16.9,
+   "active_s": 2.355,
+   "onsets": 33,
+   "tonal_db": 48.3,
+   "slope": -0.95,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "laser_zap": {
+  "kind": "hit",
+  "dur": 0.6,
+  "desc": "zap",
+  "use": "a line draws/connects, a signal fires",
+  "prompt": "short sci-fi laser zap, bright electric snap",
+  "picked": "laser_zap_t1.mp3",
+  "scores": {
+   "laser_zap_t0.mp3": 0.9909,
+   "laser_zap_t1.mp3": 0.9992
+  },
+  "metrics": {
+   "score": 0.9992,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 18.3,
+   "active_s": 0.6,
+   "onsets": 3,
+   "tonal_db": 21.5,
+   "slope": -0.98,
+   "clip": 4e-05,
+   "lead_s": 0.0
+  }
+ },
+ "paper_slide": {
+  "kind": "whoosh",
+  "dur": 0.678,
+  "desc": "paper slide",
+  "use": "a paper/study card slides in",
+  "prompt": "sheet of paper sliding quickly across a desk",
+  "picked": "paper_slide_t0.mp3",
+  "scores": {
+   "paper_slide_t0.mp3": 1.0,
+   "paper_slide_t1.mp3": 0.9614
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.51,
+   "peak_pos": 0.78,
+   "crest_db": 14.7,
+   "active_s": 0.678,
+   "onsets": 9,
+   "tonal_db": 9.7,
+   "slope": -0.41,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "pluck_down": {
+  "kind": "tonal",
+  "dur": 0.6,
+  "desc": "dark pluck",
+  "use": "negative pill, coral value appears",
+  "prompt": "single low muted pizzicato pluck note, dark and short",
+  "picked": "pluck_down_t0.mp3",
+  "scores": {
+   "pluck_down_t0.mp3": 1.0,
+   "pluck_down_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 13.0,
+   "active_s": 0.6,
+   "onsets": 9,
+   "tonal_db": 51.8,
+   "slope": -0.96,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "pluck_up": {
+  "kind": "tonal",
+  "dur": 0.372,
+  "desc": "marimba pluck",
+  "use": "positive pill, mint value appears",
+  "prompt": "single bright marimba pluck note, short and woody, cheerful",
+  "picked": "pluck_up_t0.mp3",
+  "scores": {
+   "pluck_up_t0.mp3": 1.0,
+   "pluck_up_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.01,
+   "peak_pos": 0.03,
+   "crest_db": 13.4,
+   "active_s": 0.372,
+   "onsets": 2,
+   "tonal_db": 50.6,
+   "slope": -1.0,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "pop": {
+  "kind": "hit",
+  "dur": 0.165,
+  "desc": "round pop",
+  "use": "a pill or label pops in",
+  "prompt": "single cute bubble pop, short round mouth pop",
+  "picked": "pop_t0.mp3",
+  "scores": {
+   "pop_t0.mp3": 1.0,
+   "pop_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.02,
+   "peak_pos": 0.14,
+   "crest_db": 15.9,
+   "active_s": 0.165,
+   "onsets": 0,
+   "tonal_db": 32.4,
+   "slope": -0.89,
+   "clip": 0.0,
+   "lead_s": 0.046
+  }
+ },
+ "pop_bubble_multi": {
+  "kind": "texture",
+  "dur": 0.989,
+  "desc": "pop sequence",
+  "use": "several dots or items appearing in a row",
+  "prompt": "quick sequence of four small bubble pops in rhythm",
+  "picked": "pop_bubble_multi_t0.mp3",
+  "scores": {
+   "pop_bubble_multi_t0.mp3": 0.7703,
+   "pop_bubble_multi_t1.mp3": 0.2063
+  },
+  "metrics": {
+   "score": 0.7703,
+   "attack_s": 0.16,
+   "peak_pos": 0.17,
+   "crest_db": 18.0,
+   "active_s": 0.989,
+   "onsets": 10,
+   "tonal_db": 28.9,
+   "slope": -0.66,
+   "clip": 1e-05,
+   "lead_s": 0.0
+  }
+ },
+ "record_scratch": {
+  "kind": "hit",
+  "dur": 0.762,
+  "desc": "record scratch",
+  "use": "comic stop, wait-what moment",
+  "prompt": "short vinyl record scratch stop",
+  "picked": "record_scratch_t0.mp3",
+  "scores": {
+   "record_scratch_t0.mp3": 0.375,
+   "record_scratch_t1.mp3": 0.3711
+  },
+  "metrics": {
+   "score": 0.375,
+   "attack_s": 0.52,
+   "peak_pos": 0.7,
+   "crest_db": 10.2,
+   "active_s": 0.762,
+   "onsets": 3,
+   "tonal_db": 36.9,
+   "slope": -0.46,
+   "clip": 0.00075,
+   "lead_s": 0.0
+  }
+ },
+ "riser_1s": {
+  "kind": "riser",
+  "dur": 1.0,
+  "desc": "1 s riser",
+  "use": "right before a pill or number reveal (align end)",
+  "prompt": "one second upward pitch sweep riser, white noise and synth rising steadily in pitch and volume, quiet at the start and loudest at the very end, then cut off",
+  "picked": "riser_1s_t0.mp3",
+  "scores": {
+   "riser_1s_t0.mp3": 0.902,
+   "riser_1s_t1.mp3": 0.3351
+  },
+  "metrics": {
+   "score": 0.902,
+   "attack_s": 0.7,
+   "peak_pos": 0.71,
+   "crest_db": 15.0,
+   "active_s": 1.0,
+   "onsets": 13,
+   "tonal_db": 12.6,
+   "slope": 0.81,
+   "clip": 0.00025,
+   "lead_s": 0.0
+  }
+ },
+ "riser_2s": {
+  "kind": "riser",
+  "dur": 1.881,
+  "desc": "2 s riser",
+  "use": "before a big reveal or act finale (align end)",
+  "prompt": "cinematic tension riser, rising pitch synth swell with white noise and accelerating pulses, builds to a peak and stops",
+  "picked": "riser_2s_t0.mp3",
+  "scores": {
+   "riser_2s_t0.mp3": 0.66,
+   "riser_2s_t1.mp3": 0.0422
+  },
+  "metrics": {
+   "score": 0.66,
+   "attack_s": 1.06,
+   "peak_pos": 0.57,
+   "crest_db": 13.1,
+   "active_s": 1.881,
+   "onsets": 12,
+   "tonal_db": 29.3,
+   "slope": 0.75,
+   "clip": 8e-05,
+   "lead_s": 0.119
+  }
+ },
+ "riser_reverse": {
+  "kind": "riser",
+  "dur": 0.98,
+  "desc": "reverse cymbal",
+  "use": "suck-in before a hit or cut",
+  "prompt": "reverse cymbal swell, reversed crash cymbal building up and cut sharply at the end",
+  "picked": "riser_reverse_t0.mp3",
+  "scores": {
+   "riser_reverse_t0.mp3": 0.8883,
+   "riser_reverse_t1.mp3": 0.8508
+  },
+  "metrics": {
+   "score": 0.8883,
+   "attack_s": 0.92,
+   "peak_pos": 0.97,
+   "crest_db": 15.7,
+   "active_s": 0.98,
+   "onsets": 10,
+   "tonal_db": 12.2,
+   "slope": 0.99,
+   "clip": 0.00031,
+   "lead_s": 0.5
+  }
+ },
+ "riser_tonal": {
+  "kind": "riser",
+  "dur": 2.0,
+  "desc": "musical riser",
+  "use": "before hopeful or winning reveals",
+  "prompt": "tonal string and synth riser, glissando upward in pitch, growing intensity, stops at the peak",
+  "picked": "riser_tonal_t0.mp3",
+  "scores": {
+   "riser_tonal_t0.mp3": 0.9416,
+   "riser_tonal_t1.mp3": 0.8346
+  },
+  "metrics": {
+   "score": 0.9416,
+   "attack_s": 1.38,
+   "peak_pos": 0.7,
+   "crest_db": 13.4,
+   "active_s": 2.0,
+   "onsets": 31,
+   "tonal_db": 13.4,
+   "slope": 0.88,
+   "clip": 2e-05,
+   "lead_s": 0.0
+  }
+ },
+ "seal_press": {
+  "kind": "hit",
+  "dur": 1.2,
+  "desc": "heavy seal",
+  "use": "final verdict, certified result",
+  "prompt": "heavy metal seal press clamp, mechanical stamp with hydraulic thunk",
+  "picked": "seal_press_t0.mp3",
+  "scores": {
+   "seal_press_t0.mp3": 1.0,
+   "seal_press_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 26.0,
+   "active_s": 1.2,
+   "onsets": 2,
+   "tonal_db": 27.2,
+   "slope": -0.84,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "stamp": {
+  "kind": "hit",
+  "dur": 0.8,
+  "desc": "rubber stamp",
+  "use": "verdicts: REJECTED, APPROVED, labels slamming",
+  "prompt": "rubber stamp slammed hard on paper on a wooden desk, thud with paper snap",
+  "picked": "stamp_t1.mp3",
+  "scores": {
+   "stamp_t0.mp3": 0.7519,
+   "stamp_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 28.4,
+   "active_s": 0.8,
+   "onsets": 1,
+   "tonal_db": 23.2,
+   "slope": -0.78,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "swell_air": {
+  "kind": "riser",
+  "dur": 1.753,
+  "desc": "soft swell",
+  "use": "hopeful shift, the survivor appears",
+  "prompt": "soft airy pad swell rising gently, breathy and wide",
+  "picked": "swell_air_t0.mp3",
+  "scores": {
+   "swell_air_t0.mp3": 0.7976,
+   "swell_air_t1.mp3": 0.7328
+  },
+  "metrics": {
+   "score": 0.7976,
+   "attack_s": 1.63,
+   "peak_pos": 0.94,
+   "crest_db": 15.8,
+   "active_s": 1.753,
+   "onsets": 3,
+   "tonal_db": 33.0,
+   "slope": 0.6,
+   "clip": 0.0,
+   "lead_s": 0.016
+  }
+ },
+ "swell_cinematic": {
+  "kind": "riser",
+  "dur": 2.484,
+  "desc": "orchestral swell",
+  "use": "into the finale, grand moments",
+  "prompt": "orchestral crescendo swell that starts very quiet and grows steadily louder to a peak at the very end, strings and brass, no hit, no decay",
+  "picked": "swell_cinematic_t1.mp3",
+  "scores": {
+   "swell_cinematic_t0.mp3": 0.1732,
+   "swell_cinematic_t1.mp3": 0.2033
+  },
+  "metrics": {
+   "score": 0.2033,
+   "attack_s": 1.0,
+   "peak_pos": 0.41,
+   "crest_db": 15.7,
+   "active_s": 2.484,
+   "onsets": 14,
+   "tonal_db": 33.2,
+   "slope": -0.7,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "switch_click": {
+  "kind": "hit",
+  "dur": 0.138,
+  "desc": "switch flip",
+  "use": "plug in, toggle on, a mode changes",
+  "prompt": "heavy toggle switch flip click, mechanical and satisfying",
+  "picked": "switch_click_t1.mp3",
+  "scores": {
+   "switch_click_t0.mp3": 0.9991,
+   "switch_click_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.01,
+   "peak_pos": 0.09,
+   "crest_db": 23.7,
+   "active_s": 0.138,
+   "onsets": 0,
+   "tonal_db": 19.9,
+   "slope": -0.94,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "tension_pulse": {
+  "kind": "texture",
+  "dur": 2.947,
+  "desc": "tension pulse",
+  "use": "under a question or a risky bet",
+  "prompt": "low cinematic tension pulse, throbbing synth bass drone pulsing",
+  "picked": "tension_pulse_t1.mp3",
+  "scores": {
+   "tension_pulse_t0.mp3": 0.9995,
+   "tension_pulse_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 2.51,
+   "peak_pos": 0.86,
+   "crest_db": 10.2,
+   "active_s": 2.947,
+   "onsets": 37,
+   "tonal_db": 47.6,
+   "slope": 0.18,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "tick": {
+  "kind": "tick",
+  "dur": 0.25,
+  "desc": "one dry tick",
+  "use": "base sample for counter rolls",
+  "prompt": "single crisp clock tick, tiny dry mechanical click",
+  "picked": "tick_t1.mp3",
+  "scores": {
+   "tick_t0.mp3": 0.5,
+   "tick_t1.mp3": 0.9
+  },
+  "metrics": {
+   "score": 0.9,
+   "attack_s": 0.02,
+   "peak_pos": 0.09,
+   "crest_db": 23.9,
+   "active_s": 0.25,
+   "onsets": 1,
+   "tonal_db": 25.4,
+   "slope": -0.87,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "tick_digital": {
+  "kind": "tick",
+  "dur": 0.25,
+  "desc": "digital tick",
+  "use": "fast numeric counters, odometers",
+  "prompt": "single short digital counter blip, electronic tick of a digital display, very short",
+  "picked": "tick_digital_t1.mp3",
+  "scores": {
+   "tick_digital_t0.mp3": 0.5,
+   "tick_digital_t1.mp3": 0.76
+  },
+  "metrics": {
+   "score": 0.76,
+   "attack_s": 0.0,
+   "peak_pos": 0.0,
+   "crest_db": 20.6,
+   "active_s": 0.25,
+   "onsets": 3,
+   "tonal_db": 25.0,
+   "slope": -0.2,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "tick_soft": {
+  "kind": "tick",
+  "dur": 0.25,
+  "desc": "soft click",
+  "use": "slow counters, dots appearing",
+  "prompt": "single soft wooden click, very short and quiet, dry",
+  "picked": "tick_soft_t1.mp3",
+  "scores": {
+   "tick_soft_t0.mp3": 0.56,
+   "tick_soft_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.01,
+   "peak_pos": 0.04,
+   "crest_db": 26.8,
+   "active_s": 0.25,
+   "onsets": 1,
+   "tonal_db": 25.6,
+   "slope": -0.41,
+   "clip": 0.0,
+   "lead_s": 0.001
+  }
+ },
+ "type_burst": {
+  "kind": "texture",
+  "dur": 1.022,
+  "desc": "typing burst",
+  "use": "code, a prompt being written, programming",
+  "prompt": "short fast burst of mechanical keyboard typing",
+  "picked": "type_burst_t1.mp3",
+  "scores": {
+   "type_burst_t0.mp3": 0.8888,
+   "type_burst_t1.mp3": 0.8902
+  },
+  "metrics": {
+   "score": 0.8902,
+   "attack_s": 0.14,
+   "peak_pos": 0.14,
+   "crest_db": 26.3,
+   "active_s": 1.022,
+   "onsets": 12,
+   "tonal_db": 15.8,
+   "slope": -0.04,
+   "clip": 0.0,
+   "lead_s": 0.045
+  }
+ },
+ "whoosh_digital": {
+  "kind": "whoosh",
+  "dur": 0.541,
+  "desc": "digital swish",
+  "use": "data flies from chart into counter",
+  "prompt": "digital sci-fi whoosh with glitchy granular texture, fast pass",
+  "picked": "whoosh_digital_t1.mp3",
+  "scores": {
+   "whoosh_digital_t0.mp3": 0.7754,
+   "whoosh_digital_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.14,
+   "peak_pos": 0.27,
+   "crest_db": 17.8,
+   "active_s": 0.541,
+   "onsets": 7,
+   "tonal_db": 24.7,
+   "slope": -0.88,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "whoosh_fast": {
+  "kind": "whoosh",
+  "dur": 0.393,
+  "desc": "fast swish",
+  "use": "camera push, element flies across",
+  "prompt": "very fast air whoosh swish, short sharp pass by",
+  "picked": "whoosh_fast_t0.mp3",
+  "scores": {
+   "whoosh_fast_t0.mp3": 0.8827,
+   "whoosh_fast_t1.mp3": 0.8413
+  },
+  "metrics": {
+   "score": 0.8827,
+   "attack_s": 0.18,
+   "peak_pos": 0.49,
+   "crest_db": 11.2,
+   "active_s": 0.393,
+   "onsets": 2,
+   "tonal_db": 42.8,
+   "slope": 0.15,
+   "clip": 0.00055,
+   "lead_s": 0.0
+  }
+ },
+ "whoosh_reverse": {
+  "kind": "whoosh",
+  "dur": 0.93,
+  "desc": "reverse suck",
+  "use": "zoom-in, element collapses into a point",
+  "prompt": "reverse whoosh, sound sucked inward rising then cut",
+  "picked": "whoosh_reverse_t1.mp3",
+  "scores": {
+   "whoosh_reverse_t0.mp3": 0.8146,
+   "whoosh_reverse_t1.mp3": 0.9316
+  },
+  "metrics": {
+   "score": 0.9316,
+   "attack_s": 0.55,
+   "peak_pos": 0.6,
+   "crest_db": 15.1,
+   "active_s": 0.93,
+   "onsets": 7,
+   "tonal_db": 14.0,
+   "slope": 0.36,
+   "clip": 0.00096,
+   "lead_s": 0.012
+  }
+ },
+ "whoosh_slow": {
+  "kind": "whoosh",
+  "dur": 0.81,
+  "desc": "slow deep pass",
+  "use": "act transitions, big scene changes",
+  "prompt": "slow deep cinematic whoosh, large object moving past, airy low swoosh",
+  "picked": "whoosh_slow_t0.mp3",
+  "scores": {
+   "whoosh_slow_t0.mp3": 1.0,
+   "whoosh_slow_t1.mp3": 1.0
+  },
+  "metrics": {
+   "score": 1.0,
+   "attack_s": 0.23,
+   "peak_pos": 0.29,
+   "crest_db": 15.5,
+   "active_s": 0.81,
+   "onsets": 7,
+   "tonal_db": 43.8,
+   "slope": -0.49,
+   "clip": 0.0,
+   "lead_s": 0.0
+  }
+ },
+ "whoosh_tick": {
+  "kind": "whoosh",
+  "dur": 0.437,
+  "desc": "swish + click",
+  "use": "an element snaps into place",
+  "prompt": "short whoosh ending in a crisp mechanical click",
+  "picked": "whoosh_tick_t1.mp3",
+  "scores": {
+   "whoosh_tick_t0.mp3": 0.8797,
+   "whoosh_tick_t1.mp3": 0.998
+  },
+  "metrics": {
+   "score": 0.998,
+   "attack_s": 0.18,
+   "peak_pos": 0.44,
+   "crest_db": 15.4,
+   "active_s": 0.437,
+   "onsets": 3,
+   "tonal_db": 33.8,
+   "slope": -0.28,
+   "clip": 0.0001,
+   "lead_s": 0.0
+  }
+ }
+}

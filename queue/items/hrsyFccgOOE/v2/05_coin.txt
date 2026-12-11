@@ -1,0 +1,9 @@
+{step}Attack two. Is it luck? {suspect}Here's my suspicion. {stops}Maybe the direction means nothing, {walls}and the stop and the target do all the work. {coin}So I replaced the first candle with a coin. {same}Same entries, same stops, same exits. {flip}Only long or short comes from a coin flip.
+
+{fisher}Statisticians call this a permutation test. {tea}Ronald Fisher made it famous testing whether a lady could taste if the milk went in before the tea. {serious}Science has always had its priorities straight.
+
+{runs}I ran two hundred coin-flip versions. {none}Not one of them reached the real result. {real}The real rule makes zero point one six R per trade. {coinr}The coin makes zero point zero three. {eighty}About eighty percent of the edge comes from that first candle's direction.
+
+{humiliated}Usually when I race a strategy against a coin, the coin wins and I get a video. {today}Today the coin got humiliated. I almost felt bad for it.
+
+{knows}So the first candle knows something. {danger}Which raises a dangerous question. {more}What happens if you bet a lot more on it?

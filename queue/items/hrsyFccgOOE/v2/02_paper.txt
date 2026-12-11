@@ -1,0 +1,5 @@
+{paper}It started with a paper called Can Day Trading Really Be Profitable? {betteridge}When a paper asks a question in its title, the answer is usually no. {bold}These two said yes. Bold. {carlo}Carlo Zarattini, from Concretum Research, {andrew}and Andrew Aziz, from Peak Capital Trading and Bear Bull Traders.
+
+{qqq}One trade a day on QQQ, the Nasdaq one hundred. {result}Twenty-five thousand dollars became a hundred and ninety-two thousand. {bench}Buy and hold ended at sixty-seven thousand. {tqqq}On TQQQ, the three-times leveraged version: plus one thousand four hundred and eighty-five percent. {foot}And in a footnote near the end, a tighter stop: {big}plus nine thousand three hundred and fifty percent.
+
+{kill}So I did what I always do with a number like that. I tried to kill it. {road}Five attacks. {s1}Can I reproduce it? {s2}Is it luck? {s3}Is the giant number even possible? {s4}What do two cents do? {s5}And what's left standing? {bet}My money was on it dying at attack two.

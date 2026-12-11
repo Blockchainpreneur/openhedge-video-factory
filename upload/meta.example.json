@@ -1,0 +1,4 @@
+[
+ {"key": "my_video_v1", "file": "/abs/path/final_v1.mp4", "thumb": "thumb_my_video_v1.jpg",
+  "title": "Your Title", "desc": "Your description", "tags": ["tag one", "tag two"]}
+]

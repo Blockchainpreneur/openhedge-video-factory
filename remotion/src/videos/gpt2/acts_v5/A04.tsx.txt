@@ -1,0 +1,21 @@
+import React from "react";
+import { Act } from "./index";
+import { Genius, Perplexity, Career, Symptom, Bisect, TwoLattices, Hyperbola, Moire, Calendar, LeakDAG, Gone, CSCV, Logit, MaxOfN, Deflate } from "../figs/A04";
+// 04_genius — cues: v1 euro base career symptom sym2 bug pct pct2 hundred h120 drift land calendar leak date book ticksfix gone lopez pbo trials many lucky first check
+export const A04: Act = { id: "04_genius", build: (c) => { const n = (k: string) => ({ native: true as const, at: c(k) }); return [
+  { ...n("v1"), el: (t: number) => <Genius t={t} /> },
+  { ...n("euro"), el: (t: number) => <Perplexity t={t} b={[4.46 - c("euro"), c("base") - c("euro")]} /> },
+  { ...n("career"), el: (t: number) => <Career t={t} /> },
+  { ...n("symptom"), el: (t: number) => <Symptom t={t} b={c("sym2") - c("symptom")} /> },
+  { ...n("bug"), el: (t: number) => <Bisect t={t} /> },
+  { ...n("pct"), el: (t: number) => <TwoLattices t={t} b={c("pct2") - c("pct")} /> },
+  { ...n("hundred"), el: (t: number) => <Hyperbola t={t} b={25.39 - c("hundred")} /> },
+  { ...n("drift"), el: (t: number) => <Moire t={t} b={c("land") - c("drift")} /> },
+  { ...n("calendar"), el: (t: number) => <Calendar t={t} /> },
+  { ...n("leak"), el: (t: number) => <LeakDAG t={t} b={[c("date") - c("leak"), c("book") - c("leak")]} /> },
+  { ...n("ticksfix"), el: (t: number) => <Gone t={t} b={c("gone") - c("ticksfix")} /> },
+  { ...n("lopez"), el: (t: number) => <CSCV t={t} b={c("pbo") - c("lopez")} /> },
+  { ...n("trials"), el: (t: number) => <Logit t={t} /> },
+  { ...n("many"), el: (t: number) => <MaxOfN t={t} b={c("lucky") - c("many")} /> },
+  { ...n("first"), el: (t: number) => <Deflate t={t} b={c("check") - c("first")} /> },
+]; } };

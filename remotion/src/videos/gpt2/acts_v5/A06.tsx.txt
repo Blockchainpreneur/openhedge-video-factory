@@ -1,0 +1,25 @@
+import React from "react";
+import { Act } from "./index";
+import { VaultTie, DecLens, LowRank, Rescale, Annulus, SlopeDecay, BothYears, Curves, Overfit, Repeat, NoiseTax, Plateau, Lissajous, IBMGraph, Spectro, HMM, Medallion, Coin, LLN } from "../figs/A06";
+// 06_results — cues: open tie dec fits lines better barely med lg worse both curve train test pass6 mem repeat epochs more plateau ren ibm speech hmm ceo medal years fifty right billions
+export const A06: Act = { id: "06_results", build: (c) => { const d = (a: string, b: string) => c(b) - c(a); return [
+  { at: 0, native: true, el: (t) => <VaultTie t={t} b={[c("tie")]} /> },
+  { at: c("dec"), native: true, el: (t) => <DecLens t={t} /> },
+  { at: c("fits"), native: true, el: (t) => <LowRank t={t} b={[d("fits", "lines")]} /> },
+  { at: c("better"), native: true, el: (t) => <Rescale t={t} b={[d("better", "barely")]} /> },
+  { at: c("med"), native: true, el: (t) => <Annulus t={t} /> },
+  { at: c("lg"), native: true, el: (t) => <SlopeDecay t={t} b={[d("lg", "worse")]} /> },
+  { at: c("both"), native: true, el: (t) => <BothYears t={t} /> },
+  { at: c("curve"), native: true, el: (t) => <Curves t={t} b={[d("curve", "train"), d("curve", "test")]} /> },
+  { at: c("pass6"), native: true, el: (t) => <Overfit t={t} b={[d("pass6", "mem")]} /> },
+  { at: c("repeat"), native: true, el: (t) => <Repeat t={t} b={[d("repeat", "epochs")]} /> },
+  { at: c("more"), native: true, el: (t) => <NoiseTax t={t} /> },
+  { at: c("plateau"), native: true, el: (t) => <Plateau t={t} /> },
+  { at: c("ren"), native: true, el: (t) => <Lissajous t={t} /> },
+  { at: c("ibm"), native: true, el: (t) => <IBMGraph t={t} /> },
+  { at: c("speech"), native: true, el: (t) => <Spectro t={t} /> },
+  { at: c("hmm"), native: true, el: (t) => <HMM t={t} b={[d("hmm", "ceo")]} /> },
+  { at: c("medal"), native: true, el: (t) => <Medallion t={t} b={[d("medal", "years")]} /> },
+  { at: c("fifty"), native: true, el: (t) => <Coin t={t} /> },
+  { at: c("right"), native: true, el: (t) => <LLN t={t} b={[d("right", "billions")]} /> },
+]; } };

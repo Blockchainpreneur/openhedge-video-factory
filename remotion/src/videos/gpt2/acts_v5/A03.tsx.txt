@@ -1,0 +1,19 @@
+import React from "react";
+import { Act } from "./index";
+import { Merkle, Descent, Choose, Sealed, LightCone, RandomInit, Disjoint, Windows, Memorize, April9, TwoCones } from "../figs/A03";
+// 03_vault — cues: rules fixed learn choose lock once closed random notext nodate noword why memo paper mask april spike knows mine honest
+export const A03: Act = { id: "03_vault", build: (c) => { const n = (k: string) => ({ native: true as const, at: c(k) }); return [
+  { ...n("rules"), el: (t: number) => <Merkle t={t} b={c("fixed") - c("rules")} /> },
+  { ...n("learn"), el: (t: number) => <Descent t={t} /> },
+  { ...n("choose"), el: (t: number) => <Choose t={t} /> },
+  { ...n("lock"), el: (t: number) => <Sealed t={t} b={c("once") - c("lock")} /> },
+  { ...n("closed"), el: (t: number) => <LightCone t={t} mode="causal" /> },
+  { ...n("random"), el: (t: number) => <RandomInit t={t} /> },
+  { ...n("notext"), el: (t: number) => <Disjoint t={t} b={[24.54 - c("notext"), 25.14 - c("notext"), 26.09 - c("notext")]} /> },
+  { ...n("why"), el: (t: number) => <Windows t={t} /> },
+  { ...n("memo"), el: (t: number) => <LightCone t={t} mode="leak" /> },
+  { ...n("paper"), el: (t: number) => <Memorize t={t} b={38.44 - c("paper")} /> },
+  { ...n("mask"), el: (t: number) => <Memorize t={t} b={0} mask /> },
+  { ...n("april"), el: (t: number) => <April9 t={t} b={47.22 - c("april")} /> },
+  { ...n("knows"), el: (t: number) => <TwoCones t={t} b={[c("mine") - c("knows"), c("honest") - c("knows")]} /> },
+]; } };

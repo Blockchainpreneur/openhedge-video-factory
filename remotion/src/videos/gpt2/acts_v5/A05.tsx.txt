@@ -1,0 +1,24 @@
+import React from "react";
+import { Act } from "./index";
+import { FourSquares, Knobs, Cube, SizeTiny, SizeSmall, SizeMedium, SizeLarge, Pack190, LogRuler, IsoFLOP, Frontier, TokenPlane, OptBars, DataGap, NoAI, CountTable, HistReplay, OneLine } from "../figs/A05";
+// 05_sizes — cues: honest four params gpt3 tiny t2 small s2 medium m2 large l2 x190 x7000 chin deep per six opt need eighty judge count tod wild hist dumb same oneline
+export const A05: Act = { id: "05_sizes", build: (c) => { const d = (a: string, b: string) => c(b) - c(a); return [
+  { at: 0, native: true, el: (t) => <FourSquares t={t} b={[c("four")]} /> },
+  { at: c("params"), native: true, el: (t) => <Knobs t={t} /> },
+  { at: c("gpt3"), native: true, el: (t) => <Cube t={t} /> },
+  { at: c("tiny"), native: true, el: (t) => <SizeTiny t={t} b={[d("tiny", "t2")]} /> },
+  { at: c("small"), native: true, el: (t) => <SizeSmall t={t} b={[d("small", "s2")]} /> },
+  { at: c("medium"), native: true, el: (t) => <SizeMedium t={t} b={[d("medium", "m2")]} /> },
+  { at: c("large"), native: true, el: (t) => <SizeLarge t={t} b={[d("large", "l2")]} /> },
+  { at: c("x190"), native: true, el: (t) => <Pack190 t={t} /> },
+  { at: c("x7000"), native: true, el: (t) => <LogRuler t={t} /> },
+  { at: c("chin"), native: true, el: (t) => <IsoFLOP t={t} /> },
+  { at: c("deep"), native: true, el: (t) => <Frontier t={t} /> },
+  { at: c("per"), native: true, el: (t) => <TokenPlane t={t} b={[d("per", "six")]} /> },
+  { at: c("opt"), native: true, el: (t) => <OptBars t={t} /> },
+  { at: c("need"), native: true, el: (t) => <DataGap t={t} b={[d("need", "eighty")]} /> },
+  { at: c("judge"), native: true, el: (t) => <NoAI t={t} /> },
+  { at: c("count"), native: true, el: (t) => <CountTable t={t} b={[d("count", "tod"), d("count", "wild")]} /> },
+  { at: c("hist"), native: true, el: (t) => <HistReplay t={t} /> },
+  { at: c("dumb"), native: true, el: (t) => <OneLine t={t} b={[d("dumb", "same"), d("dumb", "oneline")]} /> },
+]; } };

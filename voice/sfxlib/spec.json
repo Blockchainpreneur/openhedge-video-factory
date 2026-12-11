@@ -1,0 +1,518 @@
+{
+ "_doc": "Prompts for the curated house SFX palette. Built once with `sound.py libgen` (2 takes each, best kept by sndscore.py on the box). kind: hit|riser|whoosh|tick|texture|tonal drives scoring + trimming. dur = requested seconds (API min 0.5); index.json holds the MEASURED dur after trim.",
+ "suffix": ", clean modern cinematic sound design, crisp high fidelity, isolated sound effect, no music, no voice",
+ "sfx": [
+  {
+   "name": "impact_soft",
+   "kind": "hit",
+   "dur": 1.2,
+   "prompt": "soft muffled cinematic impact, felt mallet on a large drum, short warm low thump",
+   "desc": "gentle low thump",
+   "use": "a figure or chart landing, small reveals"
+  },
+  {
+   "name": "impact_heavy",
+   "kind": "hit",
+   "dur": 2.0,
+   "prompt": "heavy cinematic trailer impact hit, huge low punch with metallic transient and short boom tail",
+   "desc": "big trailer hit",
+   "use": "a giant number slams in, act-ending punchline"
+  },
+  {
+   "name": "impact_sub",
+   "kind": "hit",
+   "dur": 2.0,
+   "prompt": "instant deep sub bass boom hit that starts immediately at full power, sine sub bass, smooth decay, no build-up",
+   "desc": "pure sub boom",
+   "use": "layer under heavy hits, finale drops"
+  },
+  {
+   "name": "impact_metal",
+   "kind": "hit",
+   "dur": 1.5,
+   "prompt": "sharp metallic impact clang, steel plate struck hard, bright transient with short ring",
+   "desc": "metal clang",
+   "use": "a wall/limit is hit, a lock closes"
+  },
+  {
+   "name": "impact_punch",
+   "kind": "hit",
+   "dur": 0.8,
+   "prompt": "tight punchy designed hit, kick drum and snap layered, very short and dry",
+   "desc": "short punch",
+   "use": "fast cuts, each item of a list landing"
+  },
+  {
+   "name": "impact_tail",
+   "kind": "hit",
+   "dur": 3.0,
+   "prompt": "distant cinematic boom tail, airy reverberant rumble fading out slowly, no attack",
+   "desc": "reverb tail only",
+   "use": "layer after an impact for size"
+  },
+  {
+   "name": "riser_1s",
+   "kind": "riser",
+   "dur": 1.0,
+   "prompt": "one second upward pitch sweep riser, white noise and synth rising steadily in pitch and volume, quiet at the start and loudest at the very end, then cut off",
+   "desc": "1 s riser",
+   "use": "right before a pill or number reveal (align end)"
+  },
+  {
+   "name": "riser_2s",
+   "kind": "riser",
+   "dur": 2.0,
+   "prompt": "cinematic tension riser, rising pitch synth swell with white noise and accelerating pulses, builds to a peak and stops",
+   "desc": "2 s riser",
+   "use": "before a big reveal or act finale (align end)"
+  },
+  {
+   "name": "riser_tonal",
+   "kind": "riser",
+   "dur": 2.0,
+   "prompt": "tonal string and synth riser, glissando upward in pitch, growing intensity, stops at the peak",
+   "desc": "musical riser",
+   "use": "before hopeful or winning reveals"
+  },
+  {
+   "name": "riser_reverse",
+   "kind": "riser",
+   "dur": 1.5,
+   "prompt": "reverse cymbal swell, reversed crash cymbal building up and cut sharply at the end",
+   "desc": "reverse cymbal",
+   "use": "suck-in before a hit or cut"
+  },
+  {
+   "name": "whoosh_fast",
+   "kind": "whoosh",
+   "dur": 0.6,
+   "prompt": "very fast air whoosh swish, short sharp pass by",
+   "desc": "fast swish",
+   "use": "camera push, element flies across"
+  },
+  {
+   "name": "whoosh_slow",
+   "kind": "whoosh",
+   "dur": 1.5,
+   "prompt": "slow deep cinematic whoosh, large object moving past, airy low swoosh",
+   "desc": "slow deep pass",
+   "use": "act transitions, big scene changes"
+  },
+  {
+   "name": "whoosh_reverse",
+   "kind": "whoosh",
+   "dur": 1.0,
+   "prompt": "reverse whoosh, sound sucked inward rising then cut",
+   "desc": "reverse suck",
+   "use": "zoom-in, element collapses into a point"
+  },
+  {
+   "name": "whoosh_digital",
+   "kind": "whoosh",
+   "dur": 0.8,
+   "prompt": "digital sci-fi whoosh with glitchy granular texture, fast pass",
+   "desc": "digital swish",
+   "use": "data flies from chart into counter"
+  },
+  {
+   "name": "whoosh_tick",
+   "kind": "whoosh",
+   "dur": 0.7,
+   "prompt": "short whoosh ending in a crisp mechanical click",
+   "desc": "swish + click",
+   "use": "an element snaps into place"
+  },
+  {
+   "name": "tick",
+   "kind": "tick",
+   "dur": 0.5,
+   "prompt": "single crisp clock tick, tiny dry mechanical click",
+   "desc": "one dry tick",
+   "use": "base sample for counter rolls"
+  },
+  {
+   "name": "tick_soft",
+   "kind": "tick",
+   "dur": 0.5,
+   "prompt": "single soft wooden click, very short and quiet, dry",
+   "desc": "soft click",
+   "use": "slow counters, dots appearing"
+  },
+  {
+   "name": "tick_digital",
+   "kind": "tick",
+   "dur": 0.5,
+   "prompt": "single short digital counter blip, electronic tick of a digital display, very short",
+   "desc": "digital tick",
+   "use": "fast numeric counters, odometers"
+  },
+  {
+   "name": "counter_roll",
+   "kind": "texture",
+   "dur": 2.0,
+   "prompt": "fast mechanical counter rolling, rapid clicking split-flap digits spinning",
+   "desc": "split-flap roll",
+   "use": "big numbers spinning up (fixed length)"
+  },
+  {
+   "name": "clock_ticking",
+   "kind": "texture",
+   "dur": 3.0,
+   "prompt": "tense clock ticking steadily, close mechanical clock, dry",
+   "desc": "clock ticking",
+   "use": "time pressure, waiting, deadlines"
+  },
+  {
+   "name": "cash_register",
+   "kind": "hit",
+   "dur": 1.2,
+   "prompt": "vintage cash register ka-ching with drawer opening bell",
+   "desc": "ka-ching",
+   "use": "a profit lands, money made"
+  },
+  {
+   "name": "coin_single",
+   "kind": "hit",
+   "dur": 0.8,
+   "prompt": "single metal coin dropping on a hard table with a short bright ring",
+   "desc": "one coin",
+   "use": "a cent, a small fee, a single trade"
+  },
+  {
+   "name": "coins_pour",
+   "kind": "texture",
+   "dur": 2.0,
+   "prompt": "pile of coins pouring and scattering onto a table, rich metallic jingle",
+   "desc": "coins pouring",
+   "use": "compounding, money accumulating"
+  },
+  {
+   "name": "cash_count",
+   "kind": "texture",
+   "dur": 1.5,
+   "prompt": "stack of paper banknotes being counted fast by a bill counter machine",
+   "desc": "bill counter",
+   "use": "large dollar amounts, payouts"
+  },
+  {
+   "name": "glitch_short",
+   "kind": "hit",
+   "dur": 0.6,
+   "prompt": "short digital glitch stutter, data corruption burst, harsh electronic",
+   "desc": "glitch burst",
+   "use": "error, broken signal, a model fails"
+  },
+  {
+   "name": "glitch_down",
+   "kind": "hit",
+   "dur": 1.2,
+   "prompt": "digital glitch crash with pitch falling down, system failure powering down",
+   "desc": "glitch crash down",
+   "use": "a crash, equity collapses"
+  },
+  {
+   "name": "data_stream",
+   "kind": "texture",
+   "dur": 3.0,
+   "prompt": "fast computer data stream, rapid beeping and processing chirps, futuristic terminal",
+   "desc": "data stream",
+   "use": "backtests running, signals flowing, data rain"
+  },
+  {
+   "name": "data_scan",
+   "kind": "texture",
+   "dur": 2.0,
+   "prompt": "scanning beam sweep, electronic scanner hum with fine digital chatter",
+   "desc": "scanner sweep",
+   "use": "searching wallets, scanning a chart"
+  },
+  {
+   "name": "stamp",
+   "kind": "hit",
+   "dur": 0.8,
+   "prompt": "rubber stamp slammed hard on paper on a wooden desk, thud with paper snap",
+   "desc": "rubber stamp",
+   "use": "verdicts: REJECTED, APPROVED, labels slamming"
+  },
+  {
+   "name": "seal_press",
+   "kind": "hit",
+   "dur": 1.2,
+   "prompt": "heavy metal seal press clamp, mechanical stamp with hydraulic thunk",
+   "desc": "heavy seal",
+   "use": "final verdict, certified result"
+  },
+  {
+   "name": "gavel",
+   "kind": "hit",
+   "dur": 1.0,
+   "prompt": "single wooden gavel strike on a sound block, sharp courtroom knock",
+   "desc": "gavel",
+   "use": "a rule, a decision, final answer"
+  },
+  {
+   "name": "glass_crash",
+   "kind": "hit",
+   "dur": 2.0,
+   "prompt": "glass window shattering, sharp crash with shards falling",
+   "desc": "glass shatter",
+   "use": "illusion breaks, bubble pops, big loss"
+  },
+  {
+   "name": "glass_crack",
+   "kind": "hit",
+   "dur": 1.0,
+   "prompt": "glass cracking slowly under pressure, sharp crackle, no shatter",
+   "desc": "glass crack",
+   "use": "first doubt, a crack in a strategy"
+  },
+  {
+   "name": "ice_crack",
+   "kind": "hit",
+   "dur": 1.2,
+   "prompt": "thick ice cracking with a deep resonant snap",
+   "desc": "deep crack",
+   "use": "a support line breaks"
+  },
+  {
+   "name": "pop",
+   "kind": "hit",
+   "dur": 0.5,
+   "prompt": "single cute bubble pop, short round mouth pop",
+   "desc": "round pop",
+   "use": "a pill or label pops in"
+  },
+  {
+   "name": "pluck_up",
+   "kind": "tonal",
+   "dur": 0.6,
+   "prompt": "single bright marimba pluck note, short and woody, cheerful",
+   "desc": "marimba pluck",
+   "use": "positive pill, mint value appears"
+  },
+  {
+   "name": "pluck_down",
+   "kind": "tonal",
+   "dur": 0.6,
+   "prompt": "single low muted pizzicato pluck note, dark and short",
+   "desc": "dark pluck",
+   "use": "negative pill, coral value appears"
+  },
+  {
+   "name": "pop_bubble_multi",
+   "kind": "texture",
+   "dur": 1.2,
+   "prompt": "quick sequence of four small bubble pops in rhythm",
+   "desc": "pop sequence",
+   "use": "several dots or items appearing in a row"
+  },
+  {
+   "name": "blip_ui",
+   "kind": "tonal",
+   "dur": 0.5,
+   "prompt": "clean minimal user interface blip, soft sine beep, very short",
+   "desc": "UI blip",
+   "use": "cursor, highlight, selection"
+  },
+  {
+   "name": "blip_confirm",
+   "kind": "tonal",
+   "dur": 0.6,
+   "prompt": "two-note ascending interface confirmation chime, clean and soft",
+   "desc": "confirm chime",
+   "use": "a check mark, a condition met"
+  },
+  {
+   "name": "blip_error",
+   "kind": "tonal",
+   "dur": 0.6,
+   "prompt": "two-note descending interface error buzz beep, short",
+   "desc": "error beep",
+   "use": "a cross, a condition fails"
+  },
+  {
+   "name": "switch_click",
+   "kind": "hit",
+   "dur": 0.5,
+   "prompt": "heavy toggle switch flip click, mechanical and satisfying",
+   "desc": "switch flip",
+   "use": "plug in, toggle on, a mode changes"
+  },
+  {
+   "name": "heartbeat",
+   "kind": "texture",
+   "dur": 3.0,
+   "prompt": "slow deep heartbeat thumping, tense cinematic pulse, low",
+   "desc": "heartbeat",
+   "use": "suspense before an outcome"
+  },
+  {
+   "name": "tension_pulse",
+   "kind": "texture",
+   "dur": 3.0,
+   "prompt": "low cinematic tension pulse, throbbing synth bass drone pulsing",
+   "desc": "tension pulse",
+   "use": "under a question or a risky bet"
+  },
+  {
+   "name": "drone_dark",
+   "kind": "texture",
+   "dur": 4.0,
+   "prompt": "dark ominous low drone with subtle metallic overtones, evolving",
+   "desc": "dark drone",
+   "use": "villain appears, crash aftermath"
+  },
+  {
+   "name": "ding_reveal",
+   "kind": "tonal",
+   "dur": 1.5,
+   "prompt": "bright crystal bell ding, clear reveal chime with sparkling shimmer tail",
+   "desc": "reveal ding",
+   "use": "the answer, the hero number"
+  },
+  {
+   "name": "ding_soft",
+   "kind": "tonal",
+   "dur": 1.2,
+   "prompt": "soft glass bell ding, gentle and short",
+   "desc": "soft ding",
+   "use": "end of a counter roll, small win"
+  },
+  {
+   "name": "ding_low",
+   "kind": "tonal",
+   "dur": 2.0,
+   "prompt": "deep low tubular bell hit, solemn and resonant",
+   "desc": "low bell",
+   "use": "serious reveal, weighty truth"
+  },
+  {
+   "name": "ding_sparkle",
+   "kind": "tonal",
+   "dur": 1.5,
+   "prompt": "magical sparkle shimmer with bright glockenspiel ding, twinkling",
+   "desc": "sparkle",
+   "use": "the hero/winner, the '?' becomes '!'"
+  },
+  {
+   "name": "swell_cinematic",
+   "kind": "riser",
+   "dur": 3.0,
+   "prompt": "orchestral crescendo swell that starts very quiet and grows steadily louder to a peak at the very end, strings and brass, no hit, no decay",
+   "desc": "orchestral swell",
+   "use": "into the finale, grand moments"
+  },
+  {
+   "name": "swell_air",
+   "kind": "riser",
+   "dur": 2.0,
+   "prompt": "soft airy pad swell rising gently, breathy and wide",
+   "desc": "soft swell",
+   "use": "hopeful shift, the survivor appears"
+  },
+  {
+   "name": "drop_bass",
+   "kind": "hit",
+   "dur": 2.0,
+   "prompt": "instant bass hit at full power that immediately sweeps downward in pitch and fades out, no build-up",
+   "desc": "bass drop down",
+   "use": "price falls, value collapses"
+  },
+  {
+   "name": "drop_tapestop",
+   "kind": "hit",
+   "dur": 1.2,
+   "prompt": "tape stop effect, sound slowing down and pitching down to a halt",
+   "desc": "tape stop",
+   "use": "a stop, the music dies, record scratch moment"
+  },
+  {
+   "name": "record_scratch",
+   "kind": "hit",
+   "dur": 0.8,
+   "prompt": "short vinyl record scratch stop",
+   "desc": "record scratch",
+   "use": "comic stop, wait-what moment"
+  },
+  {
+   "name": "camera_shutter",
+   "kind": "hit",
+   "dur": 0.5,
+   "prompt": "single camera shutter snap click",
+   "desc": "shutter",
+   "use": "snapshot of a moment, photo or logo appears"
+  },
+  {
+   "name": "paper_slide",
+   "kind": "whoosh",
+   "dur": 0.8,
+   "prompt": "sheet of paper sliding quickly across a desk",
+   "desc": "paper slide",
+   "use": "a paper/study card slides in"
+  },
+  {
+   "name": "type_burst",
+   "kind": "texture",
+   "dur": 1.2,
+   "prompt": "short fast burst of mechanical keyboard typing",
+   "desc": "typing burst",
+   "use": "code, a prompt being written, programming"
+  },
+  {
+   "name": "laser_zap",
+   "kind": "hit",
+   "dur": 0.6,
+   "prompt": "short sci-fi laser zap, bright electric snap",
+   "desc": "zap",
+   "use": "a line draws/connects, a signal fires"
+  },
+  {
+   "name": "asmr_tap_glass",
+   "kind": "hit",
+   "dur": 0.5,
+   "prompt": "single delicate fingertip tap on a thick glass surface, close-miked ASMR, crisp tiny transient, very short",
+   "desc": "fingertip tap on glass",
+   "use": "a small object or card touches down, a word lands (Reels)"
+  },
+  {
+   "name": "asmr_snap_magnet",
+   "kind": "hit",
+   "dur": 0.5,
+   "prompt": "two small magnetic metal pieces snapping together, satisfying precise click, close ASMR detail, very short",
+   "desc": "magnetic snap",
+   "use": "pieces lock into place, a value snaps into a slot"
+  },
+  {
+   "name": "asmr_slide_marble",
+   "kind": "whoosh",
+   "dur": 1.0,
+   "prompt": "smooth polished stone sliding across a marble tabletop, soft continuous friction, close-miked ASMR, ends cleanly",
+   "desc": "stone slide on marble",
+   "use": "an object glides across the frame, panel hand-offs"
+  },
+  {
+   "name": "asmr_click_ceramic",
+   "kind": "hit",
+   "dur": 0.4,
+   "prompt": "small ceramic tile placed down on a ceramic surface, clean high click, tactile ASMR, very short",
+   "desc": "ceramic tile click",
+   "use": "tiles or cards stacking, counters stepping"
+  },
+  {
+   "name": "asmr_roll_marble",
+   "kind": "whoosh",
+   "dur": 1.5,
+   "prompt": "a single glass marble rolling across a smooth wooden surface and stopping softly, close ASMR detail",
+   "desc": "marble roll and stop",
+   "use": "a sphere rolls into place, loops settling"
+  },
+  {
+   "name": "asmr_texture_soft",
+   "kind": "texture",
+   "dur": 2.5,
+   "prompt": "very soft granular texture of fine sand trickling, gentle close ASMR bed, quiet and even, no hits",
+   "desc": "soft sand trickle bed",
+   "use": "quiet tactile bed under a flowing animation, never under long speech"
+  }
+ ]
+}

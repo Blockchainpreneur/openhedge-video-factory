@@ -1,0 +1,264 @@
+[
+{
+"t": 0.1,
+"k": "pop",
+"what": "one legend node"
+},
+{
+"t": 0.75,
+"k": "pill_up",
+"what": "1 legend"
+},
+{
+"t": 1.42,
+"k": "flip",
+"what": "coin"
+},
+{
+"t": 1.72,
+"k": "pill_up",
+"what": "a bet"
+},
+{
+"t": 2.24,
+"k": "pill_up",
+"what": "on a person"
+},
+{
+"t": 3.21,
+"k": "transition",
+"what": "rules lattice"
+},
+{
+"t": 3.74,
+"k": "zap_link",
+"what": "rules struck"
+},
+{
+"t": 4.93,
+"k": "tick",
+"what": "receipt clock ages"
+},
+{
+"t": 5.76,
+"k": "pill_up",
+"what": "an old receipt"
+},
+{
+"t": 6.8,
+"k": "transition",
+"what": "agent orbit"
+},
+{
+"t": 7.92,
+"k": "reveal",
+"what": "OpenHedge logo"
+},
+{
+"t": 9.27,
+"k": "pill_up",
+"what": "company I founded"
+},
+{
+"t": 10.39,
+"k": "pop",
+"what": "one legend node"
+},
+{
+"t": 11.06,
+"k": "zap_link",
+"what": "node struck"
+},
+{
+"t": 11.89,
+"k": "counter",
+"what": "100 dots count",
+"dur": 1.94
+},
+{
+"t": 12.04,
+"k": "zap_link",
+"what": "trades stream in"
+},
+{
+"t": 13.83,
+"k": "slam",
+"what": "100 lands"
+},
+{
+"t": 15.1,
+"k": "whoosh",
+"what": "dots through sieve"
+},
+{
+"t": 16.97,
+"k": "reveal",
+"what": "convex payoff"
+},
+{
+"t": 17.27,
+"k": "pill_up",
+"what": "asymmetric"
+},
+{
+"t": 19.44,
+"k": "pill_up",
+"what": "hard rules"
+},
+{
+"t": 20.44,
+"k": "plug",
+"what": "plug clicks"
+},
+{
+"t": 20.71,
+"k": "zap_link",
+"what": "code struck"
+},
+{
+"t": 21.08,
+"k": "whoosh",
+"what": "line runs"
+},
+{
+"t": 21.76,
+"k": "pop",
+"what": "plug pulse"
+},
+{
+"t": 22.8,
+"k": "transition",
+"what": "dots vs OpenHedge"
+},
+{
+"t": 23.93,
+"k": "zap_link",
+"what": "not-equal divider"
+},
+{
+"t": 24.23,
+"k": "pill_up",
+"what": "not affiliated"
+},
+{
+"t": 25.54,
+"k": "transition",
+"what": "ladder copy 4"
+},
+{
+"t": 27.85,
+"k": "transition",
+"what": "delay timeline"
+},
+{
+"t": 28.55,
+"k": "tick",
+"what": "45-day clock fills"
+},
+{
+"t": 29.35,
+"k": "slam",
+"what": "45 days"
+},
+{
+"t": 31.92,
+"k": "crash",
+"what": "kill everything?"
+},
+{
+"t": 34.16,
+"k": "pill_up",
+"what": "I cheated"
+},
+{
+"t": 35.58,
+"k": "whoosh",
+"what": "buy jumps back"
+},
+{
+"t": 38.55,
+"k": "pop",
+"what": "funds held"
+},
+{
+"t": 39.82,
+"k": "stamp",
+"what": "padlock impossible"
+},
+{
+"t": 41.69,
+"k": "pop",
+"what": "+0.9% appears"
+},
+{
+"t": 43.07,
+"k": "counter",
+"what": "+0.9% counts",
+"dur": 0.6
+},
+{
+"t": 43.67,
+"k": "slam",
+"what": "+0.9% lands"
+},
+{
+"t": 45.05,
+"k": "pill_up",
+"what": "real money"
+},
+{
+"t": 46.35,
+"k": "pill_down",
+"what": "not the problem"
+},
+{
+"t": 47.89,
+"k": "pill_up",
+"what": "late copy"
+},
+{
+"t": 48.79,
+"k": "pill_up",
+"what": "average idea"
+},
+{
+"t": 51.48,
+"k": "stamp",
+"what": "timestamp stamp"
+},
+{
+"t": 52.58,
+"k": "transition",
+"what": "GameStop callback"
+},
+{
+"t": 53.75,
+"k": "zap_link",
+"what": "late bracket"
+},
+{
+"t": 55.37,
+"k": "cash",
+"what": "9.9x whole profit"
+},
+{
+"t": 55.86,
+"k": "transition",
+"what": "field + people/timing"
+},
+{
+"t": 56.31,
+"k": "zap_link",
+"what": "struck"
+},
+{
+"t": 59.9,
+"k": "zap_link",
+"what": "links converge"
+},
+{
+"t": 60.42,
+"k": "reveal",
+"what": "question mark"
+}
+]

@@ -1,0 +1,58 @@
+{
+ "destination": "instagram",
+ "top_panel": "code",
+ "defaults": {
+  "language": "es-MX",
+  "target_sec": 15,
+  "tolerance_sec": 1.0,
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "split": 0.5,
+  "cta": null
+ },
+ "cta_fallback": "Sígueme para más.",
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "YOUR_ELEVENLABS_VOICE_ID",
+  "voice_name": "your voice clone",
+  "tool": "voice/tts.py",
+  "note": "Reused as-is: eleven_v4_turbo, user settings, pitch -0.7 %, speed +7 % (house). Never sped up further: an overlong script is rewritten."
+ },
+ "higgsfield": {
+  "mcp_url": "https://mcp.higgsfield.ai/mcp",
+  "mcp_scope": "local (private to this project, in ~/.claude.json)",
+  "auth": "OAuth (PKCE): `claude mcp login higgsfield [--no-browser]` from the repo; the user must be signed in to higgsfield.ai in the browser",
+  "verified_tools": true,
+  "video_model": "magi_2",
+  "gen_resolution": "1080p (only option)",
+  "gen_fps": null,
+  "pricing": {
+   "_note": "Read 2026-12-03 from the MCP's estimate_video_cost (magi_2, 1080p): 4s=10, 5s=12.5, 15s=37.5, 30s=75 credits.",
+   "top_credits_per_sec": 2.5,
+   "clone_credits_per_sec": 2.5
+  },
+  "min_clip_sec": 4,
+  "max_clip_sec": 30,
+  "clone_model": "magi_2 with image_references (config.identity.face_refs) + audio_references, generate_audio true, segments <= 8 s, ASR-verified (see SKILL.md)",
+  "clone_segment_max_sec": 8.0
+ },
+ "budget": {
+  "_note": "null = no paid Higgsfield generation is allowed (gate refuses). Set by the user, in Higgsfield credits.",
+  "higgsfield_credits_per_reel": 300,
+  "higgsfield_credits_per_batch": null,
+  "max_auto_retries": 1
+ },
+ "identity": {
+  "approved": false,
+  "face_refs": [],
+  "source": "Your own photos in your Higgsfield account."
+ },
+ "box": {
+  "host": "user@your-render-server",
+  "dir": "/root/qv/reels",
+  "remotion_node_modules": "/root/qv/remotion/node_modules",
+  "node_bin": "/root/qv/node/bin",
+  "lock": "/root/qv/render.lock"
+ }
+}

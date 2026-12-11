@@ -1,0 +1,214 @@
+[
+{
+"t": 0.05,
+"k": "transition",
+"what": "ladder copy 2"
+},
+{
+"t": 1.42,
+"k": "pop",
+"what": "gold dot pulses"
+},
+{
+"t": 2.54,
+"k": "reveal",
+"what": "Buffett badge"
+},
+{
+"t": 3.81,
+"k": "pop",
+"what": "13F receipt + logo"
+},
+{
+"t": 5.68,
+"k": "counter",
+"what": "40 quarters ring",
+"dur": 1.4
+},
+{
+"t": 6.95,
+"k": "pill_up",
+"what": "since 2016"
+},
+{
+"t": 7.89,
+"k": "transition",
+"what": "three bars"
+},
+{
+"t": 8.37,
+"k": "counter",
+"what": "11.2% copy bar",
+"dur": 0.7
+},
+{
+"t": 11.36,
+"k": "counter",
+"what": "13.7% S&P bar",
+"dur": 0.7
+},
+{
+"t": 13.46,
+"k": "zap_link",
+"what": "Berkshire logo links"
+},
+{
+"t": 15.03,
+"k": "counter",
+"what": "12.7% Berkshire bar",
+"dur": 0.7
+},
+{
+"t": 16.45,
+"k": "slam",
+"what": "copy < own"
+},
+{
+"t": 19.26,
+"k": "transition",
+"what": "40-segment ring"
+},
+{
+"t": 19.36,
+"k": "counter",
+"what": "35 of 40",
+"dur": 1.5
+},
+{
+"t": 21.8,
+"k": "pill_up",
+"what": "biggest holding"
+},
+{
+"t": 22.93,
+"k": "big_reveal",
+"what": "Apple"
+},
+{
+"t": 23.7,
+"k": "transition",
+"what": "decade timeline"
+},
+{
+"t": 25.84,
+"k": "whoosh",
+"what": "timeline sweeps"
+},
+{
+"t": 27.0,
+"k": "pop",
+"what": "best idea + iPhone"
+},
+{
+"t": 28.23,
+"k": "reveal",
+"what": "iPhone rings"
+},
+{
+"t": 29.69,
+"k": "flip",
+"what": "flip phone opens"
+},
+{
+"t": 30.48,
+"k": "slam",
+"what": "2020"
+},
+{
+"t": 31.57,
+"k": "flip",
+"what": "coin + lattice"
+},
+{
+"t": 32.69,
+"k": "pill_up",
+"what": "luck test"
+},
+{
+"t": 34.26,
+"k": "pop",
+"what": "same sizes check"
+},
+{
+"t": 35.3,
+"k": "pop",
+"what": "same dates check"
+},
+{
+"t": 37.02,
+"k": "glitch",
+"what": "lattice reshuffles"
+},
+{
+"t": 37.7,
+"k": "pop",
+"what": "random stocks"
+},
+{
+"t": 40.46,
+"k": "counter",
+"what": "200 random copies",
+"dur": 1.05
+},
+{
+"t": 41.51,
+"k": "slam",
+"what": "200 lands"
+},
+{
+"t": 41.88,
+"k": "zap_link",
+"what": "real copy line"
+},
+{
+"t": 42.18,
+"k": "pop",
+"what": "question mark"
+},
+{
+"t": 44.7,
+"k": "counter",
+"what": "49.5% + 99 coral",
+"dur": 1.22
+},
+{
+"t": 45.25,
+"k": "pill_up",
+"what": "beat Buffett"
+},
+{
+"t": 45.97,
+"k": "verdict",
+"what": "49.5% lands"
+},
+{
+"t": 47.42,
+"k": "pill_down",
+"what": "skill struck"
+},
+{
+"t": 48.06,
+"k": "flip",
+"what": "coin flips"
+},
+{
+"t": 49.47,
+"k": "pop",
+"what": "bottle"
+},
+{
+"t": 50.56,
+"k": "transition",
+"what": "field + strip"
+},
+{
+"t": 51.68,
+"k": "reveal",
+"what": "good half bracket"
+},
+{
+"t": 52.43,
+"k": "pop",
+"what": "question mark"
+}
+]

@@ -1,0 +1,21 @@
+import React from "react";
+import { Act } from "./index";
+import { TICKS, wordOf } from "../data";
+import { Quantizer, Phyllo, AttnMatrix, RadialNet, RingTimeline, Chord, Roulette, Lattice } from "../hooks";
+import { LogSpiral, GpuSlab, Answer, CostArea } from "../figs/A01";
+const hp = { ticks: TICKS, wordOf };
+// 01_hook — cues: candle word stream book grow vault trade gpt probs next chart write ask | bill gpus answer cost fees burn one
+export const A01: Act = { id: "01_hook", build: (c) => [
+  { at: Math.max(0, c("candle") - 0.25), dy: 16, el: (t) => <Quantizer t={t} {...hp} /> },
+  { at: c("stream"), el: (t) => <Phyllo t={t} {...hp} /> },
+  { at: c("book"), dx: 20, el: (t) => <AttnMatrix t={t} {...hp} /> },
+  { at: c("grow"), el: (t) => <RadialNet t={t} {...hp} /> },
+  { at: c("vault"), el: (t) => <RingTimeline t={t} beats={[c("trade") - c("vault")]} {...hp} /> },
+  { at: c("gpt"), dx: 70, k: 1.06, el: (t) => <Chord t={t} {...hp} /> },
+  { at: c("probs"), dx: 40, k: 1.05, el: (t) => <Roulette t={t} beats={[c("next") - c("probs")]} {...hp} /> },
+  { at: c("chart"), el: (t) => <Lattice t={t} beats={[c("write") - c("chart"), c("ask") - c("chart")]} {...hp} /> },
+  { at: c("bill"), native: true, el: (t) => <LogSpiral t={t} b={28.32 - c("bill")} /> },
+  { at: c("gpus"), native: true, el: (t) => <GpuSlab t={t} b={33.56 - c("gpus")} /> },
+  { at: c("answer"), native: true, el: (t) => <Answer t={t} /> },
+  { at: c("cost"), native: true, el: (t) => <CostArea t={t} b={[c("fees") - c("cost"), c("burn") - c("cost"), c("one") + 0.3 - c("cost")]} /> },
+] };

@@ -1,0 +1,213 @@
+[
+{
+"t": 0.05,
+"k": "transition",
+"what": "ladder copy 3"
+},
+{
+"t": 2.39,
+"k": "whoosh",
+"what": "quarter timeline"
+},
+{
+"t": 2.99,
+"k": "slam",
+"what": "10 years"
+},
+{
+"t": 3.66,
+"k": "zap_link",
+"what": "cut at Aug 2021"
+},
+{
+"t": 6.92,
+"k": "pill_up",
+"what": "Wood +46.5%"
+},
+{
+"t": 7.92,
+"k": "pill_up",
+"what": "Laffont +35.9%"
+},
+{
+"t": 9.64,
+"k": "pill_up",
+"what": "Coleman +35.4%"
+},
+{
+"t": 11.81,
+"k": "pill_up",
+"what": "Burry +30.6%"
+},
+{
+"t": 12.86,
+"k": "pill_up",
+"what": "Mandel +30.3%"
+},
+{
+"t": 14.99,
+"k": "pop",
+"what": "Aug 2021 divider"
+},
+{
+"t": 18.13,
+"k": "zap_link",
+"what": "copy arrows"
+},
+{
+"t": 19.25,
+"k": "pop",
+"what": "question slots"
+},
+{
+"t": 21.52,
+"k": "crash",
+"what": "next five years bars"
+},
+{
+"t": 21.72,
+"k": "counter",
+"what": "8.4% counts",
+"dur": 0.45
+},
+{
+"t": 22.17,
+"k": "slam",
+"what": "8.4% lands"
+},
+{
+"t": 24.56,
+"k": "pill_up",
+"what": "S&P 11.4%"
+},
+{
+"t": 26.13,
+"k": "transition",
+"what": "index line"
+},
+{
+"t": 28.22,
+"k": "pill_down",
+"what": "top 5 8.4%/yr"
+},
+{
+"t": 30.09,
+"k": "slam",
+"what": "fund run by nobody"
+},
+{
+"t": 31.03,
+"k": "reveal",
+"what": "Cathie Wood badge"
+},
+{
+"t": 33.35,
+"k": "whoosh",
+"what": "Wood curve rises"
+},
+{
+"t": 35.29,
+"k": "pop",
+"what": "7.2x peak"
+},
+{
+"t": 36.56,
+"k": "tick",
+"what": "Feb 2021"
+},
+{
+"t": 38.51,
+"k": "crash",
+"what": "curve falls"
+},
+{
+"t": 39.4,
+"k": "glitch",
+"what": "-77%"
+},
+{
+"t": 43.22,
+"k": "pop",
+"what": "#1"
+},
+{
+"t": 45.95,
+"k": "pill_down",
+"what": "#23"
+},
+{
+"t": 47.63,
+"k": "pill_down",
+"what": "not a dip"
+},
+{
+"t": 49.9,
+"k": "transition",
+"what": "rank scatter"
+},
+{
+"t": 54.91,
+"k": "verdict",
+"what": "r = -0.07"
+},
+{
+"t": 57.45,
+"k": "pill_up",
+"what": "about zero"
+},
+{
+"t": 58.87,
+"k": "flip",
+"what": "coin"
+},
+{
+"t": 61.99,
+"k": "big_reveal",
+"what": "Burry point lit"
+},
+{
+"t": 63.59,
+"k": "transition",
+"what": "Burry node"
+},
+{
+"t": 64.83,
+"k": "pop",
+"what": "#4"
+},
+{
+"t": 66.32,
+"k": "pill_up",
+"what": "#2"
+},
+{
+"t": 68.64,
+"k": "pill_up",
+"what": "kept winning"
+},
+{
+"t": 69.36,
+"k": "transition",
+"what": "last 13F receipt"
+},
+{
+"t": 69.76,
+"k": "glitch",
+"what": "Nov 3, 2025"
+},
+{
+"t": 70.16,
+"k": "stamp",
+"what": "last 13F stamp"
+},
+{
+"t": 72.08,
+"k": "crash",
+"what": "node dashed"
+},
+{
+"t": 74.22,
+"k": "reveal",
+"what": "question mark"
+}
+]

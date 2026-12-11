@@ -1,0 +1,20 @@
+import React from "react";
+import { Act } from "./index";
+import { wordT } from "../figs/A12";
+import { BuildGPT, VolClock, FeeSpiral, TenSecond, YearRings, Part2Reveal, NewInputs, LikeFollow, LabDAG, PursuitAgent, FinalCTA, Outro } from "../figs/A13";
+const w = wordT("13_close");
+// 13_close — cues: can did nerv dir price test ask year vague edge part2 next social vol liq more like follow lab apply plug hedge xyz code nfa see
+export const A13: Act = { id: "13_close", build: (c) => [
+  { at: 0, native: true, el: (t) => <BuildGPT t={t} bD={c("did")} bOk={c("did") + 0.3} /> },
+  { at: c("nerv"), native: true, el: (t) => <VolClock t={t} bD={c("dir") - c("nerv")} /> },
+  { at: c("price"), native: true, el: (t) => <FeeSpiral t={t} bF={w("fees", c("price")) - c("price")} /> },
+  { at: c("test"), native: true, el: (t) => <TenSecond t={t} bQ={c("ask") - c("test")} /> },
+  { at: c("year"), native: true, el: (t) => <YearRings t={t} bV={c("vague") - c("year")} bE={c("edge") - c("year")} /> },
+  { at: c("part2"), native: true, el: (t) => <Part2Reveal t={t} bN={c("next") - c("part2")} b10={w("ten", c("next")) - c("part2")} /> },
+  { at: c("social"), native: true, el: (t) => <NewInputs t={t} bV={c("vol") - c("social")} bL={c("liq") - c("social")} bM={c("more") - c("social")} /> },
+  { at: c("like"), native: true, el: (t) => <LikeFollow t={t} bL={w("like", c("like")) - c("like")} bF={w("follow", c("follow")) - c("like")} /> },
+  { at: c("lab"), native: true, el: (t) => <LabDAG t={t} bC={w("code", c("lab")) - c("lab")} bA={w("openhedge", c("apply")) - c("lab")} /> },
+  { at: c("plug"), native: true, el: (t) => <PursuitAgent t={t} bH={c("hedge") - c("plug")} bF={w("follows", c("hedge")) - c("plug")} bR={w("hard", c("hedge")) - c("plug")} /> },
+  { at: c("xyz"), native: true, el: (t) => <FinalCTA t={t} bC={c("code") - c("xyz")} /> },
+  { at: c("nfa"), native: true, el: (t) => <Outro t={t} bS={c("see") - c("nfa")} /> },
+] };

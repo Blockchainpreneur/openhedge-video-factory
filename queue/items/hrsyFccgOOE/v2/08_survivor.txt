@@ -1,0 +1,9 @@
+{step}Attack five. What's left standing? {forget}Forget TQQQ. Forget the fifteen-cent stop. {plain}Plain QQQ. {stop60}A stop at ten percent of the daily range, about sixty cents. {slip}And two cents of slippage on every entry and every exit, which is pessimistic for QQQ.
+
+{k105}Twenty-five thousand dollars becomes a hundred and four thousand five hundred. {yr18}About eighteen percent a year. {y2022}In twenty twenty-two, QQQ lost thirty-three percent. This made seventeen. {corr}Its correlation with the market: zero point zero two. {accountant}It's the accountant of strategies. Boring. Beige. Still alive.
+
+{but}But before you quit your job. {bh}Buying and holding QQQ ended at about the same place, a hundred and twelve thousand. {lose}You lose eighty-two percent of your trades. {dd33}The worst drawdown: thirty-three percent. {y23}Twenty twenty-three: minus nine.
+
+{size}And one detail almost nobody checks. {e85}In eighty-five percent of the trades, your size isn't set by the one percent risk rule. {broker}It's set by the four-times leverage limit. {decides}Your broker's margin rules decide how much you make. {rule}Leverage isn't the problem. Leverage without a rule is. {oh}That's why the leveraged S and P five hundred strategy at OpenHedge, the company I founded, runs on one: {ma90}price against its ninety-day average, {out}out when volume and volatility turn, {in}back in when they calm down. {plug}You don't code anything. You plug it in.
+
+{back}Which brings us back to the question from the start. {q}Same strategy. Six point six million, or eighteen thousand. {whyq}Why did two cents destroy one version, and barely scratch the other?

@@ -1,0 +1,21 @@
+import React from "react";
+import { Act } from "./index";
+import { Rose, PairClouds, YieldCurve, YearSpiral, MinuteWord, TickLattice, MovesToWords, FatTails, PolarDay, Raster, BookYears, ChronosFan, ScaleQuant, Hilbert, Exchanges } from "../figs/A02";
+// 02_language — cues: markets eq com fx bonds years rth tick move ticks up down flat vocab range day total short human amazon chronos scale quant kronos klines exch serious
+export const A02: Act = { id: "02_language", build: (c) => { const n = (k: string) => ({ native: true as const, at: c(k) }); return [
+  { ...n("markets"), el: (t: number) => <Rose t={t} on={[1.91, 2.9, 4.46, 5.24]} /> },
+  { ...n("com"), el: (t: number) => <PairClouds t={t} b={7.93 - c("com")} /> },
+  { ...n("bonds"), el: (t: number) => <YieldCurve t={t} b={[9.56 - c("bonds"), 10.41 - c("bonds")]} /> },
+  { ...n("years"), el: (t: number) => <YearSpiral t={t} b={[15.5 - c("years"), c("rth") - c("years")]} /> },
+  { ...n("tick"), el: (t: number) => <MinuteWord t={t} b={[19.49 - c("tick"), c("move") - c("tick")]} /> },
+  { ...n("ticks"), el: (t: number) => <TickLattice t={t} /> },
+  { ...n("up"), el: (t: number) => <MovesToWords t={t} b={[0, c("down") - c("up"), c("flat") - c("up")]} /> },
+  { ...n("vocab"), el: (t: number) => <FatTails t={t} b={c("range") - c("vocab")} /> },
+  { ...n("day"), el: (t: number) => <PolarDay t={t} b={39.7 - c("day")} /> },
+  { ...n("total"), el: (t: number) => <Raster t={t} /> },
+  { ...n("short"), el: (t: number) => <BookYears t={t} b={c("human") - c("short")} /> },
+  { ...n("amazon"), el: (t: number) => <ChronosFan t={t} b={c("chronos") - c("amazon")} /> },
+  { ...n("scale"), el: (t: number) => <ScaleQuant t={t} b={c("quant") - c("scale")} /> },
+  { ...n("kronos"), el: (t: number) => <Hilbert t={t} b={65.16 - c("kronos")} /> },
+  { ...n("exch"), el: (t: number) => <Exchanges t={t} b={c("serious") - c("exch")} /> },
+]; } };

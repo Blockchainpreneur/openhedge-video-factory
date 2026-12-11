@@ -1,0 +1,34 @@
+import React from "react";
+import { Act } from "./index";
+import CUES from "../cues.json";
+const WORDS = (CUES as unknown as Record<string, { words: [number, string][] }>)["10_bounce"].words;
+const wt = (w: string, after: number) => (WORDS.find((x) => x[0] >= after && x[1].toLowerCase().startsWith(w)) ?? [after])[0];
+import { Discover, PriceYield, ZNCloud, ZBCloud, Fan, OrderBook, Prints, Saw, Tree, FlatMid, RollLattice, ACov, SpreadSquare, Rule, Scores, Rediscover, RoundTrip, Slip, LightCone, Aurora, CostCircles, Infra } from "../figs/A10";
+// 10_bounce — cues: disc bonds ten thirty huge know bounce last sell gap jump after nothing seller roll cov spread rule score redisc trade half slip hft aurora cheap infra infra2
+export const A10: Act = { id: "10_bounce", build: (c) => {
+  const b = (from: string, ...to: string[]) => to.map((x) => c(x) - c(from));
+  return [
+    { at: 0, native: true, el: (t) => <Discover t={t} /> },
+    { at: c("bonds"), native: true, el: (t) => <PriceYield t={t} /> },
+    { at: c("ten"), native: true, el: (t) => <ZNCloud t={t} /> },
+    { at: c("thirty"), native: true, el: (t) => <ZBCloud t={t} /> },
+    { at: c("huge"), native: true, el: (t) => <Fan t={t} /> },
+    { at: c("know"), native: true, el: (t) => <OrderBook t={t} beats={b("know", "bounce")} /> },
+    { at: c("last"), native: true, el: (t) => <Prints t={t} beats={b("last", "sell")} /> },
+    { at: c("gap"), native: true, el: (t) => <Saw t={t} beats={b("gap", "jump")} /> },
+    { at: c("after"), native: true, el: (t) => <Tree t={t} /> },
+    { at: c("nothing"), native: true, el: (t) => <FlatMid t={t} beats={b("nothing", "seller")} /> },
+    { at: c("roll"), native: true, el: (t) => <RollLattice t={t} /> },
+    { at: c("cov"), native: true, el: (t) => <ACov t={t} /> },
+    { at: c("spread"), native: true, el: (t) => <SpreadSquare t={t} /> },
+    { at: c("rule"), native: true, el: (t) => <Rule t={t} /> },
+    { at: c("score"), native: true, el: (t) => <Scores t={t} /> },
+    { at: c("redisc"), native: true, el: (t) => <Rediscover t={t} /> },
+    { at: c("trade"), native: true, el: (t) => <RoundTrip t={t} beats={[c("half") - c("trade"), wt("half", c("half")) - c("trade"), wt("before", c("half")) - c("trade")]} /> },
+    { at: c("slip"), native: true, el: (t) => <Slip t={t} /> },
+    { at: c("hft"), native: true, el: (t) => <LightCone t={t} /> },
+    { at: c("aurora"), native: true, el: (t) => <Aurora t={t} /> },
+    { at: c("cheap"), native: true, el: (t) => <CostCircles t={t} /> },
+    { at: c("infra"), native: true, el: (t) => <Infra t={t} beats={b("infra", "infra2")} /> },
+  ];
+} };

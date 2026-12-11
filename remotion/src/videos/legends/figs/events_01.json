@@ -1,0 +1,178 @@
+[
+{
+"t": 0,
+"k": "slam",
+"what": "field of 25 blooms"
+},
+{
+"t": 0.6,
+"k": "counter",
+"what": "25 counts",
+"dur": 0.55
+},
+{
+"t": 2.09,
+"k": "pop",
+"what": "legends pill"
+},
+{
+"t": 2.58,
+"k": "whoosh",
+"what": "13F receipts fan in"
+},
+{
+"t": 3.89,
+"k": "transition",
+"what": "quarter ring sweeps"
+},
+{
+"t": 4.14,
+"k": "whoosh",
+"what": "filings fan out"
+},
+{
+"t": 5.23,
+"k": "slam",
+"what": "10 years"
+},
+{
+"t": 6.5,
+"k": "zap_link",
+"what": "25 links converge"
+},
+{
+"t": 7.03,
+"k": "pill_up",
+"what": "All 25 14.7%"
+},
+{
+"t": 7.78,
+"k": "pop",
+"what": "+1.0 pt / yr"
+},
+{
+"t": 8.97,
+"k": "transition",
+"what": "S&P line draws"
+},
+{
+"t": 9.34,
+"k": "whoosh",
+"what": "5 nodes pulled out"
+},
+{
+"t": 9.79,
+"k": "pop",
+"what": "5 best pill"
+},
+{
+"t": 10.39,
+"k": "pill_down",
+"what": "8.4% coral slam"
+},
+{
+"t": 11.36,
+"k": "transition",
+"what": "receipt appears"
+},
+{
+"t": 11.74,
+"k": "reveal",
+"what": "Buffett badge"
+},
+{
+"t": 12.49,
+"k": "slam",
+"what": "copy 11.2%"
+},
+{
+"t": 12.86,
+"k": "verdict",
+"what": "< slams"
+},
+{
+"t": 13.37,
+"k": "reveal",
+"what": "own 12.7% Berkshire"
+},
+{
+"t": 15.08,
+"k": "reveal",
+"what": "one node glows mint"
+},
+{
+"t": 16.0,
+"k": "pop",
+"what": "kept winning stair"
+},
+{
+"t": 16.82,
+"k": "crash",
+"what": "node goes dashed"
+},
+{
+"t": 17.37,
+"k": "glitch",
+"what": "? on node"
+},
+{
+"t": 18.87,
+"k": "whoosh",
+"what": "four promises land"
+},
+{
+"t": 19.35,
+"k": "flip",
+"what": "coin flips"
+},
+{
+"t": 20.59,
+"k": "pop",
+"what": "fee trap focus"
+},
+{
+"t": 21.54,
+"k": "pill_up",
+"what": "14.7% mint"
+},
+{
+"t": 22.21,
+"k": "flip",
+"what": "flips to 12.7%"
+},
+{
+"t": 23.31,
+"k": "pop",
+"what": "one kept winning"
+},
+{
+"t": 24.11,
+"k": "pop",
+"what": "hit ring"
+},
+{
+"t": 24.92,
+"k": "zap_link",
+"what": "plug clicks"
+},
+{
+"t": 25.6,
+"k": "whoosh",
+"what": "line runs"
+},
+{
+"t": 26.57,
+"k": "crash",
+"what": "</> struck"
+},
+{
+"t": 27.94,
+"k": "reveal",
+"what": "big ?"
+},
+{
+"t": 29.04,
+"k": "zap_link",
+"what": "links converge"
+}
+]

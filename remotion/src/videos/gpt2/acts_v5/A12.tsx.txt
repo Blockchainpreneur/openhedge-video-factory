@@ -1,0 +1,19 @@
+import React from "react";
+import { Act } from "./index";
+import { ZipfACF, LetterRose, LotkaVolterra, Predictors97, DecaySpaghetti, HeatEdge, ScalingHope, TooBig, InfoSet, GPUCube, RiskConstraint, TSFMFail, wordT } from "../figs/A12";
+const w = wordT("12_why");
+// 12_why — cues: why lose grammar english pattern traded erased mclean study oos pub readers big data limit only noob nonews onemin xtx bw humans tsfm
+export const A12: Act = { id: "12_why", build: (c) => [
+  { at: 0, native: true, el: (t) => <ZipfACF t={t} bL={c("lose") + 0.15} /> },
+  { at: c("grammar"), native: true, el: (t) => <LetterRose t={t} bE={c("english") - c("grammar")} bC={w("doesnt", c("english")) - c("grammar")} /> },
+  { at: c("pattern"), native: true, el: (t) => <LotkaVolterra t={t} bT={c("traded") - c("pattern")} bE={c("erased") - c("pattern")} /> },
+  { at: c("mclean"), native: true, el: (t) => <Predictors97 t={t} bS={c("study") - c("mclean")} bN={w("ninety-seven", c("study")) - c("mclean")} /> },
+  { at: c("oos"), native: true, el: (t) => <DecaySpaghetti t={t} b26={w("twenty-six", c("oos")) - c("oos")} bP={c("pub") - c("oos")} b58={w("fifty-eight", c("pub")) - c("oos")} /> },
+  { at: c("readers"), native: true, el: (t) => <HeatEdge t={t} /> },
+  { at: c("big"), native: true, el: (t) => <ScalingHope t={t} bD={c("data") - c("big")} bB={w("bigger", c("data")) - c("big")} /> },
+  { at: c("limit"), native: true, el: (t) => <TooBig t={t} bY={w("seven", c("limit")) - c("limit")} bR={w("ten", c("limit")) - c("limit")} /> },
+  { at: c("only"), native: true, el: (t) => <InfoSet t={t} bB={c("noob") - c("only")} bN={c("nonews") - c("only")} bM={c("onemin") - c("only")} /> },
+  { at: c("xtx"), native: true, el: (t) => <GPUCube t={t} bN={w("gpus", c("xtx")) - c("xtx")} /> },
+  { at: c("bw"), native: true, el: (t) => <RiskConstraint t={t} bB={w("two", c("bw")) - c("bw")} bY={w("twenty-four", c("bw")) - c("bw")} bH={c("humans") - c("bw")} /> },
+  { at: c("tsfm"), native: true, el: (t) => <TSFMFail t={t} bR={w("review", c("tsfm")) - c("tsfm")} bO={w("off-the-shelf", c("tsfm")) - c("tsfm")} bF={w("foundation", c("tsfm")) - c("tsfm")} bP={w("poorly", c("tsfm")) - c("tsfm")} /> },
+] };

@@ -1,0 +1,5 @@
+{napkin}The rules fit on a napkin. {open}The market opens at nine thirty. {candle}You watch one five-minute candle on QQQ. {green}Green, you buy at nine thirty-five. {red}Red, you sell short. {doji}Flat, you go back to bed. {stop}Your stop sits at the other edge of that candle. {target}Your target is ten times what you risked, {close}and if nothing happens, you close at four. {risk}One percent of the account at risk, {lev}up to four times leverage, because that's what brokers give day traders.
+
+{crabel}The idea isn't new. Toby Crabel wrote about opening range breakouts in nineteen ninety. {news}The logic: the open is when all of last night's news finally gets a price, {conviction}and the first candle shows which side showed up with more conviction.
+
+{simple}Rules this simple usually mean one thing. The edge is fake. {find}Let's find out.
