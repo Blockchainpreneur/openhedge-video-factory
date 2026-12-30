@@ -7,6 +7,8 @@ Turns a source YouTube video into an original, narrated motion-graphics video: s
 | Path | What it does |
 |---|---|
 | `.claude/skills/video-pipeline` | The whole process, step by step, with the quality gates. **Read this first.** |
+| `remotion/src/videos/gate.py`, `brands.json` | The check before every render: every company or AI that is named shows its real logo, and no screen is saturated |
+| `remotion/src/videos/full15` | The engine to copy for a new video (with `full1`, `mini`, `astra2`, `estilo2`) |
 | `.claude/skills/video-script` | How scripts are written (hook, curiosity ladder, scoring loop) |
 | `.claude/skills/instagram-reels` | Vertical short-form variant |
 | `brand/` | Voice, storytelling, motion and script rules |
@@ -20,6 +22,7 @@ Turns a source YouTube video into an original, narrated motion-graphics video: s
 - API keys, server address, voice ID.
 - Media: rendered videos, narration audio, SFX files, photos and logos in `remotion/public/<video>/`. Old videos therefore will not render as they are; they are code examples.
 - Source videos and their transcripts (third-party content).
+- Silhouettes and account history: `remotion/src/estilo2/sil*.json` holds one generic figure and `mini/seda.json` made-up numbers. Replace them with yours.
 - Brand facts about the product being promoted. Create `brand/openhedge.md` (or your own) with your product one-liners and calls to action, and change the names in the skills.
 
 ## Requirements
@@ -37,7 +40,7 @@ cd ~/code/quant-video
 cp .env.example .env && $EDITOR .env && source .env
 mkdir -p ~/.config/secrets && echo "ELEVENLABS_API_KEY=..." > ~/.config/secrets/elevenlabs.env
 chmod 600 ~/.config/secrets/elevenlabs.env
-(cd remotion && npm ci)
+(cd remotion && npm ci && bash get_logos.sh)
 python3 voice/sound.py libgen                 # builds the SFX library (uses ElevenLabs credits)
 ```
 

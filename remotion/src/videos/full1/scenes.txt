@@ -1,0 +1,94 @@
+# id: phrase that starts the scene / inner cue / *inner cue that also cuts the background
+[02_setup]
+s2a: Here's what I did
+s2b: I took SPY / the five hundred
+s2c: and I gave Claude / Twenty twenty-four / and twenty twenty-five
+s2d: Then I took / *and locked it
+s2e: Claude knew / *It just couldn't
+s2f: The job fits / *Buy at four / Hold it while / *Sell the next
+s2g: Which nights / was up to
+s2h: And I added / Every time you buy / and every time / *you pay two
+s2i: It sounds like / *Remember those
+[03_loop]
+s3a: Then it started / Test an idea / *read the result / *change one / *and try again
+s3b: I went to make
+s3c: Every version gets / called the / *It's how much / compared with
+s3d: One is decent / I asked for
+s3e: Version one / just like / *It scored
+s3f: Version five / which is what / *Zero point six
+s3g: But version three / It only bought / *One point three / Now it had
+s3h: Version thirty-nine / If the trade / *If it isn't / *Two point four
+s3i: A hundred and / *it locked one / and wrote
+s3j: The whole thing / *My coffee
+[04_rule]
+s4a: So here's / It looks once / *and it asks
+s4b: Did the market / *If it didn't / *If it did
+s4c: second question / That means / *Two yeses / and it buys
+s4d: Then everyone / *News comes / *and you own
+s4e: At ten thirty / If the trade / *If not / and at three / no matter
+s4f: Buy when people / *hold while they / *and sell when
+s4g: And most days / Out of four / *it bought on
+s4h: I have never
+[05_result]
+s5a: Now, the money / over those
+s5b: Guess before / *did it beat
+s5c: It made two / *Doing nothing made / *So no
+s5d: But look at / Holding dropped / *The night rule
+s5e: And it was only
+s5f: Sixty-four of / *made money
+s5g: Its grade was / *and that's exactly
+s5h: So I tested / You take / *cut them / *shuffle them / and nudge
+s5i: Same rule / *All two hundred
+s5j: But every one / *There was only
+[06_sealed]
+s6a: Twenty twenty-six / *Two hundred forty-six
+s6b: The rule was / *and no second
+s6c: So, higher / or lower
+s6d: Here's the S / *And here's / It finished / *The S and P, eight
+s6e: And its worst / *against almost
+s6f: I should have / I went through / *And one of
+s6g: Friday, November / It bought after / *and on Monday / five percent
+s6h: That's one / *and almost half
+s6i: Take it out / *Less than
+s6j: So was that / *or one lucky
+[07_luck]
+s7a: To answer
+s7b: Claude tried
+s7c: So I built / *Every night / *They know
+s7d: Then I kept / *and I repeated
+s7e: The typical / *Claude's rule / *Basically
+s7f: To be fair / *so it had
+s7g: But if you / *luck will hand
+s7h: What luck can't / On the locked / *The rule got
+s7i: That's why / *trades in public
+s7j: Next, we're / with variable / *and a forty-two / A target
+s7k: So the rule / *But that still
+[08_cost]
+s8a: So I went / Every night SPY / *Eight thousand
+s8b: The nights won
+s8c: A lot of / *somebody has / *and one theory
+s8d: So the effect / *The funds / And the main / *while the
+s8e: Guess where
+s8f: Remember those / *To own only / you buy every / and you sell
+s8g: That's four / *And the average / four point oh
+s8h: The night makes / *and it costs
+s8i: Over thirty-three / *twenty-six thousand / *That's less
+[09_finale]
+s9a: Now look / It didn't / *It bought one / and only
+s9b: I ran that / *and it had
+s9c: Those nights / *The cost is
+s9d: After fees / *It won't / Just holding / *But it survived
+s9e: So that's how / *You buy all
+s9f: The edge was / *It was knowing
+[10_close]
+s10a: So now you / *the two hundred / *and the year / *Here's what
+s10b: If you want / *apply to
+s10c: If you'd rather
+s10d: OpenHedge has / *algorithmic models
+s10e: running on
+s10f: You create / *and you can / up to
+s10g: And you don't / Our public / *the one that's / is open
+s10h: Anyone can / *Past results
+s10i: The code and / *I'm the founder / and this is
+s10j: In part two / *where the market / and there is no
+s10k: Follow for / *And if you / leave a like

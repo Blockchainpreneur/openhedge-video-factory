@@ -1,0 +1,135 @@
+# One line per scene. "id: words that start it / words of each inner cue"; * = the background flips on that cue. [act] = voice file.
+[01_cold]
+a0: You have / ten thousand / two choices
+a1: Buy the Nasdaq / take a nap / or stay up / two in the / asking an AI / something smarter
+a2: Im not / great napper
+a3: So I asked / Claude Opus / Anthropics / new model / invent one / rule for
+a4: It could learn / sixteen years / Twelve more / stayed sealed / in a file
+a5: And before / Claude had to / write down / its own rule
+a6: Claudes rule / against buying / never touching / Same ten thousand / same twelve / all simulated
+a7: So who won / *And can an AI / how good / before anybody
+a8: Heres the plan / First what I / and the rule / Then where / Then what Claude / and who won / After that / And at the end / it all again
+a9: I build trading / *One of our public / is up more / sixteen hundred / in a year / and anyone can / *on Hyperliquid / trade by trade / *Past results
+[02_prompt]
+b0: Lets start / It isnt / money machine / Its a way / and a prediction / came close
+b1: I didnt ask / *I asked for reasons
+b2: For each idea / on the other / of the trade / and why would / keep paying
+b3: Then it could / from nineteen ninetynine / end of twenty / *Forty versions / at most / And a written / before opening
+b4: The market is / one fund / a hundred of / biggest companies / Nasdaq exchange
+b5: Every buy / two cents / per hundred
+b6: Now a big / The file was / by a rule / Claudes memory
+b7: Its knowledge / about October / twenty twentysix / so it was / those years
+b8: University of Florida / found that / telling a model / to ignore / doesnt stop / They tested
+b9: You can seal / not a memory
+[03_rule]
+c0: What survived / on a napkin / four steps
+c1: Step one / check if / closed lower / day before / Thats a red
+c2: Step two / three red days / buy the next / whole account
+c3: Step three / a day closes / highest price / Then sell / next morning
+c4: Step four / rest of the / Treasury bills / short loans / US government / little interest
+c5: On February / third red day / Next morning / four hundred thirtyfour
+c6: That same day / previous high / morning after / four hundred thirtynine
+c7: On ten thousand / a hundred and fifteen / after fees
+c8: It can also / In February / five hundred nineteen / three weeks / at under / Seven hundred sixtyseven
+[04_origin]
+d0: So where / come from
+d1: Claude started / Own less / Buy after an / Buy after three / Buy around / Buy new / And buy ugly / scary weeks
+d2: Why three / The idea / somebody is selling / whoever buys / gets paid
+d3: Two red days / all the time / Four or five / less money
+d4: Why sell / Because buyers / hurried seller / probably gone
+d5: Claude had already / another of / I still kept / tested best / flatters it
+d6: In total / twentyone versions
+d7: On the years / ten thousand dollars / a hundred sixtythree / Just holding / twentytwo thousand
+d8: Dont get / an exam / answers on
+[05_envelope]
+e0: Claude locked / its forecast / only then / open the sealed
+e1: Heres the envelope
+e2: Ten thousand dollars / about twentytwo / Not a hundred
+e3: About seventy / out of a / Worst fall / twenty percent
+e4: And its score / half of what / while studying
+e5: That score / what you earn / bit of bumpiness
+e6: Guess how / it got
+e7: Twenty thousand six / thirtyone dollars / About fourteen / own guess
+e8: It won / sixtyeight trades / average loss / average win
+e9: The score / zero point four / against zero / The worst / fourteen percent
+e10: Remember that / It isnt what / looks like
+e11: It also had / It gave itself / sixtyfive percent / my luck test / it didnt
+e12: And this is / proof of skill / especially from / heard how / story ends
+[06_winner]
+f0: So Claude against / *Who won
+f1: The Nasdaq / By a lot
+f2: Buying on the / never touching / turned ten / seventyone thousand four
+f3: Claudes rule made / twenty thousand six / thirtyone
+f4: The envelope saw / with help / It said holding / sixty thousand / and gave the / five percent / beating it
+f5: The rule finished / only two / twelve
+f6: Its best / twentyfour percent / while holding / thirtytwo
+f7: Then the luck / Ten thousand copies / random days / as often / stay as long
+f8: The rule beat / eightysix / Before any / the bar / ninetyfive
+f9: So I cant / from luck
+f10: I tried eleven / other funds / none cleared
+f11: With ten times / ends below / left in bills
+f12: One more against / Two red days / instead of three / fortyfive thousand / I had rejected / switching now / would be
+[07_stops]
+g0: Thats what held / *Now the mistakes / people lose / Same rule / same twelve
+g1: Mistake one / safety net
+g2: A stop loss / for you / price drops / too far / Youve heard / always have
+g3: So guess / three percent stop / falling prices
+g4: Ten thousand three / twentyeight / Twelve years / barely three
+g5: Two or five / far behind
+g6: The three percent / thirtyseven times / in thirtytwo / without it
+g7: It sells right / rule says / wait
+g8: Mistake two / for proof
+g9: You see three / but you want / before buying
+g10: Twelve thousand nine / Much of the / already gone
+g11: Mistake three / arriving late
+g12: You buy at / end of the / of the morning
+g13: Thirteen thousand seven / twentyeight / few hours / seven thousand dollars / missing
+[08_greed]
+h0: Mistake four / tripling
+h1: A real fund / TQQQ / three times / each day
+h2: With it / ends near / thirtyeight thousand
+h3: Still far / plain Nasdaq / fortythree percent / on the way
+h4: Yes just / that fund / two hundred seventyeight / after falling / eightytwo percent
+h5: Mistake five / try everything
+h6: It tested / ninetysix rules / two years / the best
+h7: Score two / six nine / Genius
+h8: On the sealed / zero point three / fall of almost / a third
+h9: to end about / mine did
+h10: Bailey López / others warned / enough tries / always look
+h11: Mistake six / judging a rule / nothing beside
+h12: Remember the fourteen / Holding fell / thirtyseven / looks like / careful choice
+h13: But put / in the fund / in bills / never touch
+h14: Its worst fall / just over
+h15: It ended / seventeen thousand / paid better / bit of bumpiness
+h16: The small fall / staying out / being clever
+[09_finale]
+i0: So Claude against / *Who won
+i1: The Nasdaq / Seventyone thousand / quite twentyone
+i2: The nap / staying up
+i3: And can an / how good / idea is
+i4: On the rules / this time / came close
+i5: Once and / memory that / had peeked
+i6: So heres what / isnt the / trading rule
+i7: Before you trust / AIs strategy / write the answer / before anybody / the envelope
+i8: Then put / right next
+i9: If it cant / a nap / saved yourself / late nights
+[09b_rules]
+r0: Once more / The rule as
+r1: One check / Two after / buy the next / Three after / sell the next / Four the rest / wait in bills
+r2: And remember / did not beat
+r3: The part Id / Ask for / Limit the / Seal some / the forecast / Compare with
+r4: The mistakes to / a tight / waiting for / arriving late / tripling it / trying everything / judging it
+r5: One warning / nap isnt / From two thousand / two thousand two / holding that / eightythree percent
+r6: All these / before taxes
+[10_close]
+z0: Now your turn
+z1: If you want / like this / apply to / OpenHedge Lab
+z2: If youd rather / plug and play
+z3: OpenHedge has / algorithmic models / tested and documented
+z3b: running on
+z4: You create / under a minute / and you can / up to / USDC
+z5: And you dont / Our public account / the one thats / sixteen hundred / is open / Anyone can / trade by trade / *Past results
+z6: Next were / S and P / variable leverage / fortytwo percent / A target / not a promise
+z7: The code and / Im the founder / and this is
+z8: In part two / a different question / not when to / but how much / Because fifteen / no rule at / never fell / five percent
+z9: Follow for / and model / *And if youd / picked the nap / leave a

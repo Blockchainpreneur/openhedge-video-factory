@@ -1,0 +1,8 @@
+#!/bin/bash
+# seda.sh stills <out.jpg> | seda.sh render : 4 sub-frames per frame, averaged into real motion blur
+set -euo pipefail
+B=${QV_BOX:?set QV_BOX}; R=/root/qv/qhn7b; cd ~/code/quant-video/remotion; rsync -a src/videos/mini src/videos/astra2 $B:$R/rm/src/videos/
+ssh $B "cd $R/rm && export PATH=/root/qv/node/bin:\$PATH && nice npx remotion bundle src/videos/mini/Seda4Root.tsx --out-dir=$R/bundleS --public-dir=$R/pub --log=error >/dev/null; (nice npx tsc --noEmit -p . 2>&1 | grep mini/Seda4 || true)"
+D=$(python3 -c "import json;print(round((json.load(open('src/videos/mini/seda.json'))['end']+1.1)*30))"); echo frames $D
+if [ "$1" = stills ]; then ssh $B "mkdir -p $R/sts; rm -f $R/sts/*; cd $R/rm; export PATH=/root/qv/node/bin:\$PATH; F=\$(for i in \$(seq 14 30 $((D-2))); do echo Seda:\$((i*4)); done); echo \$F | tr ' ' '\n' | xargs -P3 -n 20 nice node src/estilo2/stills.mjs $R/bundleS $R/sts; /root/qv/yt/bin/python src/estilo2/sheet3.py $R/sts $R/mS.jpg 8 400 \$F"; scp -q $B:$R/mS.jpg "$2"
+else ssh $B "cd $R/rm; export PATH=/root/qv/node/bin:\$PATH; T=$((D*4)); H=\$((D*2)); H=$((D/4*4)); for p in 0 1 2 3; do s=\$((p*H)); e=\$((p==3?T-1:s+H-1)); nice -n 12 npx remotion render $R/bundleS Seda $R/seda\$p.mp4 --frames=\$s-\$e --muted --crf=12 --concurrency=3 --timeout=120000 --log=error & done; wait; (for p in 0 1 2 3; do echo file $R/seda\$p.mp4; done) > $R/seda.txt; nice ffmpeg -loglevel error -y -f concat -safe 0 -i $R/seda.txt -vf \"tmix=frames=4:weights='1 1 1 1',select='eq(mod(n,4),3)',setpts=N/(30*TB)\" -r 30 -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p $R/seda.mp4; ffprobe -v error -show_entries stream=nb_frames,duration -of csv=p=0 $R/seda.mp4"; fi
