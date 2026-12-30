@@ -1,0 +1,41 @@
+2026-12-26 23:53:01
+learn trades 197 won 149 avg% 1.354 median% 1.134 t 5.68 avg win/loss 2.47 -2.12 sessions 3.44 best/worst 18.0 -17.6
+  avg any same-length stretch % 0.121 | without 5 best trades end x 6.926 vs 12.713
+  stop 0.02 trades-only x 2.446 hits 76 of which the rule ended better 59 stop costs in 100.0 % of resamples
+  stop 0.03 trades-only x 2.85 hits 58 of which the rule ended better 49 stop costs in 100.0 % of resamples
+  stop 0.05 trades-only x 3.941 hits 33 of which the rule ended better 27 stop costs in 100.0 % of resamples
+sealed trades 135 won 92 avg% 0.401 median% 0.62 t 2.4 avg win/loss 1.44 -1.82 sessions 3.37 best/worst 4.5 -7.7
+  avg any same-length stretch % 0.248 | without 5 best trades end x 1.37 vs 1.673
+  stop 0.02 trades-only x 1.069 hits 48 of which the rule ended better 36 stop costs in 99.9 % of resamples
+  stop 0.03 trades-only x 0.837 hits 37 of which the rule ended better 32 stop costs in 100.0 % of resamples
+  stop 0.05 trades-only x 0.964 hits 18 of which the rule ended better 17 stop costs in 100.0 % of resamples
+  ex 2018-03-01 signal; buy 2018-03-02 162.5 sell 2018-03-06 168.65 % 3.74
+  ex 2022-07-13 signal; buy 2022-07-14 282.99 sell 2022-07-18 294.72 % 4.1
+  ex 2025-04-21 signal; buy 2025-04-22 438.82 sell 2025-04-23 458.17 % 4.37
+  ex 2022-11-29 signal; buy 2022-11-30 280.84 sell 2022-12-01 293.69 % 4.53
+  ex 2025-02-24 signal; buy 2025-02-25 519.24 sell 2025-03-17 479.61 % -7.67
+  ex 2021-02-18 signal; buy 2021-02-19 333.86 sell 2021-02-25 321.39 % -3.77
+  ex 2016-01-04 signal; buy 2016-01-05 110.04 sell 2016-01-13 105.97 % -3.74
+  ex 2026-11-16 signal; buy 2026-11-17 663.05 sell 2026-11-24 640.04 % -3.51
+  ex 2026-02-05 signal; buy 2026-02-06 600.19 sell 2026-02-09 607.54 % 1.18
+  ex 2021-12-20 signal; buy 2021-12-21 384.05 sell 2021-12-22 388.91 % 1.22
+  ex 2018-09-06 signal; buy 2018-09-07 180.5 sell 2018-09-12 182.85 % 1.26
+  ex 2022-02-18 signal; buy 2022-02-22 338.49 sell 2022-02-28 342.51 % 1.15
+  ex 2024-02-21 signal; buy 2024-02-22 434.49 sell 2024-02-23 439.65 % 1.15
+  ex 2025-01-14 signal; buy 2025-01-15 513.03 sell 2025-01-16 518.98 % 1.12
+rule 20631
+confirm 12944
+green 17392
+rule ahead of confirm learn 99.9 % of 21-day block resamples
+rule ahead of confirm sealed 96.7 % of 21-day block resamples
+rule ahead of late learn 100.0 % of 21-day block resamples
+rule ahead of late sealed 95.6 % of 21-day block resamples
+rule ahead of first green learn 99.6 % of 21-day block resamples
+rule ahead of first green sealed 82.4 % of 21-day block resamples
+rule ahead of hold learn 97.3 % of 21-day block resamples
+rule ahead of hold sealed 2.4 % of 21-day block resamples
+LEDGER sealed 20631 2026-12-24 on 2026-12-23: 20629 fall -14.4 closed 135
+learn rule fall -25.9 top 2001-06-12 low 2001-09-20
+learn hold fall -83.1 top 2000-03-24 low 2002-10-08
+sealed rule fall -14.4 top 2018-10-08 low 2020-02-27
+sealed hold fall -36.7 top 2021-11-19 low 2022-10-12

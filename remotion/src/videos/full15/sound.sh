@@ -2,7 +2,7 @@
 # sound.sh: voice of the item + tl.json -> mix.wav on the box, with its loudness and a transcript of the mix. Run after build.py.
 set -euo pipefail
 H="$(cd "$(dirname "$0")" && pwd)"; source "$H/video.env"        # per video: video.env
-B=${QV_BOX:?set QV_BOX}; R=/root/qv/v$N/full; A="$H/../../../../queue/items/$ID/$V/audio"
+B=${QV_BOX:?set QV_BOX, see env.example}; R=/root/qv/v$N/full; A="$H/../../../../queue/items/$ID/$V/audio"
 ssh $B "mkdir -p $R"
 for f in $(python3 -c "import json;print(*[a['a'] for a in json.load(open('$H/tl.json'))['acts']])"); do rsync -a "$A/$f.wav" $B:$R/; done
 rsync -a "$H/tl.json" "$H/mix.py" "$H/softhigh.py" "$H/mix01.py" $B:$R/

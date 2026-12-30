@@ -1,0 +1,11 @@
+You have ten thousand dollars and two choices. Buy the Nasdaq and take a nap, or stay up until two in the morning asking an AI for something smarter. I'm not a great napper.
+
+So I asked Claude Opus five point six, Anthropic's new model, to invent one trading rule for the Nasdaq. It could learn on sixteen years of prices. Twelve more stayed sealed in a file. And before opening it, Claude had to write down how its own rule would do.
+
+Claude's rule against buying the Nasdaq and never touching it. Same ten thousand dollars, same twelve years, all simulated. So, who won?
+
+And can an AI tell how good its own idea is, before anybody checks?
+
+Here's the plan. First, what I asked for, and the rule in four steps. Then, where it came from. Then, what Claude predicted, and who won. After that, the mistakes people make with it. And at the end, it all again.
+
+I build trading models at OpenHedge. One of our public accounts is up more than sixteen hundred percent in a year, and anyone can audit it on Hyperliquid, trade by trade. Past results aren't a promise.

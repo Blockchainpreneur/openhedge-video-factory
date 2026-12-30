@@ -1,5 +1,7 @@
 # Voice — Luis Telleria (OpenHedge)
 
+> **Where this disagrees with `.claude/skills/video-script/SKILL.md` or `.claude/skills/video-pipeline/mono-style.md` (2026-12-23), those two win.**
+
 Source: the founder's own description (2026-11-23). The channel is 100% English.
 Never name the two public figures his style resembles. Describe the traits, never the people.
 

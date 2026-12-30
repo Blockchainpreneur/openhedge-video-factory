@@ -1,7 +1,7 @@
 #!/bin/bash
 # Everything runs on the box. box.sh stills comp:frame ... | box.sh render comp ...   Results land in $OUT_DIR on the Mac.
 set -euo pipefail
-B=${QV_BOX:?set QV_BOX}; R=/root/qv/estilo2; M=$1; shift; Q=~/code/quant-video; OUT_DIR=${OUT_DIR:-$Q/preview/estilo2/vid}; mkdir -p "$OUT_DIR"
+B=${QV_BOX:?set QV_BOX, see env.example}; R=/root/qv/estilo2; M=$1; shift; Q=${QV_REPO:?}; OUT_DIR=${OUT_DIR:-$Q/preview/estilo2/vid}; mkdir -p "$OUT_DIR"
 ssh $B "mkdir -p $R/pub/snd $R/pub/fonts $R/pub/voz $R/out && cp $R/snd/*.wav $R/pub/snd/"
 rsync -a $Q/remotion/src/estilo2/ $B:/root/qv/remotion/src/estilo2/
 rsync -a $Q/preview/estilo2/fonts/ $B:$R/pub/fonts/; rsync -a $Q/preview/estilo2/voz/ $B:$R/pub/voz/

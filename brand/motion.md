@@ -1,5 +1,7 @@
 # Motion system v2 — full-screen scientific geometry
 
+> **Where this disagrees with `.claude/skills/video-script/SKILL.md` or `.claude/skills/video-pipeline/mono-style.md` (2026-12-23), those two win.**
+
 Approved by the user on 2026-11-24 after three rejected directions. This is the standard for every video; the v1 scene library below it is reference material only.
 
 ## What was rejected, and why

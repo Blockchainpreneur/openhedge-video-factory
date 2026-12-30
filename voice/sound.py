@@ -1,21 +1,26 @@
-"""Music beds + SFX for a video version (ElevenLabs music & sound-generation APIs) and the box-side mix script. v2 (2026-11-29).
+"""Music beds + SFX for a video version and the box-side mix script. v3 (2026-12-15: music NEVER from ElevenLabs).
 
 Usage:
-  python3 voice/sound.py gen <ver_dir> <cues.json>    # music (2 takes/segment, composition plan) + custom sfx + lib copies -> <ver_dir>/sound/
-                                                       #   then auto-runs `pick` on the box (scores takes, keeps the best, logs sound/picks.json)
-  python3 voice/sound.py pick <ver_dir>               # box-side take picker only (if gen ran with NOPICK=1)
+  python3 voice/sound.py gen <ver_dir> <cues.json> [--seg 0,2] [--tag X] [--no-pull] [--allow-eleven-sfx] [--mixkit|--from-lib|--ace [--takes N] [--max-chunk 60]]
+        # palette SFX copies -> <ver_dir>/sound/, then music via voice/music_ace.py -> sound/music_NN.mp3 + sound/picks.json.
+        # Music source (music_ace.DEFAULT_SRC when no flag): --mixkit = curated Mixkit tracks chosen per mood/act
+        # (voice/music_mixkit.py, box, seconds; Content-ID caveat there); --from-lib = ACE bed library voice/music_lib/.
+        # --ace: generate this version with ACE-Step 1.5 on the box instead (flock /root/qv/render.lock, ~1 h per segment
+        # under load: only when the user asks for bespoke music). New library moods: music_ace.py libgen <mood>.
+        # Custom name/prompt SFX would call ElevenLabs: gen exits unless --allow-eleven-sfx is passed.
+  python3 voice/sound.py pick <ver_dir>               # legacy box-side take picker for sound/takes/music_NN_t*.mp3
   python3 voice/sound.py mixsh <ver_dir> <cues.json>  # print the bash mix script (run ON THE BOX: apt ffmpeg) -> mix.m4a
-  python3 voice/sound.py plan <ver_dir> <cues.json>   # print the composition plans that gen would send (no API calls)
-  python3 voice/sound.py libgen [name ...]            # (re)build the curated palette voice/sfxlib/ from sfxlib/spec.json (2 takes, box picks)
+  python3 voice/sound.py plan <ver_dir> <cues.json>   # print the ACE chunk plan + time estimate + the Mixkit track per act (no box / API calls)
+  python3 voice/sound.py libgen [name ...] --allow-eleven-sfx  # (re)build voice/sfxlib/ from sfxlib/spec.json (ElevenLabs SFX API)
 
 sound.json (full schema + example: .claude/skills/video-pipeline/SKILL.md step 4). Backward compatible with v1 files:
-  music[]: {"from","to","prompt"}                      legacy free prompt (prompt API, instrumental forced)
-           {"from","to","mood"|"sections",...}         v2 composition plan: house identity + one section per act, exact durations
-  sfx[]:   {"act","cue","name","prompt","dur","gain"}  legacy custom sound (generated once into sound/sfx_<name>.mp3)
+  music[]: {"from","to","prompt"}                      legacy free prompt (used as the ACE caption, instrumental forced)
+           {"from","to","mood"|"sections",...}         house identity + one chunk per act (act boundaries = arc changes)
+  sfx[]:   {"act","cue","name","prompt","dur","gain"}  legacy custom sound (sound/sfx_<name>.mp3; generating it needs --allow-eleven-sfx)
            {"act","cue","lib":"impact_heavy"}          curated palette sound; "kit":"slam" = preset layer stack;
            {"act","cue","layers":[{"lib",..,"off","gain"}]}  several sounds on one cue; {"act","cue","roll":"tick","dur":s} counter roll
            common: "gain" dB (entry level; layer gains add), "off" s from the cue, "align":"end" (sound ENDS at the cue: risers)
-  mix:     {"musicDb":-20,"sfxDb":0,"verbDb":-14,"duck":true}
+  mix:     {"musicDb":-20,"sfxDb":0,"verbDb":-14,"duck":true,"lufs":-14}   ("lufs" optional: final loudness for YouTube)
 Timeline = same plan as the renderer: first act at 0.3 s, then each act starts after the previous one's dur + 0.5 s.
 A music segment covers [start(from) - 0.5, end(to) + 1.5]; segments crossfade over 1.5 s. Never prints the API key.
 """
@@ -25,9 +30,8 @@ ROOT = pathlib.Path(__file__).resolve().parent
 LIB = ROOT / "sfxlib"
 BOX = os.environ.get("QV_BOX", "user@your-render-server")
 BOXPY = "/root/qv/yt/bin/python"
-MUSIC_MODEL = "music_v2"  # music_v1 (global/sections plan) is removed by ElevenLabs on 2027-01-31; both wire formats are supported
 
-# ---------- channel house identity (no artist names: the API rejects them) ----------
+# ---------- channel house identity (no artist names; used by music_ace.py for the ACE-Step captions) ----------
 HOUSE = {
     "styles": ["dark minimal electronic documentary score", "analog synth bass ostinato in D minor", "felt piano motif with soft hammer noise",
                "tight dry analog drum machine, crisp rimshots", "granular glitch textures and clock-like ticking percussion",
@@ -81,61 +85,7 @@ def seg_span(m, P):
     a = P[m["from"]][0] - 0.5; b = P[m["to"]][0] + P[m["to"]][1] + 1.5
     return max(0.0, a), b
 
-# ---------- music: composition plans ----------
-def music_plan(m, P, S):
-    """Model-agnostic plan: global styles + one section per act (exact ms from the timeline), clamped 3-120 s per section."""
-    house = {**HOUSE, **S.get("house", {})}
-    acts = list(P); i0, i1 = acts.index(m["from"]), acts.index(m["to"])
-    a, b = seg_span(m, P); secs_cfg = m.get("sections", {})
-    first_mood = m.get("mood") or (lambda c: c if isinstance(c, str) else c.get("mood"))(secs_cfg.get(acts[i0], {})) or "build"
-    bpm = m.get("bpm", MOODS.get(first_mood, {}).get("bpm", 100))
-    gpos = list(house["styles"]) + [f"{bpm} BPM", f"key of {m.get('key', house['key'])}"] + m.get("styles", [])
-    gneg = list(dict.fromkeys(house["neg"] + m.get("neg", [])))
-    sections = []
-    for k in range(i0, i1 + 1):
-        act = acts[k]; s0 = a if k == i0 else P[act][0]; s1 = b if k == i1 else P[acts[k + 1]][0]
-        c = secs_cfg.get(act, m.get("mood", first_mood)); c = {"mood": c} if isinstance(c, str) else c
-        loc = MOODS.get(c.get("mood", first_mood), {}).get("styles", []) + c.get("styles", [])
-        dur = s1 - s0; parts = max(1, int(dur // 120) + (1 if dur % 120 > 0 and dur > 120 else 0))
-        for p in range(parts):
-            sections.append({"name": act + (f" part {p + 1}" if parts > 1 else ""), "mood": c.get("mood", first_mood), "pos": loc, "neg": c.get("neg", []), "ms": int(dur / parts * 1000)})
-    for s in sections: s["ms"] = max(3000, min(120000, s["ms"]))
-    return {"pos": gpos, "neg": gneg, "sections": sections}
-
-def wire(pl, model):
-    if model == "music_v1":
-        return {"positive_global_styles": pl["pos"], "negative_global_styles": pl["neg"],
-                "sections": [{"section_name": s["name"][:100], "positive_local_styles": s["pos"], "negative_local_styles": s["neg"], "duration_ms": s["ms"], "lines": []} for s in pl["sections"]]}
-    ch = []
-    for j, s in enumerate(pl["sections"]):
-        pos = (pl["pos"] if j == 0 else pl["pos"][:4] + pl["pos"][-3:]) + s["pos"]
-        tag = "Intro" if j == 0 else ("Outro" if j == len(pl["sections"]) - 1 and len(pl["sections"]) > 2 else f"Section {j + 1}")
-        ch.append({"text": f"[{tag} - {s['mood']}] {{instrumental, {', '.join(s['pos']) or 'continue the groove'}}}", "duration_ms": s["ms"],
-                   "positive_styles": pos, "negative_styles": pl["neg"] + s["neg"]})
-    return {"chunks": ch}
-
-VARIANTS = ["", "alternate arrangement with a different melodic voicing and rhythm pattern", "sparser and more spacious take with a different motif and drum pattern"]
-
-def gen_music(S, P, od):
-    td = od / "takes"; td.mkdir(exist_ok=True); takes = S.get("takes", 2); model = S.get("musicModel", MUSIC_MODEL); need_pick = False
-    for i, m in enumerate(S.get("music", [])):
-        if (od / f"music_{i:02d}.mp3").exists() and (od / f"music_{i:02d}.mp3").stat().st_size > 10000: continue
-        a, b = seg_span(m, P); L = int(max(10, b - a) * 1000)
-        legacy = "prompt" in m and "mood" not in m and "sections" not in m
-        plan = None if legacy else music_plan(m, P, S)
-        for t in range(takes):
-            # take 0 = the plain request. Takes > 0 add a variation style: ElevenLabs returns a byte-identical file for an identical
-            # request, so without this the "2 takes" were one take (found 2026-11-30 on hft_v1).
-            var = VARIANTS[t % len(VARIANTS)] if t else ""
-            if legacy: body = {"prompt": m["prompt"] + (", " + var if var else ""), "music_length_ms": min(L, 300000), "force_instrumental": True, "model_id": model}
-            else: body = {"composition_plan": wire({**plan, "pos": plan["pos"] + ([var] if var else [])}, model), "model_id": model}
-            out = td / f"music_{i:02d}_t{t}.mp3"
-            if out.exists() and out.stat().st_size > 10000: need_pick = True; continue
-            for attempt in range(3):
-                code = post("https://api.elevenlabs.io/v1/music?output_format=mp3_44100_192", body, out)
-                if code == "200" and out.stat().st_size > 10000: print("music", i, m["from"], "→", m["to"], f"{L / 1000:.0f}s take {t}"); need_pick = True; break
-                print("music retry", i, t, code, out.read_text(errors="ignore")[:300] if out.exists() else ""); time.sleep(5)
-    return need_pick
+# (music_v1/v2 composition-plan wire format + gen_music removed 2026-12-15: music NEVER from ElevenLabs -> voice/music_ace.py)
 
 # ---------- sfx: entries -> flat instances ----------
 def expand(S, idx):
@@ -164,17 +114,20 @@ def expand(S, idx):
             out.append({**base, "file": f, "gain": g, "off": off, "end": align, "src": src})
     return out
 
-def gen(vd, cj):
+def gen(vd, cj, allow_eleven_sfx=False, ace_opts=None):
+    """Palette SFX copies + (only with allow_eleven_sfx) legacy custom ElevenLabs SFX, then music via ACE-Step on the box.
+    Music NEVER calls ElevenLabs (user rule 2026-12-15): it is delegated to voice/music_ace.py."""
     S = json.load(open(vd / "sound.json")); C = json.load(open(cj)); P, total = plan(C); od = vd / "sound"; od.mkdir(exist_ok=True)
-    need_pick = gen_music(S, P, od)
     prompts = {s["name"]: s for s in S.get("sfx", []) if s.get("prompt")}
     for s in S.get("sfx", []):
         for l in s.get("layers", []):
             if l.get("prompt"): prompts[l["name"]] = l
-    for name, s in prompts.items():
-        out = od / f"sfx_{name}.mp3"
-        if out.exists() and out.stat().st_size > 2000: continue
-        code = post("https://api.elevenlabs.io/v1/sound-generation", {"text": s["prompt"], "duration_seconds": max(0.5, s.get("dur", 1.5)), "prompt_influence": 0.6}, out)
+    todo = {n: s for n, s in prompts.items() if not ((od / f"sfx_{n}.mp3").exists() and (od / f"sfx_{n}.mp3").stat().st_size > 2000)}
+    if todo and not allow_eleven_sfx:
+        sys.exit(f"custom SFX {sorted(todo)} would call the ElevenLabs sound-generation API (credits are reserved for the voice). "
+                 "Use palette sounds from voice/sfxlib/index.json (\"lib\"/\"kit\"/\"layers\"), or pass --allow-eleven-sfx explicitly.")
+    for name, s in todo.items():
+        code = post("https://api.elevenlabs.io/v1/sound-generation", {"text": s["prompt"], "duration_seconds": max(0.5, s.get("dur", 1.5)), "prompt_influence": 0.6}, od / f"sfx_{name}.mp3")
         print("sfx", name, code)
     idx = lib_index(); used = {i["src"][1] for i in expand(S, idx) if i["src"][0] == "lib"}
     miss = sorted(n for n in used if n not in idx)
@@ -182,7 +135,8 @@ def gen(vd, cj):
     for n in used: shutil.copyfile(LIB / f"{n}.mp3", od / f"lib_{n}.mp3")
     if used or prompts: shutil.copyfile(LIB / "ir_short.wav", od / "ir_short.wav")
     print(f"lib sounds copied: {len(used)}")
-    if need_pick and not os.environ.get("NOPICK"): pick(vd)
+    import music_ace  # ACE-Step 1.5 on the box (flock render.lock, nice 19); skips existing music_NN.mp3
+    music_ace.gen(vd, cj, **(ace_opts or {}))
 
 def box(cmd): return subprocess.run(["ssh", BOX, cmd], check=True)
 
@@ -254,12 +208,15 @@ def mixsh(vd, cj):
         else:
             f.append(comp + "[fxb]")
         f.append("[fxb][v3]sidechaincompress=threshold=0.06:ratio=2.5:attack=5:release=200[fx]"); outs.append("[fx]")
-    f.append(f"{''.join(outs)}amix=inputs={len(outs)}:normalize=0,alimiter=limit=0.95[out]")
-    return ("ffmpeg -loglevel error -y " + " ".join(ins) + " -filter_complex \"" + ";".join(f) + f"\" -map \"[out]\" -t {total:.2f} -c:a aac -b:a 192k mix.m4a"
+    # opt-in ("mix": {"lufs": -14}): YouTube plays at -14 LUFS and never turns quiet videos up; ours measured about -20
+    loud = f"loudnorm=I={M['lufs']}:TP=-1.5:LRA=11,aresample=48000," if M.get("lufs") else ""
+    f.append(f"{''.join(outs)}amix=inputs={len(outs)}:normalize=0,{loud}alimiter=limit={0.84 if loud else 0.95}[out]")
+    return ("ffmpeg -loglevel error -y " + " ".join(ins) + " -filter_complex \"" + ";".join(f) + f"\" -map \"[out]\" -t {total:.2f} -c:a aac -b:a {320 if loud else 192}k mix.m4a"
             + f"\n# sfx instances: {len(inst)} from {len(files)} files")
 
 # ---------- palette build ----------
-def libgen(names):
+def libgen(names, allow_eleven_sfx=False):
+    if not allow_eleven_sfx: sys.exit("libgen calls the ElevenLabs sound-generation API (credits are reserved for the voice): pass --allow-eleven-sfx explicitly")
     spec = json.load(open(LIB / "spec.json")); suf = spec.get("suffix", "")
     todo = [e for e in spec["sfx"] if not names or e["name"] in names]
     td = LIB / "_takes"; td.mkdir(exist_ok=True)
@@ -284,15 +241,17 @@ def libgen(names):
     shutil.rmtree(td)
 
 if __name__ == "__main__":
-    cmd = sys.argv[1]
-    if cmd == "libgen": libgen(sys.argv[2:]); sys.exit()
-    vd = pathlib.Path(sys.argv[2]).expanduser()
+    argv = sys.argv[1:]; allow = "--allow-eleven-sfx" in argv; argv = [a for a in argv if a != "--allow-eleven-sfx"]
+    sys.path.insert(0, str(ROOT)); import music_ace
+    argv, ace = music_ace.opts(argv)  # --takes N --seg 0,2 --max-chunk S --no-pull --tag X (music_ace flags)
+    cmd = argv[0]
+    if cmd == "libgen": libgen(argv[1:], allow); sys.exit()
+    vd = pathlib.Path(argv[1]).expanduser()
     if cmd == "pick": pick(vd); sys.exit()
-    cj = pathlib.Path(sys.argv[3]).expanduser()
-    if cmd == "gen": gen(vd, cj)
+    cj = pathlib.Path(argv[2]).expanduser()
+    if cmd == "gen": gen(vd, cj, allow, ace)
     elif cmd == "plan":
-        S = json.load(open(vd / "sound.json")); P, _ = plan(json.load(open(cj)))
-        for i, m in enumerate(S.get("music", [])):
-            if "mood" in m or "sections" in m: print(i, json.dumps(wire(music_plan(m, P, S), S.get("musicModel", MUSIC_MODEL)), indent=1))
-            else: print(i, "legacy prompt:", m.get("prompt"))
+        music_ace.print_plan(vd, cj, ace["max_chunk"], ace["takes"])
+        import music_mixkit
+        if music_mixkit.available(): music_mixkit.print_plan(vd, cj, ace["tag"])
     else: print(mixsh(vd, cj))

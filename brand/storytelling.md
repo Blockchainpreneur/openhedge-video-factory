@@ -1,5 +1,7 @@
 # Storytelling
 
+> **Where this disagrees with `.claude/skills/video-script/SKILL.md` or `.claude/skills/video-pipeline/mono-style.md` (2026-12-23), those two win.**
+
 > **Superseded where they disagree by the `video-script` skill (`.claude/skills/video-script/SKILL.md`), 2026-11-26.**
 
 Every video is one argument told as a story: a belief, a test, a reckoning, a principle.

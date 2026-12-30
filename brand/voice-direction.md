@@ -1,5 +1,7 @@
 # Voice direction (ElevenLabs v4 Turbo)
 
+> **Where this disagrees with `.claude/skills/video-script/SKILL.md` or `.claude/skills/video-pipeline/mono-style.md` (2026-12-23), those two win.**
+
 **Setup.** Voice "Luis G Voice", the professional clone fine-tuned for v4. Model `eleven_v4_turbo`.
 **Settings (set by Luis, 2026-11-23):** Stability 13%, Similarity max, Clone strength max, Language Auto.
 

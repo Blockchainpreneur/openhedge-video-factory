@@ -1,0 +1,21 @@
+2026-12-26 23:50:25
+2 red                              {'end': 67949, 'cagr': 12.91, 'sharpe': 0.578, 'dd': -34.4, 'inmkt': 36.1, 'trades': 373} | halves 0.432 0.87 | 0.05%: 11.32
+4 red                              {'end': 48208, 'cagr': 10.48, 'sharpe': 0.731, 'dd': -18.2, 'inmkt': 7.4, 'trades': 90} | halves 0.723 0.791 | 0.05%: 10.1
+3 red, max 10 sessions             {'end': 149172, 'cagr': 18.67, 'sharpe': 0.967, 'dd': -25.9, 'inmkt': 16.9, 'trades': 198} | halves 0.844 1.29 | 0.05%: 17.78
+CANDIDATE                          {'end': 162776, 'cagr': 19.33, 'sharpe': 0.993, 'dd': -25.9, 'inmkt': 17.0, 'trades': 197} | halves 0.89 1.29 | 0.05%: 18.44
+fee 0.05/0.10/0.20: [{'end': 144624, 'cagr': 18.44, 'sharpe': 0.95, 'dd': -26.1, 'inmkt': 17.0, 'trades': 197}, {'end': 118746, 'cagr': 16.97, 'sharpe': 0.879, 'dd': -26.3, 'inmkt': 17.0, 'trades': 197}, {'end': 80030, 'cagr': 14.08, 'sharpe': 0.735, 'dd': -26.9, 'inmkt': 17.0, 'trades': 197}]
+fill next close: {'end': 44337, 'cagr': 9.89, 'sharpe': 0.553, 'dd': -36.7, 'inmkt': 17.0, 'trades': 197}
+random entries end [6632.77, 10196.626, 13547.154, 18228.137, 27418.181] sharpe [-0.288, -0.079, 0.064, 0.213, 0.417] beaten: money 1.0 sharpe 1.0
+reshuffled block 1 {'end': [6731.449, 10052.879, 13763.149, 19138.774, 29482.021], 'sharpe': [-0.267, -0.08, 0.074, 0.231, 0.437], 'dd': [-59.599, -46.043, -37.633, -30.732, -23.063], 'hold': [21102.116, 21707.069, 22027.848, 22368.725, 23090.559], 'ddh': [-80.573, -71.727, -65.104, -58.867, -51.003]} real sharpe above 1.0 beats hold 0.1565 loses 0.247
+reshuffled block 63 {'end': [64630.412, 100452.765, 137036.697, 195445.115, 315181.062], 'sharpe': [0.71, 0.849, 0.955, 1.057, 1.201], 'dd': [-31.941, -25.831, -24.925, -18.575, -16.223], 'hold': [3224.176, 10679.809, 22315.421, 46776.309, 128262.15], 'ddh': [-87.72, -75.219, -65.817, -56.682, -46.082]} real sharpe above 0.606 beats hold 0.934 loses 0.0
+SPY 1999-03-10 {'end': 27200, 'cagr': 6.54, 'sharpe': 0.453, 'dd': -19.5, 'inmkt': 18.4, 'trades': 197} hold {'end': 21365, 'cagr': 4.93, 'sharpe': 0.244, 'dd': -55.4, 'inmkt': 100.0, 'trades': 1} rand 0.976
+DIA 1999-03-10 {'end': 13489, 'cagr': 1.91, 'sharpe': 0.048, 'dd': -23.6, 'inmkt': 19.0, 'trades': 180} hold {'end': 25775, 'cagr': 6.18, 'sharpe': 0.312, 'dd': -51.8, 'inmkt': 100.0, 'trades': 1} rand 0.426
+IWM 2000-05-26 {'end': 28830, 'cagr': 7.54, 'sharpe': 0.47, 'dd': -34.3, 'inmkt': 19.4, 'trades': 187} hold {'end': 31500, 'cagr': 8.2, 'sharpe': 0.371, 'dd': -58.3, 'inmkt': 100.0, 'trades': 1} rand 0.953
+MDY 1999-03-10 {'end': 26159, 'cagr': 6.28, 'sharpe': 0.4, 'dd': -32.0, 'inmkt': 18.2, 'trades': 202} hold {'end': 47062, 'cagr': 10.31, 'sharpe': 0.46, 'dd': -55.4, 'inmkt': 100.0, 'trades': 1} rand 0.879
+XLK 1999-03-10 {'end': 64210, 'cagr': 12.5, 'sharpe': 0.682, 'dd': -25.3, 'inmkt': 18.2, 'trades': 194} hold {'end': 13915, 'cagr': 2.11, 'sharpe': 0.151, 'dd': -82.2, 'inmkt': 100.0, 'trades': 1} rand 0.999
+XLF 1999-03-10 {'end': 61929, 'cagr': 12.24, 'sharpe': 0.601, 'dd': -39.3, 'inmkt': 19.1, 'trades': 198} hold {'end': 13329, 'cagr': 1.84, 'sharpe': 0.165, 'dd': -83.1, 'inmkt': 100.0, 'trades': 1} rand 0.999
+XLE 1999-03-10 {'end': 29673, 'cagr': 7.13, 'sharpe': 0.412, 'dd': -33.9, 'inmkt': 19.0, 'trades': 189} hold {'end': 41312, 'cagr': 9.4, 'sharpe': 0.394, 'dd': -56.9, 'inmkt': 100.0, 'trades': 1} rand 0.888
+XLV 1999-03-10 {'end': 31738, 'cagr': 7.59, 'sharpe': 0.539, 'dd': -25.7, 'inmkt': 18.0, 'trades': 192} hold {'end': 30420, 'cagr': 7.3, 'sharpe': 0.353, 'dd': -40.5, 'inmkt': 100.0, 'trades': 1} rand 0.98
+EWJ 1999-03-10 {'end': 23372, 'cagr': 5.53, 'sharpe': 0.391, 'dd': -17.5, 'inmkt': 14.9, 'trades': 197} hold {'end': 13049, 'cagr': 1.7, 'sharpe': 0.097, 'dd': -59.1, 'inmkt': 100.0, 'trades': 1} rand 0.966
+EWG 1999-03-10 {'end': 19959, 'cagr': 4.48, 'sharpe': 0.249, 'dd': -40.9, 'inmkt': 15.0, 'trades': 198} hold {'end': 20978, 'cagr': 4.81, 'sharpe': 0.24, 'dd': -67.4, 'inmkt': 100.0, 'trades': 1} rand 0.824
+EWU 1999-03-10 {'end': 17569, 'cagr': 3.63, 'sharpe': 0.194, 'dd': -24.6, 'inmkt': 15.1, 'trades': 179} hold {'end': 15609, 'cagr': 2.86, 'sharpe': 0.159, 'dd': -64.1, 'inmkt': 100.0, 'trades': 1} rand 0.807

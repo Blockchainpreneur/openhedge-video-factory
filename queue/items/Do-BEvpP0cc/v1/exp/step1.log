@@ -1,0 +1,9 @@
+2026-12-26 23:49:23 1999-03-10 2014-12-31 missing opens 0
+hold                               {'end': 22143, 'cagr': np.float64(5.16), 'sharpe': np.float64(0.255), 'dd': np.float64(-83.1), 'inmkt': np.float64(100.0), 'trades': 1} | halves 0.054 0.609 | 0.05%: 5.16
+bills                              {'end': 13545, 'cagr': np.float64(1.94), 'sharpe': 0, 'dd': np.float64(0.0), 'inmkt': np.float64(0.0), 'trades': 0} | halves 0 0 | 0.05%: 1.94
+A calm size                        {'end': 34581, 'cagr': np.float64(8.18), 'sharpe': np.float64(0.475), 'dd': np.float64(-42.1), 'inmkt': np.float64(70.9), 'trades': 1413} | halves 0.133 0.833 | 0.05%: 8.06
+B ugly close                       {'end': 97887, 'cagr': np.float64(15.55), 'sharpe': np.float64(0.636), 'dd': np.float64(-45.6), 'inmkt': np.float64(45.5), 'trades': 433} | halves 0.613 0.736 | 0.05%: 13.66
+C three red days                   {'end': 64772, 'cagr': np.float64(12.56), 'sharpe': np.float64(0.798), 'dd': np.float64(-20.6), 'inmkt': np.float64(9.2), 'trades': 213} | halves 0.78 0.875 | 0.05%: 11.66
+D payday                           {'end': 23223, 'cagr': np.float64(5.48), 'sharpe': np.float64(0.316), 'dd': np.float64(-26.8), 'inmkt': np.float64(19.1), 'trades': 190} | halves 0.383 0.233 | 0.05%: 4.72
+E new high                         {'end': 24047, 'cagr': np.float64(5.72), 'sharpe': np.float64(0.318), 'dd': np.float64(-37.2), 'inmkt': np.float64(49.7), 'trades': 21} | halves 0.254 0.417 | 0.05%: 5.63
+F ugly close, loud                 {'end': 28324, 'cagr': np.float64(6.82), 'sharpe': np.float64(0.346), 'dd': np.float64(-28.6), 'inmkt': np.float64(16.5), 'trades': 157} | halves 0.307 0.417 | 0.05%: 6.18

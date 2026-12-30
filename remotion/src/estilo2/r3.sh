@@ -1,7 +1,7 @@
 #!/bin/bash
 # Round 3. r3.sh stills comp:frame ... | r3.sh render comp ...   (3 renders side by side on the box; results in $R/out4)
 set -euo pipefail
-B=${QV_BOX:?set QV_BOX}; R=/root/qv/estilo2; M=$1; shift; Q=~/code/quant-video
+B=${QV_BOX:?set QV_BOX, see env.example}; R=/root/qv/estilo2; M=$1; shift; Q=${QV_REPO:?}
 rsync -a $Q/remotion/src/estilo2/ $B:/root/qv/remotion/src/estilo2/
 P="cd /root/qv/remotion && export PATH=/root/qv/node/bin:\$PATH"
 ssh $B "$P && nice -n 19 npx remotion bundle src/estilo2/index.ts --public-dir=$R/pub --out-dir=$R/bundle4 --log=error >/dev/null; mkdir -p $R/out4 $R/st4"

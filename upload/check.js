@@ -1,0 +1,3 @@
+(() => { try { const h = document.querySelector("ytcp-uploads-dialog #dialog-title, ytcp-uploads-dialog h1"); const tz = [...document.querySelectorAll("*")].filter(e => e.children.length === 0 && /GMT/.test(e.textContent) && e.offsetParent !== null).map(e => e.textContent.trim()).slice(0, 1);
+  const kids = document.querySelector("tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]"); const prog = (document.querySelector(".progress-label, ytcp-video-upload-progress") || {}).textContent;
+  return (h ? h.textContent.trim() : "?") + " | tz:" + tz + " | kidsNot:" + (kids && kids.getAttribute("aria-checked")) + " | " + (prog || "").trim().slice(0, 80); } catch (e) { return "ERR " + e; } })()

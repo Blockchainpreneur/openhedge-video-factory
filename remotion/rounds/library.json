@@ -1,0 +1,716 @@
+{
+ "approved": [
+  {
+   "id": "S05",
+   "comp": "KPITriad",
+   "bg": "neg",
+   "name": "R1 #5 · 3 metrics"
+  },
+  {
+   "id": "S07",
+   "comp": "EquityCurve2D",
+   "bg": "neg",
+   "name": "R1 #7 · 2D curve"
+  },
+  {
+   "id": "S10",
+   "comp": "EquityCurve3D",
+   "bg": "mixFade",
+   "name": "R1 #10 · 3D curve"
+  },
+  {
+   "id": "S17",
+   "comp": "Outro",
+   "bg": "neg",
+   "name": "R1 #17 · Close + CTA"
+  },
+  {
+   "id": "S24",
+   "comp": "Histogram",
+   "bg": "mixFade",
+   "name": "R1 #24 · Histogram vs random"
+  },
+  {
+   "id": "S27",
+   "comp": "Heatmap",
+   "bg": "neg",
+   "name": "R1 #27 · Parameter heatmap"
+  },
+  {
+   "id": "S29",
+   "comp": "Funnel",
+   "bg": "light",
+   "name": "R1 #29 · Selection funnel"
+  },
+  {
+   "id": "S30",
+   "comp": "Funnel",
+   "bg": "neg",
+   "name": "R1 #30 · Selection funnel"
+  },
+  {
+   "id": "S31",
+   "comp": "TierList",
+   "bg": "neg",
+   "name": "R1 #31 · Tier list"
+  },
+  {
+   "id": "S37",
+   "comp": "ClaimReality",
+   "bg": "splitV",
+   "name": "R1 #37 · Claim vs reality"
+  },
+  {
+   "id": "S40",
+   "comp": "Rings",
+   "bg": "neg",
+   "name": "R1 #40 · iOS rings"
+  },
+  {
+   "id": "S41",
+   "comp": "Candles",
+   "bg": "neg",
+   "name": "R1 #41 · Annotated candles"
+  },
+  {
+   "id": "S43",
+   "comp": "Underwater",
+   "bg": "neg",
+   "name": "R1 #43 · Drawdown chart"
+  },
+  {
+   "id": "S47",
+   "comp": "Timeline",
+   "bg": "mixFade",
+   "name": "R1 #47 · Timeline"
+  },
+  {
+   "id": "S49",
+   "comp": "CostWaterfall",
+   "bg": "neg",
+   "name": "R1 #49 · Cost waterfall"
+  },
+  {
+   "id": "R2S01",
+   "comp": "HeroV2",
+   "bg": "neg",
+   "name": "R2 #1 · Opening keynote v2"
+  },
+  {
+   "id": "R2S06",
+   "comp": "KPITriad",
+   "bg": "mixFade",
+   "name": "R2 #6 · 3 metrics"
+  },
+  {
+   "id": "R2S12",
+   "comp": "Formula",
+   "bg": "mixHorizon",
+   "name": "R2 #12 · Formula"
+  },
+  {
+   "id": "R2S16",
+   "comp": "ChapterCard",
+   "bg": "mixHorizon",
+   "name": "R2 #16 · Chapter card"
+  },
+  {
+   "id": "R2S26",
+   "comp": "Scatter",
+   "bg": "mixDeep",
+   "name": "R2 #26 · Scatter + correlation"
+  },
+  {
+   "id": "R2S35",
+   "comp": "VersusV2",
+   "bg": "neg",
+   "name": "R2 #35 · Indicator vs random v2"
+  },
+  {
+   "id": "R2S36",
+   "comp": "VersusV2",
+   "bg": "mixFade",
+   "name": "R2 #36 · Indicator vs random v2"
+  },
+  {
+   "id": "R2S38",
+   "comp": "ClaimReality",
+   "bg": "mixFade",
+   "name": "R2 #38 · Claim vs reality"
+  },
+  {
+   "id": "R2S48",
+   "comp": "Timeline",
+   "bg": "mixHorizon",
+   "name": "R2 #48 · Timeline"
+  },
+  {
+   "id": "R3S02",
+   "comp": "CandlesV2",
+   "bg": "mixHorizon",
+   "name": "R3 #2 · Velas #42 · + tarjeta del trade"
+  },
+  {
+   "id": "R3S03",
+   "comp": "CandlesV2",
+   "bg": "mixHorizon",
+   "name": "R3 #3 · Velas #42 · + zona del trade sombreada"
+  },
+  {
+   "id": "R3S07",
+   "comp": "CandlesRSI",
+   "bg": "mixHorizon",
+   "name": "R3 #7 · Velas + RSI debajo"
+  },
+  {
+   "id": "R3S09",
+   "comp": "HeroV2",
+   "bg": "mixHorizonLow",
+   "name": "R3 #9 · Apertura keynote"
+  },
+  {
+   "id": "R3S10",
+   "comp": "BigStat",
+   "bg": "mixHorizon",
+   "name": "R3 #10 · Número grande · +109%"
+  },
+  {
+   "id": "R3S11",
+   "comp": "BigStat",
+   "bg": "mixHorizonLow",
+   "name": "R3 #11 · Número grande · 904,349 trades"
+  },
+  {
+   "id": "R3S13",
+   "comp": "KPITriad",
+   "bg": "mixHorizon",
+   "name": "R3 #13 · 3 métricas"
+  },
+  {
+   "id": "R3S14",
+   "comp": "EquityCurve2D",
+   "bg": "mixHorizon",
+   "name": "R3 #14 · Curva de equity 2D"
+  },
+  {
+   "id": "R3S15",
+   "comp": "EquityCurve2D",
+   "bg": "mixHorizonLow",
+   "name": "R3 #15 · Curva de equity 2D"
+  },
+  {
+   "id": "R3S16",
+   "comp": "GrossVsNet",
+   "bg": "mixHorizon",
+   "name": "R3 #16 · Bruto vs neto"
+  },
+  {
+   "id": "R3S18",
+   "comp": "MonteCarlo",
+   "bg": "mixHorizon",
+   "name": "R3 #18 · Monte Carlo · 1,000 historias"
+  },
+  {
+   "id": "R3S20",
+   "comp": "RollingSharpe",
+   "bg": "mixHorizon",
+   "name": "R3 #20 · Sharpe móvil"
+  },
+  {
+   "id": "R3S21",
+   "comp": "RollingSharpe",
+   "bg": "neg",
+   "name": "R3 #21 · Sharpe móvil"
+  },
+  {
+   "id": "R3S23",
+   "comp": "TradeLog",
+   "bg": "mixHorizonLow",
+   "name": "R3 #23 · Registro de trades"
+  },
+  {
+   "id": "R3S24",
+   "comp": "Bollinger",
+   "bg": "mixHorizon",
+   "name": "R3 #24 · Bandas de Bollinger"
+  },
+  {
+   "id": "R3S25",
+   "comp": "Bollinger",
+   "bg": "neg",
+   "name": "R3 #25 · Bandas de Bollinger"
+  },
+  {
+   "id": "R3S26",
+   "comp": "Pipeline",
+   "bg": "mixHorizon",
+   "name": "R3 #26 · Embudo 100 → 1"
+  },
+  {
+   "id": "R3S27",
+   "comp": "Pipeline",
+   "bg": "mixHorizonLow",
+   "name": "R3 #27 · Embudo 100 → 1"
+  },
+  {
+   "id": "R3S28",
+   "comp": "CodePanelV2",
+   "bg": "mixHorizon",
+   "name": "R3 #28 · Código v2 · 6 líneas anotadas"
+  },
+  {
+   "id": "R3S30",
+   "comp": "Formula",
+   "bg": "mixHorizonLow",
+   "name": "R3 #30 · Fórmula"
+  },
+  {
+   "id": "R3S31",
+   "comp": "ChapterCard",
+   "bg": "mixHorizon",
+   "name": "R3 #31 · Capítulo"
+  },
+  {
+   "id": "R3S32",
+   "comp": "OutroV2",
+   "bg": "mixHorizon",
+   "name": "R3 #32 · Cierre v2 · tarjeta OpenHedge"
+  },
+  {
+   "id": "R3S33",
+   "comp": "OutroV2",
+   "bg": "mixHorizonLow",
+   "name": "R3 #33 · Cierre v2 · tarjeta OpenHedge"
+  },
+  {
+   "id": "R3S34",
+   "comp": "TakeawaysV3",
+   "bg": "mixHorizon",
+   "name": "R3 #34 · Lecciones v3 · una a la vez"
+  },
+  {
+   "id": "R3S37",
+   "comp": "Scatter",
+   "bg": "mixHorizon",
+   "name": "R3 #37 · Dispersión"
+  },
+  {
+   "id": "R3S41",
+   "comp": "VersusV2",
+   "bg": "mixHorizon",
+   "name": "R3 #41 · Indicador vs aleatorio"
+  },
+  {
+   "id": "R3S42",
+   "comp": "ClaimReality",
+   "bg": "mixHorizon",
+   "name": "R3 #42 · Promesa vs realidad"
+  },
+  {
+   "id": "R3S44",
+   "comp": "Underwater",
+   "bg": "mixHorizonLow",
+   "name": "R3 #44 · Drawdown (bajo el agua)"
+  },
+  {
+   "id": "R3S45",
+   "comp": "CostWaterfall",
+   "bg": "mixHorizon",
+   "name": "R3 #45 · Cascada de costos"
+  },
+  {
+   "id": "R3S46",
+   "comp": "Timeline",
+   "bg": "mixHorizonLow",
+   "name": "R3 #46 · Línea de tiempo"
+  },
+  {
+   "id": "R3S47",
+   "comp": "CandlesV2",
+   "bg": "mixFadeDim",
+   "name": "R3 #47 · Velas #42 · EMA (control mixFade oscurecido)"
+  },
+  {
+   "id": "R3S48",
+   "comp": "BigStat",
+   "bg": "mixFadeDim",
+   "name": "R3 #48 · Número grande (control mixFade oscurecido)"
+  },
+  {
+   "id": "R3S50",
+   "comp": "EquityCurve2D",
+   "bg": "mixFadeDim",
+   "name": "R3 #50 · Curva 2D (control mixFade oscurecido)"
+  },
+  {
+   "id": "R6S03",
+   "comp": "UnitGrid1000",
+   "bg": "horizonThin",
+   "name": "R6 #3 · UnitGrid1000"
+  },
+  {
+   "id": "R6S04",
+   "comp": "UnitGrid1000",
+   "bg": "nightTeal",
+   "name": "R6 #4 · UnitGrid1000"
+  },
+  {
+   "id": "R6S05",
+   "comp": "CoinFlips",
+   "bg": "horizonClean",
+   "name": "R6 #5 · CoinFlips"
+  },
+  {
+   "id": "R6S06",
+   "comp": "CoinFlips",
+   "bg": "lavender",
+   "name": "R6 #6 · CoinFlips"
+  },
+  {
+   "id": "R6S07",
+   "comp": "LuckyMonkeys",
+   "bg": "ink",
+   "name": "R6 #7 · LuckyMonkeys"
+  },
+  {
+   "id": "R6S08",
+   "comp": "LuckyMonkeys",
+   "bg": "mixFadeDim",
+   "name": "R6 #8 · LuckyMonkeys"
+  },
+  {
+   "id": "R6S09",
+   "comp": "GaltonBoard",
+   "bg": "mixHorizon",
+   "name": "R6 #9 · GaltonBoard"
+  },
+  {
+   "id": "R6S11",
+   "comp": "SampleSize",
+   "bg": "horizonThin",
+   "name": "R6 #11 · SampleSize"
+  },
+  {
+   "id": "R6S12",
+   "comp": "SampleSize",
+   "bg": "nightTeal",
+   "name": "R6 #12 · SampleSize"
+  },
+  {
+   "id": "R6S13",
+   "comp": "EVTree",
+   "bg": "horizonClean",
+   "name": "R6 #13 · EVTree"
+  },
+  {
+   "id": "R6S15",
+   "comp": "BayesArea",
+   "bg": "ink",
+   "name": "R6 #15 · BayesArea"
+  },
+  {
+   "id": "R6S16",
+   "comp": "BayesArea",
+   "bg": "mixFadeDim",
+   "name": "R6 #16 · BayesArea"
+  },
+  {
+   "id": "R6S17",
+   "comp": "KellyCurve",
+   "bg": "mixHorizon",
+   "name": "R6 #17 · KellyCurve"
+  },
+  {
+   "id": "R6S18",
+   "comp": "KellyCurve",
+   "bg": "neg",
+   "name": "R6 #18 · KellyCurve"
+  },
+  {
+   "id": "R6S19",
+   "comp": "VolDrag",
+   "bg": "horizonThin",
+   "name": "R6 #19 · VolDrag"
+  },
+  {
+   "id": "R6S21",
+   "comp": "Compounding",
+   "bg": "horizonClean",
+   "name": "R6 #21 · Compounding"
+  },
+  {
+   "id": "R6S22",
+   "comp": "Compounding",
+   "bg": "lavender",
+   "name": "R6 #22 · Compounding"
+  },
+  {
+   "id": "R6S23",
+   "comp": "RuinProb",
+   "bg": "ink",
+   "name": "R6 #23 · RuinProb"
+  },
+  {
+   "id": "R6S24",
+   "comp": "RuinProb",
+   "bg": "mixFadeDim",
+   "name": "R6 #24 · RuinProb"
+  },
+  {
+   "id": "R6S25",
+   "comp": "FibSpiral",
+   "bg": "mixHorizon",
+   "name": "R6 #25 · FibSpiral"
+  },
+  {
+   "id": "R6S27",
+   "comp": "FibRetracement",
+   "bg": "horizonThin",
+   "name": "R6 #27 · FibRetracement"
+  },
+  {
+   "id": "R6S28",
+   "comp": "FibRetracement",
+   "bg": "nightTeal",
+   "name": "R6 #28 · FibRetracement"
+  },
+  {
+   "id": "R6S29",
+   "comp": "GoldenRatio",
+   "bg": "horizonClean",
+   "name": "R6 #29 · GoldenRatio"
+  },
+  {
+   "id": "R6S30",
+   "comp": "GoldenRatio",
+   "bg": "lavender",
+   "name": "R6 #30 · GoldenRatio"
+  },
+  {
+   "id": "R6S31",
+   "comp": "MAWindow",
+   "bg": "ink",
+   "name": "R6 #31 · MAWindow"
+  },
+  {
+   "id": "R6S32",
+   "comp": "MAWindow",
+   "bg": "mixFadeDim",
+   "name": "R6 #32 · MAWindow"
+  },
+  {
+   "id": "R6S33",
+   "comp": "EMAWeights",
+   "bg": "mixHorizon",
+   "name": "R6 #33 · EMAWeights"
+  },
+  {
+   "id": "R6S35",
+   "comp": "SigmaBands",
+   "bg": "horizonThin",
+   "name": "R6 #35 · SigmaBands"
+  },
+  {
+   "id": "R6S36",
+   "comp": "SigmaBands",
+   "bg": "nightTeal",
+   "name": "R6 #36 · SigmaBands"
+  },
+  {
+   "id": "R6S37",
+   "comp": "FourierSum",
+   "bg": "horizonClean",
+   "name": "R6 #37 · FourierSum"
+  },
+  {
+   "id": "R6S38",
+   "comp": "FourierSum",
+   "bg": "lavender",
+   "name": "R6 #38 · FourierSum"
+  },
+  {
+   "id": "R6S39",
+   "comp": "CorrMorph",
+   "bg": "ink",
+   "name": "R6 #39 · CorrMorph"
+  },
+  {
+   "id": "R6S41",
+   "comp": "LeastSquares",
+   "bg": "mixHorizon",
+   "name": "R6 #41 · LeastSquares"
+  },
+  {
+   "id": "R6S43",
+   "comp": "MeanReversion",
+   "bg": "horizonThin",
+   "name": "R6 #43 · MeanReversion"
+  },
+  {
+   "id": "R6S44",
+   "comp": "MeanReversion",
+   "bg": "nightTeal",
+   "name": "R6 #44 · MeanReversion"
+  },
+  {
+   "id": "R6S45",
+   "comp": "Fractal3TF",
+   "bg": "horizonClean",
+   "name": "R6 #45 · Fractal3TF"
+  },
+  {
+   "id": "R6S46",
+   "comp": "Fractal3TF",
+   "bg": "lavender",
+   "name": "R6 #46 · Fractal3TF"
+  },
+  {
+   "id": "R6S47",
+   "comp": "SharpeSlope",
+   "bg": "ink",
+   "name": "R6 #47 · SharpeSlope"
+  },
+  {
+   "id": "R6S48",
+   "comp": "SharpeSlope",
+   "bg": "mixFadeDim",
+   "name": "R6 #48 · SharpeSlope"
+  },
+  {
+   "id": "R6S49",
+   "comp": "DecisionTree",
+   "bg": "mixHorizon",
+   "name": "R6 #49 · DecisionTree"
+  },
+  {
+   "id": "R6S51",
+   "comp": "KMeans",
+   "bg": "horizonThin",
+   "name": "R6 #51 · KMeans"
+  },
+  {
+   "id": "R6S52",
+   "comp": "KMeans",
+   "bg": "nightTeal",
+   "name": "R6 #52 · KMeans"
+  },
+  {
+   "id": "R6S53",
+   "comp": "NeuralNet",
+   "bg": "horizonClean",
+   "name": "R6 #53 · NeuralNet"
+  },
+  {
+   "id": "R6S54",
+   "comp": "NeuralNet",
+   "bg": "lavender",
+   "name": "R6 #54 · NeuralNet"
+  },
+  {
+   "id": "R6S55",
+   "comp": "GradientDescent",
+   "bg": "ink",
+   "name": "R6 #55 · GradientDescent"
+  },
+  {
+   "id": "R6S56",
+   "comp": "GradientDescent",
+   "bg": "mixFadeDim",
+   "name": "R6 #56 · GradientDescent"
+  },
+  {
+   "id": "R6S57",
+   "comp": "GridSearch",
+   "bg": "mixHorizon",
+   "name": "R6 #57 · GridSearch"
+  },
+  {
+   "id": "R6S59",
+   "comp": "Overfit",
+   "bg": "horizonThin",
+   "name": "R6 #59 · Overfit"
+  },
+  {
+   "id": "R6S60",
+   "comp": "Overfit",
+   "bg": "nightTeal",
+   "name": "R6 #60 · Overfit"
+  },
+  {
+   "id": "R6S61",
+   "comp": "OrderMatching",
+   "bg": "horizonClean",
+   "name": "R6 #61 · OrderMatching"
+  },
+  {
+   "id": "R6S62",
+   "comp": "OrderMatching",
+   "bg": "lavender",
+   "name": "R6 #62 · OrderMatching"
+  },
+  {
+   "id": "R6S63",
+   "comp": "LookAhead",
+   "bg": "ink",
+   "name": "R6 #63 · LookAhead"
+  },
+  {
+   "id": "R6S64",
+   "comp": "LookAhead",
+   "bg": "mixFadeDim",
+   "name": "R6 #64 · LookAhead"
+  },
+  {
+   "id": "R6S65",
+   "comp": "SortBars",
+   "bg": "mixHorizon",
+   "name": "R6 #65 · SortBars"
+  },
+  {
+   "id": "R6S67",
+   "comp": "Genetic",
+   "bg": "horizonThin",
+   "name": "R6 #67 · Genetic"
+  },
+  {
+   "id": "R6S68",
+   "comp": "Genetic",
+   "bg": "nightTeal",
+   "name": "R6 #68 · Genetic"
+  },
+  {
+   "id": "R6S69",
+   "comp": "MarkovRegimes",
+   "bg": "horizonClean",
+   "name": "R6 #69 · MarkovRegimes"
+  },
+  {
+   "id": "R6S70",
+   "comp": "BacktestFlow",
+   "bg": "ink",
+   "name": "R6 #70 · BacktestFlow"
+  }
+ ],
+ "source": "preview/feedback/curate.json (2026-11-22)",
+ "backgrounds_approved": [
+  "R5S01",
+  "R5S03",
+  "R5S04",
+  "R5S05",
+  "R5S07",
+  "R5S08",
+  "R5S09",
+  "R5S20"
+ ],
+ "rejected_unmarked": [
+  "S13",
+  "S19",
+  "S21",
+  "S25",
+  "R6S01",
+  "R6S02",
+  "R6S20",
+  "R6S34"
+ ],
+ "rule": "Unmarked screens in a review = rejected (user 2026-11-22)"
+}

@@ -1,0 +1,145 @@
+{
+ "videos": {
+  "7": {
+   "id": "uUzltUElW4w",
+   "ref": "Should you DCA Leveraged ETFs?",
+   "rec": 1,
+   "t": [
+    "They Say Never Hold a 3x Fund. I Found the Exception",
+    "What If You Only Bought 3x Funds During a Crash?",
+    "I Tried to Make This 3x Rule Lose. 952 Times.",
+    "What $500 a Month Becomes With One 3x Rule",
+    "Index Fund or 3x Fund? You're Asking It Wrong",
+    "Next Time Stocks Fall 20%, Remember This Rule"
+   ],
+   "picked": 1
+  },
+  "8": {
+   "id": "6WB1ehO0xQA",
+   "ref": "I Bought 24 Years of Options Data to Find a Better Crash Hedge",
+   "rec": 3,
+   "t": [
+    "One Number. Once a Month. 2008 Hurts Less.",
+    "Wall Street Sells Crash Protection. This Is FREE",
+    "I Sent One Rule Back to 1929. It Survived.",
+    "Same Worst Crash. Double the Money. Why?",
+    "Stay in Stocks. Sleep Through the Crash.",
+    "How Much Should You Have in Stocks RIGHT NOW?"
+   ],
+   "picked": 2
+  },
+  "9": {
+   "id": "b6W3GsDZ_Kg",
+   "ref": "I Cloned This Strategy From a Trading Community and Tested It on 20+ Assets",
+   "rec": 2,
+   "t": [
+    "Same 20 Coins. $4K or $13K. One Rule Decides.",
+    "My Rule Bought the Coin That Went to ZERO. And Won",
+    "This Crypto Rule Worked Before Crypto Existed",
+    "48 Start Dates. It Never Lost to Holding.",
+    "Buy at the TOP? In Crypto, It Worked",
+    "The Smartest Trade: Doing NOTHING for 449 Days"
+   ],
+   "picked": 1
+  },
+  "10": {
+   "id": "ItxpA5Bw8EA",
+   "ref": "Poker is Changing Forever.",
+   "rec": 4,
+   "t": [
+    "6 Years of Genius vs 48 Hours of AI",
+    "AI Beat the Best at Poker. So Why Is It Still Growing?",
+    "He Gave Poker 6 Years. AI Gave It a WEEKEND",
+    "The Machine That Learned to Lie",
+    "Wall Street Fell First. Poker Is Next.",
+    "You Might Be Lucky, Not Good. How to Know"
+   ],
+   "picked": 4
+  },
+  "11": {
+   "id": "xH9U6XyUrO8",
+   "ref": "This AI Learned from 12 Billion Candles. Can It Trade Gold?",
+   "rec": 4,
+   "t": [
+    "AI Studied 12 Billion Candles. It Missed One Thing",
+    "I Asked AI Where Gold Goes. Wrong Question.",
+    "Same Gold. Same Profit. A Fraction of the Bad Days",
+    "12 Billion Candles vs a $5 Calculator",
+    "AI Drew 60,270 Futures for Gold. Then Reality Hit",
+    "What AI Does When It Can't Peek at the Answers"
+   ],
+   "picked": 5
+  },
+  "12": {
+   "id": "R4GXZKkWCcI",
+   "ref": "I Stress Tested a Gold Reinforcement Learning Bot (60% OOS)",
+   "rec": 1,
+   "t": [
+    "AI Practiced Gold for 2,400 Years. It Wasn't Enough",
+    "Gold Lost 18% This Year. This Rule Didn't.",
+    "I Stopped Paying My AI in Dollars. It Got Better",
+    "I Cloned One AI 32 Times. None Beat a Simple Rule",
+    "Nobody Taught This AI to Trade. It Taught Itself",
+    "Ask Gold Two Questions Before You Buy It"
+   ],
+   "picked": 5
+  },
+  "13": {
+   "id": "R0N3eNguFB4",
+   "ref": "How to Optimize a TradingView Strategy Safely (Free Tool)",
+   "rec": 1,
+   "t": [
+    "How to Optimize a Strategy Without Fooling Yourself",
+    "I Ran 5 Million Backtests to Optimize One Strategy",
+    "Is Your Strategy Overfit? Test It Before You Trade",
+    "The Best TradingView Setting Doesn't Stay the Best",
+    "The Safest Way to Optimize? I Didn't Optimize",
+    "My Bot Found an Edge in FAKE Data"
+   ],
+   "picked": 3
+  },
+  "14": {
+   "id": "kxRRuetsMWk",
+   "ref": "The \"Insider\" Fed Strategy: I Backtested 27 Years of Data",
+   "rec": 1,
+   "t": [
+    "What Happened to the \"Insider\" Fed Strategy?",
+    "The \"Insider\" Fed Strategy: Does It Still Work?",
+    "The \"Insider\" Fed Strategy Trades 8 Days a Year",
+    "I Tested the \"Insider\" Fed Trade on 263 Meetings",
+    "The \"Insider\" Fed Strategy Was Public All Along",
+    "Should You Buy Before the Fed Speaks? 33 Years Tested"
+   ],
+   "picked": 1
+  },
+  "15": {
+   "id": "Do-BEvpP0cc",
+   "ref": "I Put Claude Opus 5.6 Up Against the Nasdaq",
+   "rec": 1,
+   "t": [
+    "I Put Claude Opus 5.6 Up Against the Nasdaq",
+    "Claude Opus 5.6 vs the Nasdaq: Who Won?",
+    "I Locked 12 Years of Nasdaq and Let Claude Try",
+    "Can Claude Opus 5.6 Beat the Nasdaq? One Prompt",
+    "Claude Opus 5.6 Found a 3-Day Nasdaq Pattern",
+    "Claude Opus 5.6 vs Doing Nothing on the Nasdaq"
+   ],
+   "picked": 2
+  },
+  "16": {
+   "id": "q1Rilxj4WJM",
+   "ref": "AI Reads Stock News in 1 Second. Is This Fast Enough?",
+   "rec": 1,
+   "t": [
+    "AI Reads Stock News in 1 Second. What Does It Know?",
+    "AI Can't Say Up or Down. It Can Say How Hard.",
+    "AI Reads Stock News: The One Thing It Gets Right",
+    "Can AI Tell a Calm Day From a Wild One?",
+    "Before You Trade the News, Ask AI This",
+    "AI vs a FREE Label: Who Reads the News Better?"
+   ],
+   "picked": 5
+  }
+ },
+ "waiting": []
+}

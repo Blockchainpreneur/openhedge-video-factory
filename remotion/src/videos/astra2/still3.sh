@@ -1,7 +1,7 @@
 #!/bin/bash
 # still.sh <out.jpg> <act> ... : bundle on the box and one still per shot change (at the middle of every cue) of those acts, as a contact sheet
 set -euo pipefail
-B=${QV_BOX:?set QV_BOX}; R=/root/qv/qhn7b; O=$1; shift; cd ~/code/quant-video/remotion
+B=${QV_BOX:?set QV_BOX, see env.example}; R=/root/qv/qhn7b; O=$1; shift; cd ${QV_REPO:?}/remotion
 ssh $B "mkdir -p $R/st3 $R/rm/src $R/pub $R/st3; cp -rn /root/qv/estilo2/pub/fonts /root/qv/estilo2/pub/logos /root/qv/estilo2/pub/ppl $R/pub/ 2>/dev/null || true"
 rsync -a src/estilo2 $B:$R/rm/src/; rsync -a src/videos/astra2 $B:$R/rm/src/videos/ --mkpath 2>/dev/null || { ssh $B "mkdir -p $R/st3 $R/rm/src/videos"; rsync -a src/videos/astra2 $B:$R/rm/src/videos/; }
 scp -q package.json tsconfig.json $B:$R/rm/

@@ -1,0 +1,426 @@
+{
+ "build": {
+  "mood": "build",
+  "file": "build.mp3",
+  "bpm": 100,
+  "key": "D minor",
+  "dur": 91.1,
+  "loop_xf_s": 4.0,
+  "gain_db": -1.03,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, driving drum machine groove, layered arpeggios adding one by one, brighter filter opening, investigative momentum, precise mechanical arpeggio, like a machine assembling itself, steady, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 61.0,
+    "job": "mpXu2y2KnWk_v1",
+    "chunk": "music_00_c01_t0",
+    "seed": 226608954,
+    "act": "02_judges",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, driving drum machine groove, layered arpeggios adding one by one, brighter filter opening, investigative momentum, precise mechanical arpeggio, like a machine assembling itself, steady, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c01_t0.wav",
+    "used_s": 60.1
+   },
+   {
+    "keep": 38.0,
+    "job": "lib",
+    "chunk": "build_c00",
+    "seed": 123097929,
+    "file": "build_c00.wav",
+    "used_s": 38.0
+   }
+  ],
+  "metrics": {
+   "dur": 91.1,
+   "dyn_db": 24.9,
+   "onsets_per_s": 4.96,
+   "bands": {
+    "low": 0.959,
+    "mid": 0.032,
+    "presence": 0.006,
+    "air": 0.002
+   },
+   "silent": 0.0,
+   "clip": 0.0,
+   "s_dyn": 0.0,
+   "s_on": 1.0,
+   "s_bal": 0.0,
+   "score": 0.35
+  },
+  "built": "2026-12-16 12:06 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ },
+ "curious": {
+  "mood": "curious",
+  "file": "curious.mp3",
+  "bpm": 100,
+  "key": "D minor",
+  "dur": 116.0,
+  "loop_xf_s": 4.0,
+  "gain_db": 3.59,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, plucky muted synth melody, light clicky percussion, playful felt piano staccato, sparse and witty, drums thin out, playful felt piano motif, sense of discovery, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 57.384,
+    "job": "CEqcK8uwl90_v1",
+    "chunk": "music_00_c01_t0",
+    "seed": 96175046,
+    "act": "02_agent",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, plucky muted synth melody, light clicky percussion, playful felt piano staccato, sparse and witty, drums thin out, playful felt piano motif, sense of discovery, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c01_t0.wav",
+    "used_s": 57.1
+   },
+   {
+    "keep": 49.609,
+    "job": "2EYmqLEz4-g_v1",
+    "chunk": "music_00_c01_t1",
+    "seed": 38339689,
+    "act": "02_proof",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, plucky muted synth melody, light clicky percussion, playful felt piano staccato, sparse and witty, drums thin out, felt piano motif, a sense of history and discovery, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c01_t1.wav",
+    "used_s": 49.0
+   },
+   {
+    "keep": 31.904,
+    "job": "ccbot",
+    "chunk": "music_00_c02_t1",
+    "seed": 857030,
+    "act": "02_plan part 2/2",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, plucky muted synth melody, light clicky percussion, playful felt piano staccato, sparse and witty, drums thin out, playful felt piano motif, a sense of a plan forming, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c02_t1.wav",
+    "used_s": 31.5
+   }
+  ],
+  "metrics": {
+   "dur": 116.0,
+   "dyn_db": 17.71,
+   "onsets_per_s": 5.72,
+   "bands": {
+    "low": 0.862,
+    "mid": 0.126,
+    "presence": 0.007,
+    "air": 0.005
+   },
+   "silent": 0.002,
+   "clip": 0.0,
+   "s_dyn": 0.629,
+   "s_on": 1.0,
+   "s_bal": 0.281,
+   "score": 0.6529
+  },
+  "built": "2026-12-16 12:06 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ },
+ "dark": {
+  "mood": "dark",
+  "file": "dark.mp3",
+  "bpm": 70,
+  "key": "D minor",
+  "dur": 90.0,
+  "loop_xf_s": 4.0,
+  "gain_db": 0.71,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, sparse low piano notes, deep sub drone, distant metallic hits, drums drop out, empty and heavy, 70 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 0,
+    "seed": 120887310,
+    "file": "dark_c00.wav",
+    "used_s": 49.0
+   },
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 1,
+    "seed": 89959067,
+    "file": "dark_c01.wav",
+    "used_s": 49.0
+   }
+  ],
+  "metrics": {
+   "dur": 90.0,
+   "dyn_db": 15.51,
+   "onsets_per_s": 6.59,
+   "bands": {
+    "low": 0.899,
+    "mid": 0.088,
+    "presence": 0.01,
+    "air": 0.003
+   },
+   "silent": 0.0,
+   "clip": 0.0,
+   "s_dyn": 0.849,
+   "s_on": 0.882,
+   "s_bal": 0.105,
+   "score": 0.6373
+  },
+  "built": "2026-12-16 12:06 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ },
+ "hopeful": {
+  "mood": "hopeful",
+  "file": "hopeful.mp3",
+  "bpm": 98,
+  "key": "D minor",
+  "dur": 90.0,
+  "loop_xf_s": 4.0,
+  "gain_db": 1.76,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, warm major-key lift to F major, rolling bass groove, shimmering arpeggio, soft four-on-the-floor kick, 98 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 0,
+    "seed": 89560184,
+    "file": "hopeful_c00.wav",
+    "used_s": 49.0
+   },
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 1,
+    "seed": 8502870,
+    "file": "hopeful_c01.wav",
+    "used_s": 49.0
+   }
+  ],
+  "metrics": {
+   "dur": 90.0,
+   "dyn_db": 22.16,
+   "onsets_per_s": 4.22,
+   "bands": {
+    "low": 0.78,
+    "mid": 0.213,
+    "presence": 0.005,
+    "air": 0.001
+   },
+   "silent": 0.0,
+   "clip": 0.0,
+   "s_dyn": 0.184,
+   "s_on": 1.0,
+   "s_bal": 0.415,
+   "score": 0.5389
+  },
+  "built": "2026-12-16 12:07 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ },
+ "suspense": {
+  "mood": "suspense",
+  "file": "suspense.mp3",
+  "bpm": 110,
+  "key": "D minor",
+  "dur": 89.8,
+  "loop_xf_s": 4.0,
+  "gain_db": -0.76,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, fast heartbeat kick, stuttering glitch percussion, dissonant string pad, high tension, holding back, 110 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 0,
+    "seed": 65343564,
+    "file": "suspense_c00.wav",
+    "used_s": 49.0
+   },
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 1,
+    "seed": 198466942,
+    "file": "suspense_c01.wav",
+    "used_s": 47.8
+   }
+  ],
+  "metrics": {
+   "dur": 89.8,
+   "dyn_db": 22.53,
+   "onsets_per_s": 8.62,
+   "bands": {
+    "low": 0.905,
+    "mid": 0.09,
+    "presence": 0.002,
+    "air": 0.003
+   },
+   "silent": 0.0,
+   "clip": 0.0,
+   "s_dyn": 0.147,
+   "s_on": 0.476,
+   "s_bal": 0.1,
+   "score": 0.2479
+  },
+  "built": "2026-12-16 12:06 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ },
+ "swell": {
+  "mood": "swell",
+  "file": "swell.mp3",
+  "bpm": 100,
+  "key": "D minor",
+  "dur": 90.0,
+  "loop_xf_s": 4.0,
+  "gain_db": -0.67,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, cinematic swell, full drum groove, wide synth strings, felt piano motif returns big, triumphant but restrained, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 0,
+    "seed": 5498220,
+    "file": "swell_c00.wav",
+    "used_s": 49.0
+   },
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 1,
+    "seed": 4978491,
+    "file": "swell_c01.wav",
+    "used_s": 49.0
+   }
+  ],
+  "metrics": {
+   "dur": 90.0,
+   "dyn_db": 22.12,
+   "onsets_per_s": 2.91,
+   "bands": {
+    "low": 0.761,
+    "mid": 0.238,
+    "presence": 0.001,
+    "air": 0.0
+   },
+   "silent": 0.01,
+   "clip": 0.0,
+   "s_dyn": 0.188,
+   "s_on": 1.0,
+   "s_bal": 0.431,
+   "score": 0.5369
+  },
+  "built": "2026-12-16 12:07 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ },
+ "tense": {
+  "mood": "tense",
+  "file": "tense.mp3",
+  "bpm": 100,
+  "key": "D minor",
+  "dur": 114.26,
+  "loop_xf_s": 4.0,
+  "gain_db": 0.03,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, pulsing sixteenth-note synth bass, ticking hi-hats, rising filtered arpeggio, sub-bass swells, tension building, full pulse from second one, ticking machine rhythm like code compiling, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 31.778,
+    "job": "ccbot",
+    "chunk": "music_00_c00_t1",
+    "seed": 185898408,
+    "act": "01_cold",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, pulsing sixteenth-note synth bass, ticking hi-hats, rising filtered arpeggio, sub-bass swells, tension building, full pulse from second one, ticking machine rhythm like code compiling, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c00_t1.wav",
+    "used_s": 31.78
+   },
+   {
+    "keep": 34.683,
+    "job": "mpXu2y2KnWk_v1",
+    "chunk": "music_00_c00_t0",
+    "seed": 120632136,
+    "act": "01_cold",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, pulsing sixteenth-note synth bass, ticking hi-hats, rising filtered arpeggio, sub-bass swells, tension building, full pulse from the first second, ticking hi-hats, urgent analog bass ostinato, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c00_t0.wav",
+    "used_s": 34.68
+   },
+   {
+    "keep": 30.973,
+    "job": "2EYmqLEz4-g_v1",
+    "chunk": "music_00_c00_t1",
+    "seed": 267053335,
+    "act": "01_cold",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, pulsing sixteenth-note synth bass, ticking hi-hats, rising filtered arpeggio, sub-bass swells, tension building, full pulse from the first second, ten-step arpeggio that keeps stacking voices, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c00_t1.wav",
+    "used_s": 30.3
+   },
+   {
+    "keep": 31.544,
+    "job": "CEqcK8uwl90_v1",
+    "chunk": "music_00_c00_t0",
+    "seed": 58311646,
+    "act": "01_cold",
+    "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, pulsing sixteenth-note synth bass, ticking hi-hats, rising filtered arpeggio, sub-bass swells, tension building, full pulse from the first second, ticking hi-hats like a running clock, 100 BPM, key of D minor, instrumental, no vocals, no singing",
+    "bpm": 100,
+    "file": "music_00_c00_t0.wav",
+    "used_s": 30.5
+   }
+  ],
+  "metrics": {
+   "dur": 114.26,
+   "dyn_db": 23.09,
+   "onsets_per_s": 5.64,
+   "bands": {
+    "low": 0.892,
+    "mid": 0.106,
+    "presence": 0.001,
+    "air": 0.0
+   },
+   "silent": 0.0,
+   "clip": 0.0,
+   "s_dyn": 0.091,
+   "s_on": 1.0,
+   "s_bal": 0.141,
+   "score": 0.424
+  },
+  "built": "2026-12-16 12:06 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ },
+ "warm": {
+  "mood": "warm",
+  "file": "warm.mp3",
+  "bpm": 92,
+  "key": "D minor",
+  "dur": 90.0,
+  "loop_xf_s": 4.0,
+  "gain_db": 1.81,
+  "caption": "dark minimal electronic documentary score, analog synth bass ostinato in D minor, felt piano motif with soft hammer noise, tight dry analog drum machine, crisp rimshots, granular glitch textures and clock-like ticking percussion, warm tape saturation, wide stereo pads, precise, modern, cinematic, intelligent, instrumental only, warm confident groove, soft electric piano chords, round bass, relaxed, lower intensity, 92 BPM, key of D minor, instrumental, no vocals, no singing",
+  "sources": [
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 0,
+    "seed": 202773462,
+    "file": "warm_c00.wav",
+    "used_s": 49.0
+   },
+   {
+    "keep": 49.0,
+    "job": "lib",
+    "chunk": 1,
+    "seed": 251087309,
+    "file": "warm_c01.wav",
+    "used_s": 49.0
+   }
+  ],
+  "metrics": {
+   "dur": 90.0,
+   "dyn_db": 15.06,
+   "onsets_per_s": 5.88,
+   "bands": {
+    "low": 0.872,
+    "mid": 0.112,
+    "presence": 0.014,
+    "air": 0.002
+   },
+   "silent": 0.0,
+   "clip": 0.0,
+   "s_dyn": 0.894,
+   "s_on": 1.0,
+   "s_bal": 0.202,
+   "score": 0.7235
+  },
+  "built": "2026-12-16 12:07 UTC",
+  "engine": "ACE-Step 1.5 turbo (MIT), 8 steps, guidance 1.0"
+ }
+}

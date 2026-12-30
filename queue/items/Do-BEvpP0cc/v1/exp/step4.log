@@ -1,0 +1,26 @@
+2026-12-26 23:51:17
+RULE {'end': 162776, 'cagr': 19.33, 'sharpe': 0.993, 'dd': -25.9, 'inmkt': 17.0, 'trades': 197}
+decisions that change when the future is deleted: 0
+confirm {'end': 38460, 'cagr': 8.91, 'sharpe': 0.523, 'dd': -24.9, 'inmkt': 14.0, 'trades': 187}
+sell at first green {'end': 64772, 'cagr': 12.56, 'sharpe': 0.798, 'dd': -20.6, 'inmkt': 9.2, 'trades': 213}
+late fill {'end': 44337, 'cagr': 9.89, 'sharpe': 0.553, 'dd': -36.7, 'inmkt': 17.0, 'trades': 197}
+stop 0.02 {'end': 31742, 'cagr': 7.59, 'sharpe': 0.563, 'dd': -17.0, 'inmkt': 17.0, 'trades': 197} hits 76
+stop 0.03 {'end': 36861, 'cagr': 8.62, 'sharpe': 0.596, 'dd': -16.7, 'inmkt': 17.0, 'trades': 197} hits 58
+stop 0.05 {'end': 50768, 'cagr': 10.84, 'sharpe': 0.683, 'dd': -20.3, 'inmkt': 17.0, 'trades': 197} hits 33
+3x simulated {'end': 6426735, 'cagr': 50.62, 'sharpe': 1.004, 'dd': -63.4, 'inmkt': 17.0, 'trades': 197} 3x hold {'end': 408, 'cagr': -18.34, 'sharpe': 0.228, 'dd': -100.0, 'inmkt': 100.0, 'trades': 1}
+cheat: fill at the signal close {'end': 164264, 'cagr': 19.4, 'sharpe': 1.01, 'dd': -26.3, 'inmkt': 17.0, 'trades': 197}
+1296 grid
+(2000, (3, 'ibs8', 0, 10, 'loud'), 1.16, 0.44, 1.47)
+(2001, (1, 'ibs8', 0.04, 3, 'loud'), 1.55, 0, 1.47)
+(2002, (4, 'high', 0, 10, 'all'), 1.91, 0.94, 0.74)
+(2003, (4, 'high', 0.02, 10, 'calm'), 2.02, -0.06, -0.1)
+(2004, (1, 'never', 0, 10, 'loud'), 2.04, 0.11, 0.64)
+(2005, (1, '5dhigh', 0.01, 10, 'all'), 1.0, 0.43, 1.17)
+(2006, (1, 'green', 0.01, 3, 'calm'), 1.85, 0.41, 1.23)
+(2007, (3, 'ibs8', 0, 3, 'loud'), 1.3, 0.65, 1.35)
+(2008, (3, 'never', 0, 10, 'calm'), 1.86, 0.36, 1.3)
+(2009, (3, 'never', 0.01, 10, 'calm'), 2.49, 0.99, 1.86)
+(2010, (3, '2green', 0.04, 5, 'loud'), 1.98, 0, 1.81)
+(2011, (3, '5dhigh', 0, 10, 'calm'), 2.47, 1.17, 1.71)
+mean best on 2 study years 1.8025 next two 0.4533333333333333 locked rule same next two 1.2208333333333334
+ledger end 162776 2014-12-31 fall -25.91 closed trades 197 won 149 avg % 1.395

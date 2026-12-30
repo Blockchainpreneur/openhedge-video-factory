@@ -6,9 +6,9 @@
     const close = document.querySelector("ytcp-video-share-dialog #close-button, ytcp-video-share-dialog ytcp-button#close-button"); if (close) { close.click(); await sl(1500); }
     const fileSel = "ytcp-uploads-file-picker input[type=file]";
     if (!document.querySelector(fileSel)) { (document.querySelector("#create-icon, ytcp-button#create-icon") || document.querySelector("button[aria-label=Crear]")).click(); await sl(1000); const up = [...document.querySelectorAll("tp-yt-paper-item, ytcp-text-menu tp-yt-paper-item")].find(e => /Subir video/i.test(e.textContent)); up.click(); }
-    await wait(() => document.querySelector(fileSel)); L("picker");
+    await wait(() => document.querySelector(fileSel), 300000); L("picker");
     await __setFile(fileSel, "http://127.0.0.1:8799/" + K + ".mp4", K + ".mp4", "video/mp4"); L("file");
-    await wait(() => document.querySelector("#title-textarea #textbox")); await sl(2500);
+    await wait(() => document.querySelector("#title-textarea #textbox"), 300000); await sl(2500);
     __type(document.querySelector("#title-textarea #textbox"), M.title); await sl(600);
     __type(document.querySelector("#description-textarea #textbox"), M.desc); await sl(600); L("text");
     await __setFile("ytcp-thumbnails-compact-editor-uploader input[type=file], #file-loader", "http://127.0.0.1:8799/" + M.thumb, M.thumb, "image/jpeg"); await sl(3000); L("thumb");

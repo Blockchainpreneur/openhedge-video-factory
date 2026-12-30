@@ -3,8 +3,8 @@
 # full.sh render                        starts the whole render on the box, detached (bring it back with fin.sh)
 set -euo pipefail
 H="$(cd "$(dirname "$0")" && pwd)"; source "$H/video.env"        # per video: video.env
-HASH() { cat "$H/Scenes.tsx" "$H/tl.json" "$H/data.json" "$H/kit7.tsx" "$H/../gate.py" "$H/../brands.json" | md5 -q; }
-F=full$N; B=${QV_BOX:?set QV_BOX}; W=/root/qv/qhn7b; R=/root/qv/v$N; cd "$H/../../.."
+HASH() { cat "$H/Scenes.tsx" "$H/tl.json" "$H/data.json" "$H/kit7.tsx" "$H/../gate.py" "$H/../brands.json" | { command -v md5 >/dev/null && md5 -q || md5sum | cut -d' ' -f1; }; }
+F=full$N; B=${QV_BOX:?set QV_BOX, see env.example}; W=/root/qv/qhn7b; R=/root/qv/v$N; cd "$H/../../.."
 # GATE (user, 2026-12-29): a company or AI that is named shows its real logo, and no screen is saturated. render refuses without it.
 if [ "$1" = render ]; then [ "$(cat "$H/gate.ok" 2>/dev/null)" = "$(HASH)" ] || { echo "GATE: run 'full.sh stills <dir>' (no frames) and get logos and density to PASS before render"; exit 1; }; fi
 LOGOS=0; python3 src/videos/gate.py logos $F || LOGOS=1

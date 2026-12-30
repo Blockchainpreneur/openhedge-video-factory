@@ -1,0 +1,1367 @@
+[
+ {
+  "act": "01_hook",
+  "at": 0,
+  "name": "Quantizer",
+  "clip": "01_000_Quantizer.mp4",
+  "say": "Every minute, the market writes one word. I collected"
+ },
+ {
+  "act": "01_hook",
+  "at": 2.9,
+  "name": "Phyllo",
+  "clip": "01_001_Phyllo.mp4",
+  "say": "I collected six point four million of them, and taught an AI"
+ },
+ {
+  "act": "01_hook",
+  "at": 5.42,
+  "name": "AttnMatrix",
+  "clip": "01_002_AttnMatrix.mp4",
+  "say": "and taught an AI to read that language. Then I made it a"
+ },
+ {
+  "act": "01_hook",
+  "at": 7.89,
+  "name": "RadialNet",
+  "clip": "01_003_RadialNet.mp4",
+  "say": "Then I made it a hundred and ninety times bigger. Then"
+ },
+ {
+  "act": "01_hook",
+  "at": 11.01,
+  "name": "RingTimeline",
+  "clip": "01_004_RingTimeline.mp4",
+  "say": "Then I locked an entire year away, and let it trade. Underneath,"
+ },
+ {
+  "act": "01_hook",
+  "at": 13.92,
+  "name": "Chord",
+  "clip": "01_005_Chord.mp4",
+  "say": "Underneath, ChatGPT does one thing. It"
+ },
+ {
+  "act": "01_hook",
+  "at": 16.96,
+  "name": "Roulette",
+  "clip": "01_006_Roulette.mp4",
+  "say": "It reads a sequence and guesses the next word. A price"
+ },
+ {
+  "act": "01_hook",
+  "at": 19.82,
+  "name": "Lattice",
+  "clip": "01_007_Lattice.mp4",
+  "say": "A price chart is also a sequence. So if a machine"
+ },
+ {
+  "act": "01_hook",
+  "at": 27.05,
+  "name": "LogSpiral",
+  "clip": "01_008_LogSpiral.mp4",
+  "say": "Hedge funds are spending billions on that exact question."
+ },
+ {
+  "act": "01_hook",
+  "at": 30.73,
+  "name": "GpuSlab",
+  "clip": "01_009_GpuSlab.mp4",
+  "say": "One firm alone runs over twenty-five thousand GPUs."
+ },
+ {
+  "act": "01_hook",
+  "at": 34.69,
+  "name": "Answer",
+  "clip": "01_010_Answer.mp4",
+  "say": "By the end of this video you'll know what the answer looks like, and"
+ },
+ {
+  "act": "01_hook",
+  "at": 37.67,
+  "name": "CostArea",
+  "clip": "01_011_CostArea.mp4",
+  "say": "and what it cost: fifty-two thousand dollars,"
+ },
+ {
+  "act": "02_language",
+  "at": 0,
+  "name": "Rose",
+  "clip": "02_012_Rose.mp4",
+  "say": "Ten futures markets. The Nasdaq, the S and"
+ },
+ {
+  "act": "02_language",
+  "at": 6.16,
+  "name": "PairClouds",
+  "clip": "02_013_PairClouds.mp4",
+  "say": "Crude oil and gold. The euro and the yen. And"
+ },
+ {
+  "act": "02_language",
+  "at": 9.35,
+  "name": "YieldCurve",
+  "clip": "02_014_YieldCurve.mp4",
+  "say": "And ten-year and thirty-year US Treasury bonds."
+ },
+ {
+  "act": "02_language",
+  "at": 12.67,
+  "name": "YearSpiral",
+  "clip": "02_015_YearSpiral.mp4",
+  "say": "One-minute candles, from twenty twenty to October twenty twenty-six,"
+ },
+ {
+  "act": "02_language",
+  "at": 18.08,
+  "name": "MinuteWord",
+  "clip": "02_016_MinuteWord.mp4",
+  "say": "Each minute becomes one word. The word is how far"
+ },
+ {
+  "act": "02_language",
+  "at": 22.61,
+  "name": "TickLattice",
+  "clip": "02_017_TickLattice.mp4",
+  "say": "measured in ticks, the smallest step a price is allowed to take."
+ },
+ {
+  "act": "02_language",
+  "at": 26.36,
+  "name": "MovesToWords",
+  "clip": "02_018_MovesToWords.mp4",
+  "say": "Up three ticks is one word. Down one tick is another."
+ },
+ {
+  "act": "02_language",
+  "at": 32.24,
+  "name": "FatTails",
+  "clip": "02_019_FatTails.mp4",
+  "say": "Up to sixty-four words per market, from total silence"
+ },
+ {
+  "act": "02_language",
+  "at": 36.87,
+  "name": "PolarDay",
+  "clip": "02_020_PolarDay.mp4",
+  "say": "One trading day is one sentence of three hundred and ninety words."
+ },
+ {
+  "act": "02_language",
+  "at": 40.98,
+  "name": "Raster",
+  "clip": "02_021_Raster.mp4",
+  "say": "Six point four million words in total. For a language model,"
+ },
+ {
+  "act": "02_language",
+  "at": 43.65,
+  "name": "BookYears",
+  "clip": "02_022_BookYears.mp4",
+  "say": "For a language model, that's a short book. For a human, it's"
+ },
+ {
+  "act": "02_language",
+  "at": 49.73,
+  "name": "ChronosFan",
+  "clip": "02_023_ChronosFan.mp4",
+  "say": "This is not a strange idea. Amazon's Chronos model"
+ },
+ {
+  "act": "02_language",
+  "at": 54.92,
+  "name": "ScaleQuant",
+  "clip": "02_024_ScaleQuant.mp4",
+  "say": "it scales a time series and quantizes every value into"
+ },
+ {
+  "act": "02_language",
+  "at": 60.56,
+  "name": "Hilbert",
+  "clip": "02_025_Hilbert.mp4",
+  "say": "Researchers at Tsinghua went further with Kronos, pretrained"
+ },
+ {
+  "act": "02_language",
+  "at": 66.22,
+  "name": "Exchanges",
+  "clip": "02_026_Exchanges.mp4",
+  "say": "from forty-five exchanges. Turning prices into"
+ },
+ {
+  "act": "03_vault",
+  "at": 0,
+  "name": "Merkle",
+  "clip": "03_027_Merkle.mp4",
+  "say": "Now the part almost everyone skips. I fixed"
+ },
+ {
+  "act": "03_vault",
+  "at": 5.59,
+  "name": "Descent",
+  "clip": "03_028_Descent.mp4",
+  "say": "Twenty twenty to twenty twenty-four is for learning. Twenty"
+ },
+ {
+  "act": "03_vault",
+  "at": 8.71,
+  "name": "Choose",
+  "clip": "03_029_Choose.mp4",
+  "say": "Twenty twenty-five is for choosing the best version of each model."
+ },
+ {
+  "act": "03_vault",
+  "at": 12.6,
+  "name": "Sealed",
+  "clip": "03_030_Sealed.mp4",
+  "say": "And twenty twenty-six is locked, opened exactly once,"
+ },
+ {
+  "act": "03_vault",
+  "at": 17.25,
+  "name": "LightCone",
+  "clip": "03_031_LightCone.mp4",
+  "say": "Every prediction uses only minutes that had already"
+ },
+ {
+  "act": "03_vault",
+  "at": 21.05,
+  "name": "RandomInit",
+  "clip": "03_032_RandomInit.mp4",
+  "say": "The model started as random numbers. It has never seen a"
+ },
+ {
+  "act": "03_vault",
+  "at": 23.24,
+  "name": "Disjoint",
+  "clip": "03_033_Disjoint.mp4",
+  "say": "It has never seen a headline, a date, or a single word of text."
+ },
+ {
+  "act": "03_vault",
+  "at": 27.19,
+  "name": "Windows",
+  "clip": "03_034_Windows.mp4",
+  "say": "Why go to all that trouble, instead of just asking ChatGPT?"
+ },
+ {
+  "act": "03_vault",
+  "at": 31.27,
+  "name": "LightCone",
+  "clip": "03_035_LightCone.mp4",
+  "say": "Because a model that read the internet has already read the future."
+ },
+ {
+  "act": "03_vault",
+  "at": 35.26,
+  "name": "Memorize",
+  "clip": "03_036_Memorize.mp4",
+  "say": "A twenty twenty-five study showed that large language models have memorized"
+ },
+ {
+  "act": "03_vault",
+  "at": 40.19,
+  "name": "Memorize",
+  "clip": "03_037_Memorize.mp4",
+  "say": "and that telling them to ignore later data doesn't stop them from recalling"
+ },
+ {
+  "act": "03_vault",
+  "at": 44.32,
+  "name": "April9",
+  "clip": "03_038_April9.mp4",
+  "say": "On April ninth, twenty twenty-five, tariffs were paused"
+ },
+ {
+  "act": "03_vault",
+  "at": 50.9,
+  "name": "TwoCones",
+  "clip": "03_039_TwoCones.mp4",
+  "say": "ChatGPT knows that. My model can't. So"
+ },
+ {
+  "act": "04_genius",
+  "at": 0,
+  "name": "Genius",
+  "clip": "04_040_Genius.mp4",
+  "say": "My first version was a genius. On the euro,"
+ },
+ {
+  "act": "04_genius",
+  "at": 2.69,
+  "name": "Perplexity",
+  "clip": "04_041_Perplexity.mp4",
+  "say": "On the euro, its prediction error dropped by more than a quarter"
+ },
+ {
+  "act": "04_genius",
+  "at": 8.21,
+  "name": "Career",
+  "clip": "04_042_Career.mp4",
+  "say": "In this field, people build careers on one percent. An"
+ },
+ {
+  "act": "04_genius",
+  "at": 11.36,
+  "name": "Symptom",
+  "clip": "04_043_Symptom.mp4",
+  "say": "An improvement that big is not a result. It's a symptom."
+ },
+ {
+  "act": "04_genius",
+  "at": 14.91,
+  "name": "Bisect",
+  "clip": "04_044_Bisect.mp4",
+  "say": "So I went looking for the bug. In that first version,"
+ },
+ {
+  "act": "04_genius",
+  "at": 17.11,
+  "name": "TwoLattices",
+  "clip": "04_045_TwoLattices.mp4",
+  "say": "In that first version, the words weren't ticks. They were percentages."
+ },
+ {
+  "act": "04_genius",
+  "at": 21.52,
+  "name": "Hyperbola",
+  "clip": "04_046_Hyperbola.mp4",
+  "say": "A one-tick move at a price of one hundred is a different percentage"
+ },
+ {
+  "act": "04_genius",
+  "at": 26.8,
+  "name": "Moire",
+  "clip": "04_047_Moire.mp4",
+  "say": "As prices drift over the years, the same tiny move"
+ },
+ {
+  "act": "04_genius",
+  "at": 31.83,
+  "name": "Calendar",
+  "clip": "04_048_Calendar.mp4",
+  "say": "So the vocabulary itself became a calendar. The model"
+ },
+ {
+  "act": "04_genius",
+  "at": 34.7,
+  "name": "LeakDAG",
+  "clip": "04_049_LeakDAG.mp4",
+  "say": "The model wasn't predicting the market. It was reading the"
+ },
+ {
+  "act": "04_genius",
+  "at": 41.07,
+  "name": "Gone",
+  "clip": "04_050_Gone.mp4",
+  "say": "I switched to ticks, and the genius was gone. Marcos"
+ },
+ {
+  "act": "04_genius",
+  "at": 44.09,
+  "name": "CSCV",
+  "clip": "04_051_CSCV.mp4",
+  "say": "Marcos L\u00f3pez de Prado, who ran machine learning at AQR,"
+ },
+ {
+  "act": "04_genius",
+  "at": 50.48,
+  "name": "Logit",
+  "clip": "04_052_Logit.mp4",
+  "say": "the probability of backtest overfitting. Try enough"
+ },
+ {
+  "act": "04_genius",
+  "at": 53.29,
+  "name": "MaxOfN",
+  "clip": "04_053_MaxOfN.mp4",
+  "say": "Try enough versions, and one of them will look brilliant by accident."
+ },
+ {
+  "act": "04_genius",
+  "at": 57.23,
+  "name": "Deflate",
+  "clip": "04_054_Deflate.mp4",
+  "say": "If an AI backtest looks too good, check the data before"
+ },
+ {
+  "act": "05_sizes",
+  "at": 0,
+  "name": "FourSquares",
+  "clip": "05_055_FourSquares.mp4",
+  "say": "Now the honest version. I trained four sizes."
+ },
+ {
+  "act": "05_sizes",
+  "at": 3.89,
+  "name": "Knobs",
+  "clip": "05_056_Knobs.mp4",
+  "say": "Size is measured in parameters, the knobs a model turns"
+ },
+ {
+  "act": "05_sizes",
+  "at": 8.43,
+  "name": "Cube",
+  "clip": "05_057_Cube.mp4",
+  "say": "GPT-3 had a hundred and seventy-five billion."
+ },
+ {
+  "act": "05_sizes",
+  "at": 11.79,
+  "name": "SizeTiny",
+  "clip": "05_058_SizeTiny.mp4",
+  "say": "Tiny: a hundred and thirty-four thousand parameters,"
+ },
+ {
+  "act": "05_sizes",
+  "at": 16.82,
+  "name": "SizeSmall",
+  "clip": "05_059_SizeSmall.mp4",
+  "say": "Small: eight hundred and sixty-one thousand, nine"
+ },
+ {
+  "act": "05_sizes",
+  "at": 20.71,
+  "name": "SizeMedium",
+  "clip": "05_060_SizeMedium.mp4",
+  "say": "Medium: four point nine million, twenty-four minutes."
+ },
+ {
+  "act": "05_sizes",
+  "at": 24.25,
+  "name": "SizeLarge",
+  "clip": "05_061_SizeLarge.mp4",
+  "say": "Large: twenty-five point five million, about an hour."
+ },
+ {
+  "act": "05_sizes",
+  "at": 27.79,
+  "name": "Pack190",
+  "clip": "05_062_Pack190.mp4",
+  "say": "That's a hundred and ninety times the tiny one, and still about seven"
+ },
+ {
+  "act": "05_sizes",
+  "at": 30.29,
+  "name": "LogRuler",
+  "clip": "05_063_LogRuler.mp4",
+  "say": "and still about seven thousand times smaller than GPT-3."
+ },
+ {
+  "act": "05_sizes",
+  "at": 33.7,
+  "name": "IsoFLOP",
+  "clip": "05_064_IsoFLOP.mp4",
+  "say": "There's a law that predicts what should happen next. DeepMind's"
+ },
+ {
+  "act": "05_sizes",
+  "at": 36.68,
+  "name": "Frontier",
+  "clip": "05_065_Frontier.mp4",
+  "say": "DeepMind's Chinchilla paper found that a model needs roughly twenty"
+ },
+ {
+  "act": "05_sizes",
+  "at": 40.71,
+  "name": "TokenPlane",
+  "clip": "05_066_TokenPlane.mp4",
+  "say": "for every parameter. With six point four million tokens,"
+ },
+ {
+  "act": "05_sizes",
+  "at": 44.16,
+  "name": "OptBars",
+  "clip": "05_067_OptBars.mp4",
+  "say": "the ideal model is about three hundred thousand parameters."
+ },
+ {
+  "act": "05_sizes",
+  "at": 47.63,
+  "name": "DataGap",
+  "clip": "05_068_DataGap.mp4",
+  "say": "The large model would need about five hundred million tokens."
+ },
+ {
+  "act": "05_sizes",
+  "at": 54.77,
+  "name": "NoAI",
+  "clip": "05_069_NoAI.mp4",
+  "say": "To judge the models, I wrote two rules with no AI"
+ },
+ {
+  "act": "05_sizes",
+  "at": 59.15,
+  "name": "CountTable",
+  "clip": "05_070_CountTable.mp4",
+  "say": "The first is a counting rule. It looks at the time of day"
+ },
+ {
+  "act": "05_sizes",
+  "at": 64.98,
+  "name": "HistReplay",
+  "clip": "05_071_HistReplay.mp4",
+  "say": "and replays how often each move followed a half hour like that."
+ },
+ {
+  "act": "05_sizes",
+  "at": 68.85,
+  "name": "OneLine",
+  "clip": "05_072_OneLine.mp4",
+  "say": "The second is even simpler: the next minute will be about"
+ },
+ {
+  "act": "06_results",
+  "at": 0,
+  "name": "VaultTie",
+  "clip": "06_073_VaultTie.mp4",
+  "say": "Then I opened the vault. The tiny model tied"
+ },
+ {
+  "act": "06_results",
+  "at": 4.46,
+  "name": "DecLens",
+  "clip": "06_074_DecLens.mp4",
+  "say": "The difference is in the fourth decimal place. A hundred"
+ },
+ {
+  "act": "06_results",
+  "at": 7.15,
+  "name": "LowRank",
+  "clip": "06_075_LowRank.mp4",
+  "say": "A hundred and thirty-four thousand parameters, and what it"
+ },
+ {
+  "act": "06_results",
+  "at": 12.58,
+  "name": "Rescale",
+  "clip": "06_076_Rescale.mp4",
+  "say": "The bigger models do better, but barely. The"
+ },
+ {
+  "act": "06_results",
+  "at": 15.55,
+  "name": "Annulus",
+  "clip": "06_077_Annulus.mp4",
+  "say": "The medium model's error is one point six percent lower than"
+ },
+ {
+  "act": "06_results",
+  "at": 19.84,
+  "name": "SlopeDecay",
+  "clip": "06_078_SlopeDecay.mp4",
+  "say": "And the large model, a hundred and ninety times the tiny one,"
+ },
+ {
+  "act": "06_results",
+  "at": 25.63,
+  "name": "BothYears",
+  "clip": "06_079_BothYears.mp4",
+  "say": "in twenty twenty-five and in twenty twenty-six. Here's what"
+ },
+ {
+  "act": "06_results",
+  "at": 28.46,
+  "name": "Curves",
+  "clip": "06_080_Curves.mp4",
+  "say": "Here's what happened inside. Its training error kept"
+ },
+ {
+  "act": "06_results",
+  "at": 35.61,
+  "name": "Overfit",
+  "clip": "06_081_Overfit.mp4",
+  "say": "After the sixth pass over the data, it stopped learning"
+ },
+ {
+  "act": "06_results",
+  "at": 42.22,
+  "name": "Repeat",
+  "clip": "06_082_Repeat.mp4",
+  "say": "That's exactly what research on data-limited language models predicts:"
+ },
+ {
+  "act": "06_results",
+  "at": 48.58,
+  "name": "NoiseTax",
+  "clip": "06_083_NoiseTax.mp4",
+  "say": "keep repeating and you're paying compute to memorize noise."
+ },
+ {
+  "act": "06_results",
+  "at": 52.03,
+  "name": "Plateau",
+  "clip": "06_084_Plateau.mp4",
+  "say": "Bigger stopped being smarter at about five million parameters."
+ },
+ {
+  "act": "06_results",
+  "at": 55.67,
+  "name": "Lissajous",
+  "clip": "06_085_Lissajous.mp4",
+  "say": "Which brings me to the most interesting coincidence in finance."
+ },
+ {
+  "act": "06_results",
+  "at": 59.49,
+  "name": "IBMGraph",
+  "clip": "06_086_IBMGraph.mp4",
+  "say": "In the nineteen-nineties, Renaissance Technologies hired Peter"
+ },
+ {
+  "act": "06_results",
+  "at": 64.27,
+  "name": "Spectro",
+  "clip": "06_087_Spectro.mp4",
+  "say": "from IBM's speech recognition group, people who built"
+ },
+ {
+  "act": "06_results",
+  "at": 66.71,
+  "name": "HMM",
+  "clip": "06_088_HMM.mp4",
+  "say": "people who built statistical models of language. They went"
+ },
+ {
+  "act": "06_results",
+  "at": 71.59,
+  "name": "Medallion",
+  "clip": "06_089_Medallion.mp4",
+  "say": "Medallion, its flagship fund, reportedly averaged about"
+ },
+ {
+  "act": "06_results",
+  "at": 79.69,
+  "name": "Coin",
+  "clip": "06_090_Coin.mp4",
+  "say": "And the edge, as one insider described it in Greg Zuckerman's book,"
+ },
+ {
+  "act": "06_results",
+  "at": 83.21,
+  "name": "LLN",
+  "clip": "06_091_LLN.mp4",
+  "say": "was being right about fifty point seven five percent of the time,"
+ },
+ {
+  "act": "07_cta",
+  "at": 0,
+  "name": "Lorenz",
+  "clip": "07_092_Lorenz.mp4",
+  "say": "That's the lesson most people miss. The best in the world"
+ },
+ {
+  "act": "07_cta",
+  "at": 5.74,
+  "name": "Stack",
+  "clip": "07_093_Stack.mp4",
+  "say": "They win by stacking thousands of small, measured advantages"
+ },
+ {
+  "act": "07_cta",
+  "at": 9.77,
+  "name": "Rule30",
+  "clip": "07_094_Rule30.mp4",
+  "say": "and letting rules do the rest. I'm the founder of OpenHedge,"
+ },
+ {
+  "act": "07_cta",
+  "at": 13.24,
+  "name": "Pipeline",
+  "clip": "07_095_Pipeline.mp4",
+  "say": "and that's exactly how we built it. Our agent doesn't try"
+ },
+ {
+  "act": "07_cta",
+  "at": 18.02,
+  "name": "Funds",
+  "clip": "07_096_Funds.mp4",
+  "say": "It reads the positions of the world's top one hundred hedge funds,"
+ },
+ {
+  "act": "07_cta",
+  "at": 22.77,
+  "name": "Convex",
+  "clip": "07_097_Convex.mp4",
+  "say": "and only executes the most asymmetric trades, with"
+ },
+ {
+  "act": "07_cta",
+  "at": 25.88,
+  "name": "Lever2",
+  "clip": "07_098_Lever2.mp4",
+  "say": "with leverage and hard algorithmic rules on top. When someone"
+ },
+ {
+  "act": "07_cta",
+  "at": 28.88,
+  "name": "Homework",
+  "clip": "07_099_Homework.mp4",
+  "say": "When someone has already paid billions for the research, the smart"
+ },
+ {
+  "act": "07_cta",
+  "at": 34.02,
+  "name": "LinkDown",
+  "clip": "07_100_LinkDown.mp4",
+  "say": "The link is in the description."
+ },
+ {
+  "act": "08_direction",
+  "at": 0,
+  "name": "PieCut",
+  "clip": "08_101_PieCut.mp4",
+  "say": "So what is that one point six percent made of? About"
+ },
+ {
+  "act": "08_direction",
+  "at": 3.19,
+  "name": "SignAbs",
+  "clip": "08_102_SignAbs.mp4",
+  "say": "About the next minute you can predict two things: which way"
+ },
+ {
+  "act": "08_direction",
+  "at": 10.8,
+  "name": "CorrCloud",
+  "clip": "08_103_CorrCloud.mp4",
+  "say": "I measured direction with a correlation between what the model"
+ },
+ {
+  "act": "08_direction",
+  "at": 16.18,
+  "name": "OneZero",
+  "clip": "08_104_OneZero.mp4",
+  "say": "One is perfect. Zero is a coin flip."
+ },
+ {
+  "act": "08_direction",
+  "at": 19.43,
+  "name": "Markets8",
+  "clip": "08_105_Markets8.mp4",
+  "say": "On the Nasdaq, the S and P, the Dow, the Russell,"
+ },
+ {
+  "act": "08_direction",
+  "at": 25.26,
+  "name": "NumLine",
+  "clip": "08_106_NumLine.mp4",
+  "say": "the medium model scored between minus zero point zero two"
+ },
+ {
+  "act": "08_direction",
+  "at": 30.62,
+  "name": "ZeroRing",
+  "clip": "08_107_ZeroRing.mp4",
+  "say": "That's zero. It has no idea which way the next minute goes."
+ },
+ {
+  "act": "08_direction",
+  "at": 34.4,
+  "name": "LLNFunnel",
+  "clip": "08_108_LLNFunnel.mp4",
+  "say": "Now, a quant would tell you even a tiny correlation"
+ },
+ {
+  "act": "08_direction",
+  "at": 39.5,
+  "name": "GrinoldLattice",
+  "clip": "08_109_GrinoldLattice.mp4",
+  "say": "Richard Grinold's fundamental law of active management says"
+ },
+ {
+  "act": "08_direction",
+  "at": 43.53,
+  "name": "LogLog",
+  "clip": "08_110_LogLog.mp4",
+  "say": "gets multiplied by the square root of how many independent bets"
+ },
+ {
+  "act": "08_direction",
+  "at": 47.78,
+  "name": "Separate",
+  "clip": "08_111_Separate.mp4",
+  "say": "That's the Renaissance logic: a tiny edge, repeated"
+ },
+ {
+  "act": "08_direction",
+  "at": 52.36,
+  "name": "CostLaw",
+  "clip": "08_112_CostLaw.mp4",
+  "say": "But the law assumes the edge survives costs. Hold on"
+ },
+ {
+  "act": "09_vol",
+  "at": 0,
+  "name": "VolBand",
+  "clip": "09_113_VolBand.mp4",
+  "say": "How far is where the model is genuinely good."
+ },
+ {
+  "act": "09_vol",
+  "at": 3.47,
+  "name": "HMM2",
+  "clip": "09_114_HMM2.mp4",
+  "say": "Volatility clusters. Wild minutes follow wild"
+ },
+ {
+  "act": "09_vol",
+  "at": 9.06,
+  "name": "Cartoon",
+  "clip": "09_115_Cartoon.mp4",
+  "say": "Benoit Mandelbrot noticed it in cotton prices in nineteen sixty-three."
+ },
+ {
+  "act": "09_vol",
+  "at": 13.31,
+  "name": "Arch",
+  "clip": "09_116_Arch.mp4",
+  "say": "Robert Engle turned it into the ARCH model, and won the Nobel prize for"
+ },
+ {
+  "act": "09_vol",
+  "at": 18.23,
+  "name": "ACFBars",
+  "clip": "09_117_ACFBars.mp4",
+  "say": "My GPT discovered it on its own, from nothing but tick"
+ },
+ {
+  "act": "09_vol",
+  "at": 22.12,
+  "name": "AIvsRule",
+  "clip": "09_118_AIvsRule.mp4",
+  "say": "But here's the humbling part. Against the one-line"
+ },
+ {
+  "act": "09_vol",
+  "at": 25.8,
+  "name": "Tally",
+  "clip": "09_119_Tally.mp4",
+  "say": "the AI won in six markets and lost in four."
+ },
+ {
+  "act": "09_vol",
+  "at": 29.27,
+  "name": "GoldBars",
+  "clip": "09_120_GoldBars.mp4",
+  "say": "It lost worst on gold. From twenty twenty-two to"
+ },
+ {
+  "act": "09_vol",
+  "at": 31.47,
+  "name": "GoldStacks",
+  "clip": "09_121_GoldStacks.mp4",
+  "say": "From twenty twenty-two to twenty twenty-four, central banks bought more"
+ },
+ {
+  "act": "09_vol",
+  "at": 37.51,
+  "name": "Shift",
+  "clip": "09_122_Shift.mp4",
+  "say": "The model learned what gold was, not what it became."
+ },
+ {
+  "act": "09_vol",
+  "at": 40.81,
+  "name": "Ridge",
+  "clip": "09_123_Ridge.mp4",
+  "say": "In machine learning that's called regime drift, and markets are"
+ },
+ {
+  "act": "09_vol",
+  "at": 45.03,
+  "name": "HalfNormal",
+  "clip": "09_124_HalfNormal.mp4",
+  "say": "And volatility forecasts are not a consolation prize."
+ },
+ {
+  "act": "09_vol",
+  "at": 48.71,
+  "name": "VolTarget",
+  "clip": "09_125_VolTarget.mp4",
+  "say": "Man AHL, one of the oldest systematic funds in the"
+ },
+ {
+  "act": "09_vol",
+  "at": 52.68,
+  "name": "Hyperbola2",
+  "clip": "09_126_Hyperbola2.mp4",
+  "say": "publishes research on volatility targeting: shrink"
+ },
+ {
+  "act": "09_vol",
+  "at": 59.76,
+  "name": "BSFan",
+  "clip": "09_127_BSFan.mp4",
+  "say": "Options market makers like Jane Street and Optiver price volatility"
+ },
+ {
+  "act": "09_vol",
+  "at": 65.4,
+  "name": "WhereHowMuch",
+  "clip": "09_128_WhereHowMuch.mp4",
+  "say": "Direction decides where you bet. Volatility decides how much."
+ },
+ {
+  "act": "09_vol",
+  "at": 69.21,
+  "name": "ModelCore",
+  "clip": "09_129_ModelCore.mp4",
+  "say": "This is the point where it gets really interesting, and it's where part"
+ },
+ {
+  "act": "09_vol",
+  "at": 73.74,
+  "name": "Orbits",
+  "clip": "09_130_Orbits.mp4",
+  "say": "In part two, I give this GPT what it never had:"
+ },
+ {
+  "act": "09_vol",
+  "at": 77.14,
+  "name": "SocialOI",
+  "clip": "09_131_SocialOI.mp4",
+  "say": "social traction, futures volume and open interest,"
+ },
+ {
+  "act": "09_vol",
+  "at": 80.42,
+  "name": "LiqMap",
+  "clip": "09_132_LiqMap.mp4",
+  "say": "liquidation maps, and more. Ten times the data, ten"
+ },
+ {
+  "act": "09_vol",
+  "at": 82.1,
+  "name": "TenX",
+  "clip": "09_133_TenX.mp4",
+  "say": "Ten times the data, ten times the model, so like"
+ },
+ {
+  "act": "10_bounce",
+  "at": 0,
+  "name": "Discover",
+  "clip": "10_134_Discover.mp4",
+  "say": "Then I found something that looked like a real discovery."
+ },
+ {
+  "act": "10_bounce",
+  "at": 3.33,
+  "name": "PriceYield",
+  "clip": "10_135_PriceYield.mp4",
+  "say": "On the bond futures, the model did predict direction."
+ },
+ {
+  "act": "10_bounce",
+  "at": 6.66,
+  "name": "ZNCloud",
+  "clip": "10_136_ZNCloud.mp4",
+  "say": "A correlation of zero point two five on the ten-year and zero"
+ },
+ {
+  "act": "10_bounce",
+  "at": 9.56,
+  "name": "ZBCloud",
+  "clip": "10_137_ZBCloud.mp4",
+  "say": "and zero point two two on the thirty-year. For one minute ahead,"
+ },
+ {
+  "act": "10_bounce",
+  "at": 12.11,
+  "name": "Fan",
+  "clip": "10_138_Fan.mp4",
+  "say": "For one minute ahead, that's enormous. And then I"
+ },
+ {
+  "act": "10_bounce",
+  "at": 14.54,
+  "name": "OrderBook",
+  "clip": "10_139_OrderBook.mp4",
+  "say": "And then I recognized it. It's the bid-ask bounce."
+ },
+ {
+  "act": "10_bounce",
+  "at": 18.5,
+  "name": "Prints",
+  "clip": "10_140_Prints.mp4",
+  "say": "The last trade of each minute lands either on the price buyers"
+ },
+ {
+  "act": "10_bounce",
+  "at": 24.24,
+  "name": "Saw",
+  "clip": "10_141_Saw.mp4",
+  "say": "one tick apart. It keeps jumping between the two."
+ },
+ {
+  "act": "10_bounce",
+  "at": 27.61,
+  "name": "Tree",
+  "clip": "10_142_Tree.mp4",
+  "say": "So after an uptick, a downtick is more likely."
+ },
+ {
+  "act": "10_bounce",
+  "at": 30.85,
+  "name": "FlatMid",
+  "clip": "10_143_FlatMid.mp4",
+  "say": "Not because anything happened. Just because the next trade was a seller."
+ },
+ {
+  "act": "10_bounce",
+  "at": 34.61,
+  "name": "RollLattice",
+  "clip": "10_144_RollLattice.mp4",
+  "say": "Richard Roll described this in nineteen eighty-four. The bounce"
+ },
+ {
+  "act": "10_bounce",
+  "at": 37.6,
+  "name": "ACov",
+  "clip": "10_145_ACov.mp4",
+  "say": "The bounce creates negative correlation between consecutive price"
+ },
+ {
+  "act": "10_bounce",
+  "at": 41.69,
+  "name": "SpreadSquare",
+  "clip": "10_146_SpreadSquare.mp4",
+  "say": "so strong you can recover the spread from the prices alone."
+ },
+ {
+  "act": "10_bounce",
+  "at": 45.34,
+  "name": "Rule",
+  "clip": "10_147_Rule.mp4",
+  "say": "On the ten-year, a one-line rule, bet against the last move,"
+ },
+ {
+  "act": "10_bounce",
+  "at": 48.91,
+  "name": "Scores",
+  "clip": "10_148_Scores.mp4",
+  "say": "scores zero point two three five on its own. My GPT"
+ },
+ {
+  "act": "10_bounce",
+  "at": 51.81,
+  "name": "Rediscover",
+  "clip": "10_149_Rediscover.mp4",
+  "say": "My GPT rediscovered nineteen-eighties microstructure."
+ },
+ {
+  "act": "10_bounce",
+  "at": 55.25,
+  "name": "RoundTrip",
+  "clip": "10_150_RoundTrip.mp4",
+  "say": "And it's not tradeable. The best bond trades made about"
+ },
+ {
+  "act": "10_bounce",
+  "at": 60.91,
+  "name": "Slip",
+  "clip": "10_151_Slip.mp4",
+  "say": "My slippage alone is two ticks per round trip. The only"
+ },
+ {
+  "act": "10_bounce",
+  "at": 63.91,
+  "name": "LightCone2",
+  "clip": "10_152_LightCone2.mp4",
+  "say": "The only people paid for the bounce are high-frequency firms with"
+ },
+ {
+  "act": "10_bounce",
+  "at": 67.04,
+  "name": "Aurora",
+  "clip": "10_153_Aurora.mp4",
+  "say": "with servers next to the CME's matching engine in Aurora, Illinois,"
+ },
+ {
+  "act": "10_bounce",
+  "at": 70.85,
+  "name": "CostCircles",
+  "clip": "10_154_CostCircles.mp4",
+  "say": "paying a fraction of your costs. That's not a model edge."
+ },
+ {
+  "act": "10_bounce",
+  "at": 72.95,
+  "name": "Infra",
+  "clip": "10_155_Infra.mp4",
+  "say": "That's not a model edge. That's an infrastructure edge."
+ },
+ {
+  "act": "11_trading",
+  "at": 0,
+  "name": "LabReal",
+  "clip": "11_156_LabReal.mp4",
+  "say": "But prediction scores are a lab test. Trading is"
+ },
+ {
+  "act": "11_trading",
+  "at": 4.46,
+  "name": "TopPct",
+  "clip": "11_157_TopPct.mp4",
+  "say": "In the locked year, I took only the model's most confident calls,"
+ },
+ {
+  "act": "11_trading",
+  "at": 9.7,
+  "name": "Threshold",
+  "clip": "11_158_Threshold.mp4",
+  "say": "with the threshold set on twenty twenty-five so it can't peek."
+ },
+ {
+  "act": "11_trading",
+  "at": 13.1,
+  "name": "OneContract",
+  "clip": "11_159_OneContract.mp4",
+  "say": "Buy or sell one micro contract, hold it for one minute."
+ },
+ {
+  "act": "11_trading",
+  "at": 16.64,
+  "name": "EightMkts",
+  "clip": "11_160_EightMkts.mp4",
+  "say": "Eight markets, everything except the bonds. One tick of slippage"
+ },
+ {
+  "act": "11_trading",
+  "at": 19.4,
+  "name": "TickLadder",
+  "clip": "11_161_TickLadder.mp4",
+  "say": "One tick of slippage in, one tick out, and a dollar twenty-two of"
+ },
+ {
+  "act": "11_trading",
+  "at": 23.18,
+  "name": "SpiralGrid",
+  "clip": "11_162_SpiralGrid.mp4",
+  "say": "Seventeen thousand and ninety-six trades."
+ },
+ {
+  "act": "11_trading",
+  "at": 30.24,
+  "name": "NoiseCone",
+  "clip": "11_163_NoiseCone.mp4",
+  "say": "Before costs, the model lost nine hundred and seventy-nine dollars."
+ },
+ {
+  "act": "11_trading",
+  "at": 34.3,
+  "name": "Galton",
+  "clip": "11_164_Galton.mp4",
+  "say": "Six cents a trade. A coin flip with very good manners."
+ },
+ {
+  "act": "11_trading",
+  "at": 37.94,
+  "name": "Slope",
+  "clip": "11_165_Slope.mp4",
+  "say": "Then the costs. Fifty-two thousand, one hundred"
+ },
+ {
+  "act": "11_trading",
+  "at": 42.68,
+  "name": "Lever",
+  "clip": "11_166_Lever.mp4",
+  "say": "That's about three dollars per trade, against an edge of"
+ },
+ {
+  "act": "11_trading",
+  "at": 47.97,
+  "name": "Total",
+  "clip": "11_167_Total.mp4",
+  "say": "Total: minus fifty-three thousand, one hundred and twenty-two."
+ },
+ {
+  "act": "11_trading",
+  "at": 51.34,
+  "name": "LargeLoss",
+  "clip": "11_168_LargeLoss.mp4",
+  "say": "The large model lost less, thirty-seven thousand,"
+ },
+ {
+  "act": "11_trading",
+  "at": 56.48,
+  "name": "FewerCalls",
+  "clip": "11_169_FewerCalls.mp4",
+  "say": "Not because it was smarter. Because it was confident less often,"
+ },
+ {
+  "act": "11_trading",
+  "at": 61.75,
+  "name": "Doubt",
+  "clip": "11_170_Doubt.mp4",
+  "say": "Its only real edge was doubt."
+ },
+ {
+  "act": "12_why",
+  "at": 0,
+  "name": "ZipfACF",
+  "clip": "12_171_ZipfACF.mp4",
+  "say": "So why does this technology write beautiful paragraphs and"
+ },
+ {
+  "act": "12_why",
+  "at": 5.31,
+  "name": "LetterRose",
+  "clip": "12_172_LetterRose.mp4",
+  "say": "Because grammar doesn't fight back. When everyone learns"
+ },
+ {
+  "act": "12_why",
+  "at": 11.04,
+  "name": "LotkaVolterra",
+  "clip": "12_173_LotkaVolterra.mp4",
+  "say": "But when a market pattern becomes predictable, someone trades it,"
+ },
+ {
+  "act": "12_why",
+  "at": 16.32,
+  "name": "Predictors97",
+  "clip": "12_174_Predictors97.mp4",
+  "say": "This is measured. McLean and Pontiff studied ninety-seven"
+ },
+ {
+  "act": "12_why",
+  "at": 21.63,
+  "name": "DecaySpaghetti",
+  "clip": "12_175_DecaySpaghetti.mp4",
+  "say": "Out of sample, their returns were twenty-six percent lower."
+ },
+ {
+  "act": "12_why",
+  "at": 28.03,
+  "name": "HeatEdge",
+  "clip": "12_176_HeatEdge.mp4",
+  "say": "The readers traded the edge away. The fair objection:"
+ },
+ {
+  "act": "12_why",
+  "at": 30.24,
+  "name": "ScalingHope",
+  "clip": "12_177_ScalingHope.mp4",
+  "say": "The fair objection: my model is small. Maybe"
+ },
+ {
+  "act": "12_why",
+  "at": 36.23,
+  "name": "TooBig",
+  "clip": "12_178_TooBig.mp4",
+  "say": "But the large model was already too big for seven years of"
+ },
+ {
+  "act": "12_why",
+  "at": 40.69,
+  "name": "InfoSet",
+  "clip": "12_179_InfoSet.mp4",
+  "say": "And it only saw prices. No order book, no news,"
+ },
+ {
+  "act": "12_why",
+  "at": 45.74,
+  "name": "GPUCube",
+  "clip": "12_180_GPUCube.mp4",
+  "say": "XTX Markets says it runs over twenty-five thousand GPUs"
+ },
+ {
+  "act": "12_why",
+  "at": 50.53,
+  "name": "RiskConstraint",
+  "clip": "12_181_RiskConstraint.mp4",
+  "say": "Bridgewater launched a two billion dollar fund run by machine"
+ },
+ {
+  "act": "12_why",
+  "at": 57.54,
+  "name": "TSFMFail",
+  "clip": "12_182_TSFMFail.mp4",
+  "say": "And a twenty twenty-five review found that off-the-shelf time series"
+ },
+ {
+  "act": "13_close",
+  "at": 0,
+  "name": "BuildGPT",
+  "clip": "13_183_BuildGPT.mp4",
+  "say": "So, can you build ChatGPT for the market? You"
+ },
+ {
+  "act": "13_close",
+  "at": 5.1,
+  "name": "VolClock",
+  "clip": "13_184_VolClock.mp4",
+  "say": "It's very good at telling you how nervous the next minute will be."
+ },
+ {
+  "act": "13_close",
+  "at": 10.9,
+  "name": "FeeSpiral",
+  "clip": "13_185_FeeSpiral.mp4",
+  "say": "And it took fifty-two thousand dollars in fees to prove it."
+ },
+ {
+  "act": "13_close",
+  "at": 14.33,
+  "name": "TenSecond",
+  "clip": "13_186_TenSecond.mp4",
+  "say": "So here's the ten-second test for any AI trading claim."
+ },
+ {
+  "act": "13_close",
+  "at": 19.86,
+  "name": "YearRings",
+  "clip": "13_187_YearRings.mp4",
+  "say": "on which year has it never seen? If the answer is vague,"
+ },
+ {
+  "act": "13_close",
+  "at": 24.64,
+  "name": "Part2Reveal",
+  "clip": "13_188_Part2Reveal.mp4",
+  "say": "And this is only part one. In part two, I rebuild"
+ },
+ {
+  "act": "13_close",
+  "at": 30.09,
+  "name": "NewInputs",
+  "clip": "13_189_NewInputs.mp4",
+  "say": "with social traction indicators, futures volumes and open"
+ },
+ {
+  "act": "13_close",
+  "at": 35.73,
+  "name": "LikeFollow",
+  "clip": "13_190_LikeFollow.mp4",
+  "say": "If you want to see if that changes the answer, like and follow for part"
+ },
+ {
+  "act": "13_close",
+  "at": 39.55,
+  "name": "LabDAG",
+  "clip": "13_191_LabDAG.mp4",
+  "say": "If you want to build and code your own algorithmic models like this"
+ },
+ {
+  "act": "13_close",
+  "at": 45.12,
+  "name": "PursuitAgent",
+  "clip": "13_192_PursuitAgent.mp4",
+  "say": "And if you'd rather have something plug-and-play, an agent that follows"
+ },
+ {
+  "act": "13_close",
+  "at": 50.6,
+  "name": "FinalCTA",
+  "clip": "13_193_FinalCTA.mp4",
+  "say": "apply at OpenHedge dot x y z. The code and the link"
+ },
+ {
+  "act": "13_close",
+  "at": 55.37,
+  "name": "Outro",
+  "clip": "13_194_Outro.mp4",
+  "say": "Not financial advice. See you in part two."
+ }
+]

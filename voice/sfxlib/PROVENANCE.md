@@ -24,7 +24,7 @@ Checked 2026-12-03 against official ElevenLabs pages (account plan: **Pro**, act
 - The terms page names model versions v1.x only; `music_v2` is not named there — recheck the in-account terms if ElevenLabs changes them.
 
 ## Voice
-- The narration voice is a Professional Voice Clone trained on the founder's own recording. Use your own voice.
+- "Luis G Voice" (`$ELEVENLABS_VOICE_ID`) is a Professional Voice Clone trained on the user's own recording ("Nueva grabación 27.mp3", 35 min).
   Terms of Use §4(b): ElevenLabs will not commercialize the voice standalone without permission.
 
 ## Instagram

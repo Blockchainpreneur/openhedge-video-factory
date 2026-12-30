@@ -1,0 +1,506 @@
+[
+{
+"n": 1,
+"id": "S04",
+"comp": "LightStatement",
+"name": "R1 #4 · Big statement",
+"bg": "mixFade"
+},
+{
+"n": 2,
+"id": "S05",
+"comp": "KPITriad",
+"name": "R1 #5 · 3 metrics",
+"bg": "neg"
+},
+{
+"n": 3,
+"id": "S07",
+"comp": "EquityCurve2D",
+"name": "R1 #7 · 2D curve",
+"bg": "neg"
+},
+{
+"n": 4,
+"id": "S09",
+"comp": "EquityCurve3D",
+"name": "R1 #9 · 3D curve",
+"bg": "neg"
+},
+{
+"n": 5,
+"id": "S10",
+"comp": "EquityCurve3D",
+"name": "R1 #10 · 3D curve",
+"bg": "mixFade"
+},
+{
+"n": 6,
+"id": "S13",
+"comp": "CodePanel",
+"name": "R1 #13 · Code on glass",
+"bg": "neg"
+},
+{
+"n": 7,
+"id": "S17",
+"comp": "Outro",
+"name": "R1 #17 · Close + CTA",
+"bg": "neg"
+},
+{
+"n": 8,
+"id": "S19",
+"comp": "Ranking",
+"name": "R1 #19 · Claimed vs tested ranking",
+"bg": "neg"
+},
+{
+"n": 9,
+"id": "S21",
+"comp": "YearBars",
+"name": "R1 #21 · Year-by-year bars",
+"bg": "neg"
+},
+{
+"n": 10,
+"id": "S23",
+"comp": "Histogram",
+"name": "R1 #23 · Histogram vs random",
+"bg": "neg"
+},
+{
+"n": 11,
+"id": "S24",
+"comp": "Histogram",
+"name": "R1 #24 · Histogram vs random",
+"bg": "mixFade"
+},
+{
+"n": 12,
+"id": "S25",
+"comp": "Scatter",
+"name": "R1 #25 · Scatter + correlation",
+"bg": "neg"
+},
+{
+"n": 13,
+"id": "S27",
+"comp": "Heatmap",
+"name": "R1 #27 · Parameter heatmap",
+"bg": "neg"
+},
+{
+"n": 14,
+"id": "S29",
+"comp": "Funnel",
+"name": "R1 #29 · Selection funnel",
+"bg": "light"
+},
+{
+"n": 15,
+"id": "S30",
+"comp": "Funnel",
+"name": "R1 #30 · Selection funnel",
+"bg": "neg"
+},
+{
+"n": 16,
+"id": "S31",
+"comp": "TierList",
+"name": "R1 #31 · Tier list",
+"bg": "neg"
+},
+{
+"n": 17,
+"id": "S37",
+"comp": "ClaimReality",
+"name": "R1 #37 · Claim vs reality",
+"bg": "splitV"
+},
+{
+"n": 18,
+"id": "S40",
+"comp": "Rings",
+"name": "R1 #40 · iOS rings",
+"bg": "neg"
+},
+{
+"n": 19,
+"id": "S41",
+"comp": "Candles",
+"name": "R1 #41 · Annotated candles",
+"bg": "neg"
+},
+{
+"n": 20,
+"id": "S43",
+"comp": "Underwater",
+"name": "R1 #43 · Drawdown chart",
+"bg": "neg"
+},
+{
+"n": 21,
+"id": "S47",
+"comp": "Timeline",
+"name": "R1 #47 · Timeline",
+"bg": "mixFade"
+},
+{
+"n": 22,
+"id": "S49",
+"comp": "CostWaterfall",
+"name": "R1 #49 · Cost waterfall",
+"bg": "neg"
+},
+{
+"n": 23,
+"id": "R2S01",
+"comp": "HeroV2",
+"name": "R2 #1 · Opening keynote v2",
+"bg": "neg"
+},
+{
+"n": 24,
+"id": "R2S06",
+"comp": "KPITriad",
+"name": "R2 #6 · 3 metrics",
+"bg": "mixFade"
+},
+{
+"n": 25,
+"id": "R2S12",
+"comp": "Formula",
+"name": "R2 #12 · Formula",
+"bg": "mixHorizon"
+},
+{
+"n": 26,
+"id": "R2S16",
+"comp": "ChapterCard",
+"name": "R2 #16 · Chapter card",
+"bg": "mixHorizon"
+},
+{
+"n": 27,
+"id": "R2S26",
+"comp": "Scatter",
+"name": "R2 #26 · Scatter + correlation",
+"bg": "mixDeep"
+},
+{
+"n": 28,
+"id": "R2S34",
+"comp": "ChecklistV2",
+"name": "R2 #34 · Quality checklist v2",
+"bg": "mixFade"
+},
+{
+"n": 29,
+"id": "R2S35",
+"comp": "VersusV2",
+"name": "R2 #35 · Indicator vs random v2",
+"bg": "neg"
+},
+{
+"n": 30,
+"id": "R2S36",
+"comp": "VersusV2",
+"name": "R2 #36 · Indicator vs random v2",
+"bg": "mixFade"
+},
+{
+"n": 31,
+"id": "R2S38",
+"comp": "ClaimReality",
+"name": "R2 #38 · Claim vs reality",
+"bg": "mixFade"
+},
+{
+"n": 32,
+"id": "R2S42",
+"comp": "Candles",
+"name": "R2 #42 · Annotated candles",
+"bg": "mixHorizon"
+},
+{
+"n": 33,
+"id": "R2S48",
+"comp": "Timeline",
+"name": "R2 #48 · Timeline",
+"bg": "mixHorizon"
+},
+{
+"n": 34,
+"id": "R3S02",
+"comp": "CandlesV2",
+"name": "R3 #2 · Velas #42 · + tarjeta del trade",
+"bg": "mixHorizon"
+},
+{
+"n": 35,
+"id": "R3S03",
+"comp": "CandlesV2",
+"name": "R3 #3 · Velas #42 · + zona del trade sombreada",
+"bg": "mixHorizon"
+},
+{
+"n": 36,
+"id": "R3S04",
+"comp": "CandlesV2",
+"name": "R3 #4 · Velas #42 · original sin zoom + precio vivo",
+"bg": "mixHorizonLow"
+},
+{
+"n": 37,
+"id": "R3S07",
+"comp": "CandlesRSI",
+"name": "R3 #7 · Velas + RSI debajo",
+"bg": "mixHorizon"
+},
+{
+"n": 38,
+"id": "R3S09",
+"comp": "HeroV2",
+"name": "R3 #9 · Apertura keynote",
+"bg": "mixHorizonLow"
+},
+{
+"n": 39,
+"id": "R3S10",
+"comp": "BigStat",
+"name": "R3 #10 · Número grande · +109%",
+"bg": "mixHorizon"
+},
+{
+"n": 40,
+"id": "R3S11",
+"comp": "BigStat",
+"name": "R3 #11 · Número grande · 904,349 trades",
+"bg": "mixHorizonLow"
+},
+{
+"n": 41,
+"id": "R3S13",
+"comp": "KPITriad",
+"name": "R3 #13 · 3 métricas",
+"bg": "mixHorizon"
+},
+{
+"n": 42,
+"id": "R3S14",
+"comp": "EquityCurve2D",
+"name": "R3 #14 · Curva de equity 2D",
+"bg": "mixHorizon"
+},
+{
+"n": 43,
+"id": "R3S15",
+"comp": "EquityCurve2D",
+"name": "R3 #15 · Curva de equity 2D",
+"bg": "mixHorizonLow"
+},
+{
+"n": 44,
+"id": "R3S16",
+"comp": "GrossVsNet",
+"name": "R3 #16 · Bruto vs neto",
+"bg": "mixHorizon"
+},
+{
+"n": 45,
+"id": "R3S18",
+"comp": "MonteCarlo",
+"name": "R3 #18 · Monte Carlo · 1,000 historias",
+"bg": "mixHorizon"
+},
+{
+"n": 46,
+"id": "R3S19",
+"comp": "MonteCarlo",
+"name": "R3 #19 · Monte Carlo · 1,000 historias",
+"bg": "mixHorizonLow"
+},
+{
+"n": 47,
+"id": "R3S20",
+"comp": "RollingSharpe",
+"name": "R3 #20 · Sharpe móvil",
+"bg": "mixHorizon"
+},
+{
+"n": 48,
+"id": "R3S21",
+"comp": "RollingSharpe",
+"name": "R3 #21 · Sharpe móvil",
+"bg": "neg"
+},
+{
+"n": 49,
+"id": "R3S22",
+"comp": "TradeLog",
+"name": "R3 #22 · Registro de trades",
+"bg": "mixHorizon"
+},
+{
+"n": 50,
+"id": "R3S23",
+"comp": "TradeLog",
+"name": "R3 #23 · Registro de trades",
+"bg": "mixHorizonLow"
+},
+{
+"n": 51,
+"id": "R3S24",
+"comp": "Bollinger",
+"name": "R3 #24 · Bandas de Bollinger",
+"bg": "mixHorizon"
+},
+{
+"n": 52,
+"id": "R3S25",
+"comp": "Bollinger",
+"name": "R3 #25 · Bandas de Bollinger",
+"bg": "neg"
+},
+{
+"n": 53,
+"id": "R3S26",
+"comp": "Pipeline",
+"name": "R3 #26 · Embudo 100 → 1",
+"bg": "mixHorizon"
+},
+{
+"n": 54,
+"id": "R3S27",
+"comp": "Pipeline",
+"name": "R3 #27 · Embudo 100 → 1",
+"bg": "mixHorizonLow"
+},
+{
+"n": 55,
+"id": "R3S28",
+"comp": "CodePanelV2",
+"name": "R3 #28 · Código v2 · 6 líneas anotadas",
+"bg": "mixHorizon"
+},
+{
+"n": 56,
+"id": "R3S29",
+"comp": "CodePanelV2",
+"name": "R3 #29 · Código v2 · 6 líneas anotadas",
+"bg": "neg"
+},
+{
+"n": 57,
+"id": "R3S30",
+"comp": "Formula",
+"name": "R3 #30 · Fórmula",
+"bg": "mixHorizonLow"
+},
+{
+"n": 58,
+"id": "R3S31",
+"comp": "ChapterCard",
+"name": "R3 #31 · Capítulo",
+"bg": "mixHorizon"
+},
+{
+"n": 59,
+"id": "R3S32",
+"comp": "OutroV2",
+"name": "R3 #32 · Cierre v2 · tarjeta OpenHedge",
+"bg": "mixHorizon"
+},
+{
+"n": 60,
+"id": "R3S33",
+"comp": "OutroV2",
+"name": "R3 #33 · Cierre v2 · tarjeta OpenHedge",
+"bg": "mixHorizonLow"
+},
+{
+"n": 61,
+"id": "R3S34",
+"comp": "TakeawaysV3",
+"name": "R3 #34 · Lecciones v3 · una a la vez",
+"bg": "mixHorizon"
+},
+{
+"n": 62,
+"id": "R3S35",
+"comp": "TakeawaysV3",
+"name": "R3 #35 · Lecciones v3 · una a la vez",
+"bg": "neg"
+},
+{
+"n": 63,
+"id": "R3S37",
+"comp": "Scatter",
+"name": "R3 #37 · Dispersión",
+"bg": "mixHorizon"
+},
+{
+"n": 64,
+"id": "R3S41",
+"comp": "VersusV2",
+"name": "R3 #41 · Indicador vs aleatorio",
+"bg": "mixHorizon"
+},
+{
+"n": 65,
+"id": "R3S42",
+"comp": "ClaimReality",
+"name": "R3 #42 · Promesa vs realidad",
+"bg": "mixHorizon"
+},
+{
+"n": 66,
+"id": "R3S44",
+"comp": "Underwater",
+"name": "R3 #44 · Drawdown (bajo el agua)",
+"bg": "mixHorizonLow"
+},
+{
+"n": 67,
+"id": "R3S45",
+"comp": "CostWaterfall",
+"name": "R3 #45 · Cascada de costos",
+"bg": "mixHorizon"
+},
+{
+"n": 68,
+"id": "R3S46",
+"comp": "Timeline",
+"name": "R3 #46 · Línea de tiempo",
+"bg": "mixHorizonLow"
+},
+{
+"n": 69,
+"id": "R3S47",
+"comp": "CandlesV2",
+"name": "R3 #47 · Velas #42 · EMA (control mixFade oscurecido)",
+"bg": "mixFadeDim"
+},
+{
+"n": 70,
+"id": "R3S48",
+"comp": "BigStat",
+"name": "R3 #48 · Número grande (control mixFade oscurecido)",
+"bg": "mixFadeDim"
+},
+{
+"n": 71,
+"id": "R3S49",
+"comp": "KPITriad",
+"name": "R3 #49 · 3 métricas (control mixFade oscurecido)",
+"bg": "mixFadeDim"
+},
+{
+"n": 72,
+"id": "R3S50",
+"comp": "EquityCurve2D",
+"name": "R3 #50 · Curva 2D (control mixFade oscurecido)",
+"bg": "mixFadeDim"
+}
+]

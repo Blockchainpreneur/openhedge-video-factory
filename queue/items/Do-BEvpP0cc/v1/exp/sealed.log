@@ -1,0 +1,40 @@
+2026-12-26 23:52:05 2015-01-02 2026-12-23 3012
+RULE {'end': 20631.0, 'cagr': 6.25, 'sharpe': 0.425, 'dd': -14.4, 'inmkt': 15.1, 'trades': 135.0}
+HOLD {'end': 71442.0, 'cagr': 17.88, 'sharpe': 0.768, 'dd': -36.7, 'inmkt': 100.0, 'trades': 1.0}
+BILLS {'end': 12821.0, 'cagr': 2.1, 'sharpe': 0.0, 'dd': -0.0, 'inmkt': 0.0, 'trades': 0.0}
+random_end [10322.638, 13328.298, 15830.108, 18714.632, 23660.166]
+random_sharpe [-0.165, 0.081, 0.251, 0.423, 0.668]
+random_beaten_money 0.8602
+random_beaten_sharpe 0.7537
+same average exposure, constant {'end': 17240.0, 'cagr': 4.66, 'sharpe': 0.768, 'dd': -5.3, 'inmkt': 15.1, 'trades': 1.0}
+years rule/hold {'2015': (6.2, 6.6), '2016': (-4.5, 10.2), '2017': (7.2, 32.5), '2018': (7.7, -2.7), '2019': (-1.0, 43.2), '2020': (0.6, 47.8), '2021': (5.7, 27.2), '2022': (24.3, -32.2), '2023': (10.1, 52.1), '2024': (19.0, 27.5), '2025': (9.3, 21.2), '2026': (-6.0, 10.1)}
+fee 0.0005 {'end': 19026.0, 'cagr': 5.53, 'sharpe': 0.362, 'dd': -14.9, 'inmkt': 15.1, 'trades': 135.0}
+fee 0.001 {'end': 16621.0, 'cagr': 4.34, 'sharpe': 0.257, 'dd': -15.8, 'inmkt': 15.1, 'trades': 135.0}
+fee 0.002 {'end': 12683.0, 'cagr': 2.01, 'sharpe': 0.045, 'dd': -17.6, 'inmkt': 15.1, 'trades': 135.0}
+--- mistakes, defined before opening
+late fill {'end': 13728.0, 'cagr': 2.69, 'sharpe': 0.107, 'dd': -17.5, 'inmkt': 15.1, 'trades': 135.0}
+confirm {'end': 12944.0, 'cagr': 2.18, 'sharpe': 0.054, 'dd': -15.2, 'inmkt': 11.4, 'trades': 127.0}
+first green {'end': 17392.0, 'cagr': 4.74, 'sharpe': 0.352, 'dd': -15.9, 'inmkt': 7.9, 'trades': 141.0}
+stop 0.02 {'end': 13225.0, 'cagr': 2.37, 'sharpe': 0.072, 'dd': -14.1, 'inmkt': 15.1, 'trades': 135.0}
+stop 0.03 {'end': 10328.0, 'cagr': 0.27, 'sharpe': -0.19, 'dd': -26.3, 'inmkt': 15.1, 'trades': 135.0}
+stop 0.05 {'end': 11890.0, 'cagr': 1.46, 'sharpe': -0.023, 'dd': -24.1, 'inmkt': 15.1, 'trades': 135.0}
+rule on real TQQQ {'end': 38677.0, 'cagr': 11.98, 'sharpe': 0.453, 'dd': -43.3, 'inmkt': 15.1, 'trades': 135.0}
+hold real TQQQ {'end': 277848.0, 'cagr': 32.07, 'sharpe': 0.725, 'dd': -81.6, 'inmkt': 100.0, 'trades': 1.0}
+overtuned pick 2013-14 ["(3, 'never', 0.01, 10, 'all')", 2.6869072630834188, {'end': 15345.0, 'cagr': 23.88, 'sharpe': 2.69, 'dd': -4.9, 'inmkt': 31.2, 'trades': 16.0}, {'end': 20702.0, 'cagr': 6.28, 'sharpe': 0.339, 'dd': -32.7, 'inmkt': 35.9, 'trades': 108.0}, 'rule in 2013-14', 1.7093221762215023]
+--- neighbours, only to report
+2 red {'end': 44662.0, 'cagr': 13.34, 'sharpe': 0.793, 'dd': -15.9, 'inmkt': 31.5, 'trades': 292.0}
+4 red {'end': 15666.0, 'cagr': 3.83, 'sharpe': 0.263, 'dd': -9.4, 'inmkt': 6.2, 'trades': 55.0}
+5 red {'end': 16865.0, 'cagr': 4.47, 'sharpe': 0.53, 'dd': -4.6, 'inmkt': 2.7, 'trades': 26.0}
+reshuffled 1 {'end': [10048.856, 13225.457, 15987.392, 18847.486, 24544.335], 'sharpe': [-0.185, 0.075, 0.258, 0.417, 0.686], 'dd': [-33.614, -24.578, -19.403, -15.753, -11.727], 'hold': [69823.696, 71056.181, 71812.425, 72658.866, 74211.09], 'ddh': [-49.657, -41.187, -36.158, -31.641, -27.013], 'real sharpe above': 0.7605, 'beats hold': 0.0, 'loses': 0.0485}
+reshuffled 63 {'end': [14006.783, 17660.51, 20858.004, 24353.216, 30169.457], 'sharpe': [0.131, 0.311, 0.443, 0.567, 0.754], 'dd': [-21.807, -17.339, -14.924, -12.929, -11.041], 'hold': [25964.421, 48836.806, 70968.581, 108441.195, 194234.122], 'ddh': [-47.832, -38.444, -32.938, -28.443, -24.264], 'real sharpe above': 0.4675, 'beats hold': 0.0215, 'loses': 0.0015}
+SPY [{'end': 17813.0, 'cagr': 4.95, 'sharpe': 0.368, 'dd': -17.8, 'inmkt': 15.7, 'trades': 143.0}, {'end': 43459.0, 'cagr': 13.08, 'sharpe': 0.688, 'dd': -32.0, 'inmkt': 100.0, 'trades': 1.0}, 0.733]
+DIA [{'end': 15808.0, 'cagr': 3.91, 'sharpe': 0.253, 'dd': -17.0, 'inmkt': 16.1, 'trades': 142.0}, {'end': 35665.0, 'cagr': 11.23, 'sharpe': 0.598, 'dd': -35.2, 'inmkt': 100.0, 'trades': 1.0}, 0.597]
+IWM [{'end': 17014.0, 'cagr': 4.55, 'sharpe': 0.252, 'dd': -36.2, 'inmkt': 18.3, 'trades': 143.0}, {'end': 26016.0, 'cagr': 8.33, 'sharpe': 0.378, 'dd': -41.5, 'inmkt': 100.0, 'trades': 1.0}, 0.696]
+MDY [{'end': 12390.0, 'cagr': 1.81, 'sharpe': 0.029, 'dd': -32.9, 'inmkt': 18.4, 'trades': 138.0}, {'end': 28676.0, 'cagr': 9.21, 'sharpe': 0.441, 'dd': -40.6, 'inmkt': 100.0, 'trades': 1.0}, 0.343]
+XLK [{'end': 25565.0, 'cagr': 8.17, 'sharpe': 0.581, 'dd': -16.0, 'inmkt': 13.9, 'trades': 134.0}, {'end': 91947.0, 'cagr': 20.4, 'sharpe': 0.808, 'dd': -35.5, 'inmkt': 100.0, 'trades': 1.0}, 0.899]
+XLF [{'end': 19363.0, 'cagr': 5.68, 'sharpe': 0.382, 'dd': -14.2, 'inmkt': 17.8, 'trades': 144.0}, {'end': 34469.0, 'cagr': 10.91, 'sharpe': 0.494, 'dd': -40.5, 'inmkt': 100.0, 'trades': 1.0}, 0.839]
+XLE [{'end': 20672.0, 'cagr': 6.26, 'sharpe': 0.343, 'dd': -42.5, 'inmkt': 20.4, 'trades': 163.0}, {'end': 24806.0, 'cagr': 7.9, 'sharpe': 0.336, 'dd': -66.4, 'inmkt': 100.0, 'trades': 1.0}, 0.799]
+XLV [{'end': 17217.0, 'cagr': 4.65, 'sharpe': 0.321, 'dd': -17.4, 'inmkt': 19.7, 'trades': 149.0}, {'end': 31987.0, 'cagr': 10.22, 'sharpe': 0.543, 'dd': -25.1, 'inmkt': 100.0, 'trades': 1.0}, 0.751]
+EWJ [{'end': 12410.0, 'cagr': 1.82, 'sharpe': 0.008, 'dd': -17.7, 'inmkt': 12.4, 'trades': 142.0}, {'end': 24708.0, 'cagr': 7.86, 'sharpe': 0.395, 'dd': -33.9, 'inmkt': 100.0, 'trades': 1.0}, 0.421]
+EWG [{'end': 13401.0, 'cagr': 2.48, 'sharpe': 0.089, 'dd': -30.1, 'inmkt': 13.8, 'trades': 146.0}, {'end': 19797.0, 'cagr': 5.88, 'sharpe': 0.28, 'dd': -47.6, 'inmkt': 100.0, 'trades': 1.0}, 0.559]
+EWU [{'end': 12169.0, 'cagr': 1.66, 'sharpe': 0.004, 'dd': -29.5, 'inmkt': 13.8, 'trades': 142.0}, {'end': 20252.0, 'cagr': 6.08, 'sharpe': 0.3, 'dd': -42.6, 'inmkt': 100.0, 'trades': 1.0}, 0.429]

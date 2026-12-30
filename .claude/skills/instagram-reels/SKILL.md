@@ -41,7 +41,7 @@ python3 reels/reels.py reset <job> <stage>    # redo from a stage after a fix (p
 python3 reels/reels.py approve <job>          # ONLY after the user watched the MP4 (existing review step); publishing stays manual
 ```
 `run` stops at agent stages and prints `NEXT (agent): …`. Higgsfield is an MCP (OAuth), callable only inside a Claude Code
-session, so a fully unattended batch is: `claude -p "/instagram-reels batch 3"` in `~/code/quant-video` (the session drives the
+session, so a fully unattended batch is: `claude -p "/instagram-reels batch 3"` in `<repo>` (the session drives the
 agent stages; the CLI owns state, locks and the ledger).
 
 ## Stages (checkpointed in job.json; each one is a resume point)
@@ -57,7 +57,7 @@ agent stages; the CLI owns state, locks and the ledger).
      CTA, 3–5 hashtags. URLs only from the allow-list (source URL, openhedge.xyz).
    - Length: ~2.2–2.3 spoken words/s in Spanish after the house +7 % speed. The CLI pre-checks and the voice stage enforces
      `0.3 + narration + 1.2 ≤ target + 1 s`. Overlong → REWRITE (never speed the voice beyond the house setting).
-3. **voice** (auto) — `voice/tts.py` unchanged, run through `reels/tts_box.py` (its ffmpeg executes on the box via `reels/boxff.py`) (ElevenLabs, "Luis G Voice" `YOUR_ELEVENLABS_VOICE_ID`, the user's own PVC; no audio tags).
+3. **voice** (auto) — `voice/tts.py` unchanged, run through `reels/tts_box.py` (its ffmpeg executes on the box via `reels/boxff.py`) (ElevenLabs, "Luis G Voice" `$ELEVENLABS_VOICE_ID`, the user's own PVC; no audio tags).
    Writes `cues.json` (word times) and `audio/lipsync_driver.{wav,mp3}` = the exact narration on the reel timeline (0.3 s lead + tail).
 4. **storyboard** (agent) — `reels.py storyboard-draft <job>` → fill → `storyboard.json`. Per scene: `id, type (hook|key|support|cta),
    t0, t1 (reel seconds, contiguous, first 0, last reel_sec), layout "split", split 0.40–0.60, shot (top shot it belongs to),
@@ -119,5 +119,5 @@ agent stages; the CLI owns state, locks and the ledger).
   (never `start_image`: it cannot be combined). Uploads: `media_upload` → PUT with `Content-Type` and `If-None-Match: *` → `media_confirm`
   (upload files with different names/ids one at a time or map by filename: the content_type can be normalized).
 - Lip-sync evidence: 4-6 s takes matched the narration within ~0.1 s; a single 15 s take skipped words after 9 s (hence stage 7 segments).
-- Face refs: only the approved set of your own photos listed in `reels/config.json`.
+- Face refs: only the "Luis gG1" set (frontal fed99001…, three-quarter 4ca47894…); the rest of the library contains other people.
 - Voice: existing PVC reused (no new clone needed).

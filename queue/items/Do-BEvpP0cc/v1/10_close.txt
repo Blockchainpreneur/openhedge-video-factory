@@ -1,0 +1,15 @@
+Now, your turn.
+
+If you want to code models like this yourself, apply to OpenHedge Lab.
+
+If you'd rather plug and play, OpenHedge has different edges: algorithmic models, tested and documented, running on autopilot. You create your account in under a minute, and you can get a starting bonus of up to twenty-five hundred USDC.
+
+And you don't have to take my word for it. Our public account on Hyperliquid, the one that's up more than sixteen hundred percent, is open. Anyone can audit it, trade by trade. Past results aren't a promise.
+
+Next, we're adding an algorithmic S and P five hundred model, with variable leverage and a forty-two percent target. A target, not a promise.
+
+The code and the link are in the description. I'm the founder of OpenHedge, and this is not financial advice.
+
+In part two, I ask Claude a different question: not when to buy the Nasdaq, but how much of it to own. Because fifteen percent of it, with no rule at all, never fell much more than five percent.
+
+Follow for more quant finance and model training. And if you'd have picked the nap, leave a like.

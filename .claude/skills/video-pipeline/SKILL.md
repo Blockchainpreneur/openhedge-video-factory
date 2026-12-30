@@ -64,8 +64,8 @@ If two rules clash, the user's newest one wins; then this order: recreation, scr
 - **Technical:** 1920x1080, 30 fps, -14 LUFS, peak under -1 dB, voice transcribed from the final mix matches the script.
 
 ## Machine rules
-- **Box** (`$QV_BOX`, only `/root/qv`, `nice`): renders, stills, ffmpeg, whisper, backtests. Touch nothing else on the server. Long jobs detached (`setsid nohup`). If other services share the machine, cap the video work (a cgroup CPU limit) and start every heavy command under it (`/root/qv/cap.sh $$;`, your own script).
-- **Mac**: editing, downloads, `open`. No ffmpeg, no `tsc` on the whole project. Page captures: headless Chrome with its own profile (the box's headless shell hangs on `--screenshot`); PDF page to image: `qlmanage -t -s 2200`.
+- **Box** (`$QV_BOX`, only `/root/qv`, `nice`): renders, stills, ffmpeg, whisper, backtests. Touch nothing else on the server. Long jobs detached (`setsid nohup`). **CPU limit (user, 2026-12-24): other services share the server, video work stays under 10 %.** Start every heavy command with `/root/qv/cap.sh $$;` (one shared hard limit, 0.75 of 8 cores; recreates itself after a reboot).
+- **Mac** (8 GB): editing, downloads, `open`. No ffmpeg, no `tsc` on the whole project. Page captures: headless Chrome with its own profile (the box's headless shell hangs on `--screenshot`); PDF page to image: `qlmanage -t -s 2200`.
 - `pkill -f` over ssh also kills its own shell if the pattern is in the command.
 - Remotion: images inside SVG go as `<foreignObject><Img/></foreignObject>`: a plain `<image>` can render half loaded.
 - Browser: background tabs only unless the user asks to see something. Never close the user's browser.

@@ -9,6 +9,9 @@ Turns a source YouTube video into an original, narrated motion-graphics video: s
 | `.claude/skills/video-pipeline` | The whole process, step by step, with the quality gates. **Read this first.** |
 | `remotion/src/videos/gate.py`, `brands.json` | The check before every render: every company or AI that is named shows its real logo, and no screen is saturated |
 | `remotion/src/videos/full15` | The engine to copy for a new video (with `full1`, `mini`, `astra2`, `estilo2`) |
+| `assets/audio` | The original techno beds and sound effects (made by the code in this repo) |
+| `server/setup.sh` | Prepares a render server from zero |
+| `EQUIPO.md` | Step by step for a new team member (Spanish) |
 | `.claude/skills/video-script` | How scripts are written (hook, curiosity ladder, scoring loop) |
 | `.claude/skills/instagram-reels` | Vertical short-form variant |
 | `brand/` | Voice, storytelling, motion and script rules |
@@ -19,30 +22,33 @@ Turns a source YouTube video into an original, narrated motion-graphics video: s
 
 ## What is NOT in here (bring your own)
 
-- API keys, server address, voice ID.
-- Media: rendered videos, narration audio, SFX files, photos and logos in `remotion/public/<video>/`. Old videos therefore will not render as they are; they are code examples.
+- API keys, the server address, the voice ID, voice recordings and photos.
+- Rendered videos and narration audio.
 - Source videos and their transcripts (third-party content).
-- Silhouettes and account history: `remotion/src/estilo2/sil*.json` holds one generic figure and `mini/seda.json` made-up numbers. Replace them with yours.
-- Brand facts about the product being promoted. Create `brand/openhedge.md` (or your own) with your product one-liners and calls to action, and change the names in the skills.
+- The evidence captures of each video (the example video has blank stand-ins).
+
+The brand facts, silhouettes, account history and logos are the channel's own or trademarks of their owners: replace them if you are not on the OpenHedge team.
 
 ## Requirements
 
-- macOS (for the Studio automation) with Claude Code, Node 20+, Python 3.11+, `yt-dlp`, `rsync`, `ssh`.
-- A Linux render server with Node 20+ and ffmpeg. The scripts use `/root/qv/` on it: `remotion/` (with `npm ci` done), `node/bin/` (Node), and `yt/` (a Python venv with `faster-whisper` and `numpy`).
-- An ElevenLabs account (text-to-speech, music, sound effects). These cost credits.
+- Mac or Linux with Claude Code, Node 20+, Python 3.11+ with `numpy` and `scipy`, `rsync`, `ssh`, `yt-dlp`. The YouTube Studio automation needs macOS and Chrome.
+- A render server of your own: Ubuntu 24.04, SSH as root. `server/setup.sh` prepares it in `/root/qv/`.
+- An ElevenLabs account for the narration (it costs credits).
 - Remotion needs a [company license](https://www.remotion.dev/license) for teams above its free tier.
 
 ## Setup
 
 ```bash
-git clone <this repo> ~/code/quant-video      # the scripts assume this path
-cd ~/code/quant-video
+git clone https://github.com/Blockchainpreneur/openhedge-video-factory.git
+cd openhedge-video-factory
 cp .env.example .env && $EDITOR .env && source .env
 mkdir -p ~/.config/secrets && echo "ELEVENLABS_API_KEY=..." > ~/.config/secrets/elevenlabs.env
 chmod 600 ~/.config/secrets/elevenlabs.env
-(cd remotion && npm ci && bash get_logos.sh)
-python3 voice/sound.py libgen                 # builds the SFX library (uses ElevenLabs credits)
+(cd remotion && npm ci)
+bash server/setup.sh
 ```
+
+Full walkthrough for a team member: `EQUIPO.md`.
 
 ## Make a video
 
